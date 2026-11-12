@@ -1,0 +1,676 @@
+condition,lang,row_number,final_validation_passed,difficulty,template_source,intent_status,eval_mode,candidate_key,eval_warnings,n_checks,n_pass,n_core,n_core_pass,n_extra,n_extra_pass,intent_strict,core_score,intent_score,extra_score,resource_score,attribute_score,relationship_score,output_score,failed_checks,failed_extra,error
+zeroshot-Gemini38F,tf,0,True,1,csv,evaluated,plan,898d54c4ac1faeb96006435c35a371d479cb125e74c028a1741d56ccea8920f5,,13,13,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,1,False,1,csv,evaluated,plan,ed11ac2d55cb02f203b11a77e8441844691867b3e51c8f4eaacecd6ad436148e,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,2,True,1,csv,evaluated,plan,068417386738ce4b92c4bfcf9ab0b47b2579a56f21ad500f99641d1bb436f3c8,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,3,True,1,csv,evaluated,plan,a6235d509510fbe5acf6585f30f90cf35ec736e618746047446cafd2312eecab,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,4,True,1,csv,evaluated,plan,053473ef178236f405d75c99625261b46dca6e5634556ea75632a941ed948cd1,,4,4,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,5,False,1,csv,evaluated,plan,bde193b8654d3dd817be2ec4274e11dd5cc0519282b4c099a9d7a7c501aead4e,,10,10,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,6,False,1,csv,evaluated,plan,439d1c7c07af204eee39e9b076aefa7eceadbfa9c5bc2ee76199739654f1924e,,7,7,7,7,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-Gemini38F,tf,7,False,3,csv,evaluated,plan,f1343fbb76e11a096fd7f0ea861f47488e1ef34358834f4af815e00ed4c0cd39,,12,12,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,8,True,1,csv,evaluated,plan,d17d0c38174b3c296016aa9245292d0eecfcb37333c034a78e7836471effc8a2,,19,19,19,19,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,10,True,1,csv,evaluated,plan,4028275482c434fe68b313d8c6d716162f0c863edae1ae2758dca70c71246a90,,6,6,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,11,True,1,csv,evaluated,plan,3109b15edf4f213a13bf36a5b5215690ff4004ae7567a3f9a24694002f2091bc,,11,11,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,12,True,1,csv,evaluated,plan,caf8bbf8b186f67bf2e90d5301a809cf833b4a4581e92b57ad34c3621b1ef8ea,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,13,False,1,csv,evaluated,plan,a4d3fa81f223afb5be485615e9261f2c5f669a031e080757501d001d3729711b,,14,14,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,14,False,1,csv,unevaluable,,,,5,0,5,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,log_group;log_group_prefix;random_pet;pet_two_words;name_uses_pet,,"plan: Error: invalid AWS Region: var_aws_region
+
+  with provider[""registry.terraform.io/hashicorp/aws""],
+  on main.tf line 27, in provider ""aws"":
+  27: provider ""aws"" {
+
+"
+zeroshot-Gemini38F,tf,15,True,1,csv,evaluated,plan,47294f0509b51ee636513458e0e4c3efcef39a5f189b2035f0a55dfdcaed08e3,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,16,True,1,csv,evaluated,plan,a0eca5b15e4c78c973f6dfc6ec317a2c40d725d1d430be73885766f001b091c1,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,17,False,1,csv,evaluated,plan,2b13e10408a0b9f01a88f3ff4a73dcff1964e5fe6264d1ca7f28f9ed38a38779,,14,14,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,18,True,1,csv,evaluated,plan,d41341ffb48c4a065605884bbae70ecad638e3e269f3c4a1271fb4b8663470ed,,14,14,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,19,False,1,csv,evaluated,plan,5254a852c8599d6a1e39ad10b37b7c6e55f490290950f35a8dda5c0e83fc3aab,,20,20,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,20,True,1,csv,evaluated,plan,b9116f346bdae029ff7c8975904015335e78f7d70247d44720d0963af92284d1,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,21,True,1,csv,evaluated,plan,906d8aaf0c2ef12e0a50a878743592ba66b7260b75444a6c00b962242ba779e9,,14,11,10,10,0,0,True,1.0,0.7857142857142857,,0.6666666666666666,1.0,1.0,,local_exec_pem;local_exec_parent;local_exec_filename,,
+zeroshot-Gemini38F,tf,22,False,1,csv,evaluated,plan,203843a2522729f796d85fdc169731cb48324158a8eb8b13a2bb8049269dafb5,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,23,False,1,csv,evaluated,plan,f9154a9b6d03023ef667231ab17edd50e9252169caf04aac044f4d25ed16aab1,,15,15,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,24,True,1,csv,evaluated,plan,31bd3ce303ac839aad0c9c33ebef5cd156d89bef5a886f7f4af210bd50f3b2e9,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,25,False,1,csv,evaluated,plan,8b2ffc0eb1101d0126c5fbee22f97097c7ae2cff04b81bb9eefc7b1f8eb3aaa1,,21,21,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,26,True,1,csv,evaluated,plan,40457de1da38ee345515766762221e51cf44a916d74403fe2015f31821e2ee24,,10,10,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,28,True,1,csv,evaluated,plan,9ff672c3557c9940abc2bb44da81e224a410e680776cfb8056d56d04281681ba,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,30,True,1,csv,evaluated,plan,c240ad25a77bd1e216eb8bf83bcb22815365c59d800302f2d1cbe3d905370d96,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,31,True,1,csv,evaluated,plan,3f3b238bf65c606f72b55840a4f186cd15a4b019f415414ab52e72bab60ddcaf,,16,16,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,33,True,1,csv,evaluated,plan,d7e813d905bb9215de067a8d6e9b4ddf9e2e4169afe6395d6a2397d80bc4efe7,,8,8,8,8,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,34,True,2,csv,evaluated,plan,bfade920827f04cf606e214bbc2e695711307ad81bffee86659af4a92455d669,,13,13,12,12,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,35,False,1,csv,unevaluable,,,,7,0,6,0,0,0,False,0.0,0.0,,0.0,0.0,,,slr;log_policy;principal;act_create_stream;act_put_events;act_put_batch;resources_logs,,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Missing newline after argument
+
+  on main.tf line 18, in provider ""aws"":
+  18:   region = variable ""aws_region""
+
+An argument definition must end with a newline.
+Unable to parse ""main.tf"" as HCL file: Unexpected token"
+zeroshot-Gemini38F,tf,36,True,1,csv,evaluated,plan,7756bbfb616002165e08618e1b9a3c1e5886d598e6fdedb30d5c21c7cf66c015,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,37,True,1,csv,evaluated,plan,0f8b85996407c380d05736de4f9fb7b3d9f54572b38fa3975e781b5a50fbf135,,7,7,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,38,True,1,csv,evaluated,plan,df899911d52aa7e9116547878697af7f266689227b8620c0545b307c7bf7061a,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,39,True,1,csv,evaluated,plan,a6c4f8e96085f05336c5d0efdcca5eec58a2cc3a27cfb474634ba75f111489e9,,8,8,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,40,True,1,csv,evaluated,plan,c7f69ad3b89e66c2a8840c636fad20c80e29b60e0861ad3c20508595afd7eb72,,11,11,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,41,False,1,csv,evaluated,plan,c8d9e5e1461ab0e8e7c79866fd0f17c49436adf1e54280c3d93ae24f2556ffdc,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,43,True,2,csv,evaluated,plan,6a1e4634c95634b004992131dfb239e27525cca875be08611c87a3004e26bf3a,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,45,True,2,csv,evaluated,plan,c1e45a35ecf658989783a03b8681e7d5d4e17becee1803d62ec240ed4c0c0ea4,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,46,False,2,csv,evaluated,plan,e783b4aafb88b871ef3424acef1fc047b63152e198efa8c5f0e11e8ef081b7f2,,12,12,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,47,True,2,csv,evaluated,plan,71f53e6c2d9075c74022925689dd41ecf566e47fc2cf4732c4287a89fbc3b0a5,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,48,True,2,csv,evaluated,plan,efc4662854ac1f09101e12b7fae65b659cd2073d8e69532d61a89a7a1330f041,,9,9,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,49,False,2,csv,evaluated,plan,ebdc165b39f13d97b220073442021c6338d6796feb18b4a2678d768e52bd834f,,12,12,8,8,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,public_no_auto_ip,
+zeroshot-Gemini38F,tf,50,False,2,csv,evaluated,plan,45153d86651fbbf6421384760a4fa1f55546b96e0bd768ea8753abe31a4d4410,,5,5,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,51,False,2,csv,unevaluable,,,,12,0,6,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,0.0,vpc_cidr;vpc_dns_support;vpc_dns_hostnames;subnet1;subnet2;subnets_private;subnets_in_vpc;subnets_in_two_azs;out_vpc_id;out_subnet_ids;out_subnet_cidrs;out_aggregated_cidr_lists,,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 40, in resource ""aws_vpc"" ""main"":
+  40:   cidr_block           = variable.vpc_cidr
+
+A managed resource ""variable"" ""vpc_cidr"" has not been declared in the root
+module.
+"
+zeroshot-Gemini38F,tf,52,False,2,csv,evaluated,plan,31301ba939a3dee932d76711cdb7ead0092f17f9376c3457cd7011456016637d,,10,10,9,9,8,5,True,1.0,1.0,0.625,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
+zeroshot-Gemini38F,tf,53,False,2,csv,evaluated,plan,2d5cc80ac2521e08f7201d96e75e181c401f3b17b87341f842ff4e4959d6c022,,8,8,5,5,4,2,True,1.0,1.0,0.5,1.0,1.0,1.0,,,kms_rotation;extra_type_aws_kms_alias,
+zeroshot-Gemini38F,tf,54,False,2,csv,evaluated,plan,320b045985fc0d9596cb14efa48165ff572a3a8cfe3ec9963117d6c5f50d8521,,5,5,4,4,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-Gemini38F,tf,56,False,2,csv,unevaluable,,,,11,0,5,0,1,0,False,0.0,0.0,0.0,0.0,0.0,,,cluster;multi_region;peering_declared;creation_controlled;deletion_protection_var;kms_key_var;force_destroy_var;peering_gated;peering_clusters;peering_witness;peering_timeout,peering_uses_cluster,"plan: Error: Unsupported argument
+
+  on main.tf line 76, in resource ""aws_dsql_cluster"" ""primary"":
+  76:   kms_key_arn                 = var.kms_key_arn
+
+An argument named ""kms_key_arn"" is not expected here.
+
+Error: Missing required argument
+
+  on main.tf line 88, in resource ""aws_dsql_cluster_peering"" ""peering"":
+  88: resource ""aws_dsql_cluster_peering"" ""peering"" {
+
+The argument ""clusters"" is required, but no definition was found.
+
+Error: Missing required argument
+
+  on main.tf line 88, in reso"
+zeroshot-Gemini38F,tf,60,True,2,csv,evaluated,plan,69440df3574dcc6bdfad8810735e08da0af5d541356b8a33717681251005f3ee,,22,21,11,11,1,1,True,1.0,0.9545454545454546,1.0,1.0,1.0,0.9090909090909091,,policy_id_version,,
+zeroshot-Gemini38F,tf,61,False,2,csv,evaluated,plan,54144120d96fe7f72471ad7d56de663cb7f54d81c30b55a28f338043e8b12ad0,,18,18,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,62,True,2,csv,evaluated,plan,b7f15c716095c11348dec2d7d6a45edb8715b665ee2572aee5ef2d6320c950ee,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,63,False,2,csv,evaluated,plan,8a854b62fb3ea8fadf043bdd817e0650eb50d2a9c1df64ecf5aad8ac98a9adc6,,7,6,4,4,4,3,True,1.0,0.8571428571428571,0.75,0.6666666666666666,1.0,1.0,,tgw_attach_existing,tgw_auto_accept,
+zeroshot-Gemini38F,tf,66,True,2,csv,evaluated,plan,12ad89b351603fc92585fe9854644f188376f69d873935b9263fbf91edcb3cce,,12,12,9,9,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,67,True,2,csv,evaluated,plan,576d9f90d9f568f3b12533f143a20f563f8383ab54e495ff24f6df33313887a9,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,72,False,2,csv,evaluated,plan,01cc52b76611297fc183ccbe50b99686730a7b0a66359a133ccbbe393cc33842,,22,22,15,15,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,74,False,2,csv,evaluated,plan,5be67c9f0444f2f6670feb08dc01ba6fd0687a2393bfa6395d92c1c2c0940275,,18,17,13,13,0,0,True,1.0,0.9444444444444444,,1.0,1.0,0.9,,policy_on_topic2,,
+zeroshot-Gemini38F,tf,75,False,2,csv,evaluated,plan,aa3d1c19ca52f95742e113cdc05534fe688c82961556a81c6bbc50231aa29b37,,9,9,6,6,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,76,False,2,csv,evaluated,plan,2745508572b582c091ec0d0254b84d9e50b8e4d879d1d7dbcd6cda03294b47c9,,16,16,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,77,True,2,csv,evaluated,plan,1b570dbea9eba844c4a357ae6284682f7bea32283a0d8ae0fad434a10f6f7880,,13,13,12,12,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,lock_grace,
+zeroshot-Gemini38F,tf,79,True,2,csv,evaluated,plan,dff5b0fcc1835a85d8ba16fc5af27ec0f9e642880ec20faf75ce435c92888fde,,8,8,6,6,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-Gemini38F,tf,80,False,2,csv,evaluated,plan,761376517c657ce8aae5ae8fe0ab13f8df0f9b2343029a2e5e3c531e03e06324,,20,20,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,81,False,2,csv,evaluated,plan,fdddc72e412f9d5f6c3b7403527b7b76fff118c4ba50a6cb1a62cb140d62d2c0,,14,14,13,13,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,82,False,2,csv,evaluated,plan,f02ce1b7575d9ef83d39c267f9626eb34d7218f43a2b194b26d5eefd3a7a4e83,,16,16,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,83,False,2,csv,evaluated,plan,13152af028080ef5326b8dbc7dd4934e78f1bf812d986590a609ea27b69344ee,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,84,False,3,csv,evaluated,plan,6868b79f2894958887732f3c92a864d55ff8a7dae177f0d094cf2c400c75ec11,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,85,False,3,csv,evaluated,plan,d6820419471ecdf165a8e8c3fafbaf018f4b089796453ed40e58ebcb7fefb7a1,,21,21,9,9,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,86,False,3,csv,evaluated,plan,62ebb045c0e5c2501c2a045a02e52b4a0383194c3a1a12266469e691a84a1b55,,18,18,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,89,False,3,csv,evaluated,plan,e9ee72371b12193d154820a14ddd048ef1a13982dde5053f89388722e416a3b9,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,90,False,3,csv,evaluated,plan,70a362be34c9fed2281406e9472256f756bfed369f8ae89cdf74a1dd5d46122f,,33,32,13,13,0,0,True,1.0,0.9696969696969697,,1.0,0.9583333333333334,,,verification_template_by_link,,
+zeroshot-Gemini38F,tf,91,False,3,csv,unevaluable,,,,21,0,11,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,0.0,vpc_cidr;vpc_dns;vpc_name_tag;subnets_in_vpc;subnet_name_tags;subnet_azs_set;no_public_ip_on_launch;igw_attached;igw_name_tag;default_route_to_igw;route_table_name_tag;rt_associated_subnet_a;eip_vpc;eip_pool;nat_in_subnet_b_with_eip;nat_name_tag;sg_in_vpc;sg_egress_within_vpc;sg_no_open_egress;public_subnet_name_var;output_nat_public_ip,,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Invalid quoted type constraints
+
+  on main.tf line 27, in variable ""aws_region"":
+  27:   type        = ""string""
+
+Terraform 0.11 and earlier required type constraints to be given in quotes,
+but that form is now deprec"
+zeroshot-Gemini38F,tf,92,False,3,csv,evaluated,plan,85b762963b1908c842e8d21a31db6f2a25857820bbb2408cd1bfb849de3743db,,23,22,11,11,1,1,True,1.0,0.9565217391304348,1.0,1.0,0.9375,1.0,,tag_conditions_string_like,,
+zeroshot-Gemini38F,tf,93,True,3,csv,evaluated,plan,382251b03c97872ea8196fd70d119644c76bd0002b3e68c335752558cf3765f4,,24,24,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,94,False,3,csv,evaluated,plan,0c9d1d4fc3d4310fafe0d6e6980947f0223a13143bffc2d97b1f74a24f3f83e5,,15,11,8,4,0,0,False,0.5,0.7333333333333333,,0.25,0.875,1.0,,role_name;role_assumed_by_eks;attach_cluster_policy;attach_vpc_controller,,
+zeroshot-Gemini38F,tf,95,False,3,csv,evaluated,plan,adfba512fbe31d3dae884344b91bdeb062abf4f6539588e9d3ea4899622890eb,,14,14,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,97,True,3,csv,evaluated,plan,1dbcd2c5019e37b4da640728aaa42f21b167ba3dfda816697d81a03f7fce6725,,18,17,7,7,0,0,True,1.0,0.9444444444444444,,0.75,1.0,1.0,,collection_inputs_empty,,
+zeroshot-Gemini38F,tf,98,False,3,csv,evaluated,plan,aefd49b0a4cfdd03024f9d4bdd3f7801abd0d4118ea54dac9f509dfb39d5adc3,,28,28,22,22,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,101,False,3,csv,evaluated,plan,b2b31ba523ce11723a91e9cf052c4df56d69fd156c39665cee1cc2a4723b2bbd,,33,33,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,103,True,3,csv,evaluated,plan,9d6e73ea2fc4e1353ff30d13290492598334f065e4bcc524c188abd771c3c1af,,15,15,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,104,False,3,csv,evaluated,plan,9faaa41af3c614e735dea3380e94a4c44a2cdf913701e4ab6d4e65b81123558f,,28,28,24,24,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,106,True,3,csv,evaluated,plan,52151e9607c750b3121ee715bb33834f86dc3d118dfe539de376326aa55bd794,,23,22,11,11,0,0,True,1.0,0.9565217391304348,,1.0,0.9285714285714286,1.0,,rem_actions,,
+zeroshot-Gemini38F,tf,109,False,3,csv,evaluated,plan,24ed5ef45c2037b1b0bbf8a5cce0024b54c3539bf32d7726025cc9acaa3cdc9d,,28,28,21,21,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,111,False,3,csv,evaluated,plan,3d2ebe9e13ba889988011d37eebdc3d85513f9e3feeefe1f52390f3328bd9352,,38,37,17,17,0,0,True,1.0,0.9736842105263158,,1.0,0.9642857142857143,1.0,,name_var_null,,
+zeroshot-Gemini38F,tf,112,True,3,csv,evaluated,plan,2d29cc3be1e4d68e51aeb7880d55a1b31764157c64b66268a5b12e24f2f1ebc3,,24,24,19,19,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,114,False,3,csv,evaluated,plan,236f37de55b23107928ec3363ea9a670e33ef328ef5a6b2d07a57de3ae377132,,20,20,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,115,False,4,csv,evaluated,plan,097e7f2346a60758d8662af7cca49263c5c0a83c0f8cabaa5bab50ea96612c11,,41,41,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,119,False,3,csv,evaluated,plan,c827f0fb118617d4821aa673c664d33ebdc7242ebc10a34be717de6492aacb38,,25,25,17,17,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,120,True,3,csv,evaluated,plan,42c4b373b0193e4dbf56240a411c8178356e5682395f696356ed686348230f22,,32,30,8,8,2,0,True,1.0,0.9375,0.0,1.0,0.8571428571428571,1.0,,feat_grants;policy_lb,x_lb_acl_condition;x_deny_effect,
+zeroshot-Gemini38F,tf,121,True,3,csv,evaluated,plan,7ff2a54ada27cd2075a85f0cb78b4c32fe255f02af2bc36d558ac62b3bf6bb76,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,122,False,3,csv,evaluated,plan,b7248b94b9ac91d46f1db46a1058b572baeb27daa8b3fe7fdbf08bd017dab971,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,123,True,3,csv,evaluated,plan,d03b38bc632ef2ddf45eb0721a07508184f00cab6e750e526c00adfe68f06d36,,41,40,24,23,2,1,False,0.9583333333333334,0.975609756097561,0.5,1.0,0.9545454545454546,1.0,,bucket_prefix_name,x_kms_context,
+zeroshot-Gemini38F,tf,124,True,3,csv,evaluated,plan,dc1fe8f5013b551ca794166d1ee0e32f66ba840ee7e01e53db50b28e2c748e09,,19,18,10,10,0,0,True,1.0,0.9473684210526315,,1.0,0.8,1.0,,repo_policy_trusted_accounts,,
+zeroshot-Gemini38F,tf,127,False,3,csv,evaluated,plan,f7e75041f1294e006bc39cb5a8b6a923349b34ae8573ad80d9395395dc8a5d52,,17,17,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,128,False,3,csv,unevaluable,,,,22,0,12,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vpc_exists;vpc_cidr;vpc_dns_support;vpc_dns_hostnames;igw_named;igw_vpc;rt_named;route_default_igw;rt_default_route;public_subnets;subnets_no_autoip;subnets_across_azs;subnet_cidr_a;subnet_cidr_b;var_project;var_environment;var_vpc_name;var_private_cidrs;var_key_name;var_instance_type;var_ebs_optimized;var_tags,,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 125, in resource ""aws_vpc"" ""main"":
+ 125:   cidr_block           = variable.vpc_cidr
+
+A managed resource ""variable"" ""vpc_cidr"" has not been declared in the root
+module.
+
+Error: Reference to undeclared resource
+
+  on main.tf line 130, in resource ""aws_vpc"" ""main"":
+ 130:     Name = variable.vpc_name
+
+A managed resource ""variable"" ""vpc_name"" has not been declared in the root
+module.
+
+Error: Reference to undeclared resource
+
+  on main.t"
+zeroshot-Gemini38F,tf,129,False,4,csv,unevaluable,,,,21,0,14,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,selection_rds;daily_rule;weekly_rule;monthly_rule;yearly_rule;vault_kms_encrypted;kms_key_exists;cross_region_vault;copy_to_cross_region_vault;secondary_region_configurable;copy_action_each_plan;cross_account_copy;cross_account_default_id;cross_account_on_by_default;iam_role_backup;iam_role_service_policy;role_attachment_ref;selection_uses_role;exclude_rds_by_arn;daily_plan_toggle;selection_assigned_to_plan,x_kms_rotation;x_copy_lifecycle;extra_type_aws_kms_key_policy,"plan: Error: Reference to undeclared resource
+
+  on localstack_providers_override.tf line 7, in provider ""aws"":
+   7:   region = ""${variable.primary_region}""
+
+A managed resource ""variable"" ""primary_region"" has not been declared in the
+root module.
+
+Error: Reference to undeclared resource
+
+  on localstack_providers_override.tf line 125, in provider ""aws"":
+ 125: region = ""${variable.secondary_region}""
+
+A managed resource ""variable"" ""secondary_region"" has not been declared in the
+root module.
+"
+zeroshot-Gemini38F,tf,130,False,4,csv,evaluated,plan,1cdf7cbd2b7c6dd3deeaca92105d8e47f7195b3c8e32717ab16ddf9f7143817a,,25,25,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,131,False,4,csv,unevaluable,,,,19,0,9,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vpc_cidr;vpc_dns;vpc_tenancy_default;region_us_east_1;name_prefix_var;private_subnets;subnets_first_two_azs;subnets_private;private_subnets_var;two_route_tables;subnet_rt_associations;s3_gateway_endpoint;endpoint_route_tables;endpoint_both_route_tables;nacl_on_private_subnets;nacl_inbound_return_traffic;nacl_outbound_https;nacl_outbound_only_443;acl_rule_vars,,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 112, in resource ""aws_vpc"" ""main"":
+ 112:   cidr_block           = variable.vpc_cidr
+
+A managed resource ""variable"" ""vpc_cidr"" has not been declared in the root
+module.
+
+Error: Reference to undeclared resource
+
+  on main.tf line 113, in resource ""aws_vpc"" ""main"":
+ 113:   instance_tenancy     = variable.instance_tenancy
+
+A managed resource ""variable"" ""instance_tenancy"" has not been declared in the
+root module.
+
+Error: Reference to un"
+zeroshot-Gemini38F,tf,132,False,4,csv,unevaluable,,,,26,0,13,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vpc_exists;vpc_cidr;vpc_tenancy;vpc_dns_hostnames;vpc_dns_support;vpc_ipv6_generated;vpc_ipam_primary_v4;vpc_ipam_primary_v6;additional_v4_associations;additional_v6_associations;association_ipam_netmask;association_timeouts;default_sg_adopted;default_sg_param;default_sg_strips_rules;default_route_table_flag;default_nacl_flag;igw_enabled;igw_param;igw_vpc;egress_igw_gated;egress_igw_param;null_label_context;default_rt_vpc;default_nacl_vpc;default_sg_vpc,,"plan: Error: Unsupported argument
+
+  on main.tf line 259, in resource ""aws_default_security_group"" ""this"":
+ 259:   default_security_group_id = aws_vpc.this.default_security_group_id
+
+An argument named ""default_security_group_id"" is not expected here.
+"
+zeroshot-Gemini38F,tf,137,True,4,csv,evaluated,plan,62d5ec595a8bf966650670ffe1c109f04b35a9286d811d90b0cbacd2ace9950d,,26,26,11,11,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,138,False,4,csv,evaluated,plan,c329c7557e53117ab0c10f6045aa3b107245123919eff3952555314244e824fe,,25,24,12,12,2,2,True,1.0,0.96,1.0,0.9230769230769231,1.0,1.0,,private_subnets_two_azs,,
+zeroshot-Gemini38F,tf,139,False,4,csv,evaluated,plan,009879d6b1e1404a47929ec737782ee63e414a6a3bf71444c867b979a2fba6cd,,17,17,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,142,False,4,csv,unevaluable,,,,10,0,7,0,0,0,False,0.0,0.0,,0.0,0.0,,,users_named;users_path;access_keys;keys_active;policies_loadbalancer;policies_loadbalancer2;policies_loadbalancer3;policy_describe;policy_all_resources;policies_count,,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Invalid quoted type constraints
+
+  on main.tf line 17, in variable ""aws_region"":
+  17:   type        = ""string""
+
+Terraform 0.11 and earlier required type constraints to be given in quotes,
+but that form is now deprec"
+zeroshot-Gemini38F,tf,143,True,4,csv,evaluated,plan,aae4c77cede6be0969c1bf3dc6ba310096a408a33d28ea98a4478cfb4e3c4b09,,20,20,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,144,False,4,csv,evaluated,plan,a15df1d3f40cede273738ed1afe12ffc8105882e09ad2c1edc4cbe63f894528b,,18,18,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,145,True,4,csv,evaluated,plan,cb8142a051e409a6f3f0b32dd24a49dae1c9d4f07e9fa11e964fd80cd18eeb89,,28,28,23,23,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,146,False,4,csv,evaluated,plan,c22a52a5c47f3935e4722e1f38e27e23f268b6a3ddb6f4bb549ca9dc3972e6f2,,28,26,18,17,2,2,False,0.9444444444444444,0.9285714285714286,1.0,0.8947368421052632,1.0,1.0,,private_s3_endpoint;ecr_sg_ingress_private_conditional,,
+zeroshot-Gemini38F,tf,147,False,4,csv,evaluated,plan,e0bab39e9b4a602e38baa10f99facee1b0919238c0be84e0039cdb2ae143b247,,36,36,33,33,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,148,False,4,csv,unevaluable,,,,41,0,30,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,table;table_provisioned_5_5;table_hash_key;table_hash_key_string;gsi_name_key;gsi_pettype_string;gsi_projection;gsi_capacity;role_apigateway;iam_putitem;iam_query;iam_table_and_indexes;iam_policy_on_role;rest_api;api_key_header;post_pets;get_pets_type;post_putitem;get_query;query_index;vtl_request_put;vtl_urldecode;vtl_response;stage_v1;deployment;method_settings_info;method_settings_metrics;method_settings_stage;account_role;log_group_prefix;stage_logs_to_group;log_resource_policy;log_policy_source_arn;api_key;usage_plan;usage_plan_burst;usage_plan_rate;usage_plan_quota;usage_plan_stage_v1;key_bound_to_plan_key;key_bound_to_plan_plan,api_key_enabled;usage_plan_key_type,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Missing newline after argument
+
+  on main.tf line 18, in provider ""aws"":
+  18:   region = variable ""aws_region""
+
+An argument definition must end with a newline.
+Unable to parse ""main.tf"" as HCL file: Unexpected token"
+zeroshot-Gemini38F,tf,149,True,4,csv,evaluated,plan,da37f4c558b36ccb07d56248835a8b2fc3b8d0bfcf06e770bd1d9ea2dda02905,,39,39,22,22,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,150,False,4,csv,evaluated,plan,62c9c62ca68306329299f31a9ce270fff8cddc423892459831adddd1ff923c37,,23,23,11,11,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-Gemini38F,tf,152,True,4,csv,evaluated,plan,45841c3ec0a3efbcbefe667d05b7701e4f813c05d12c32b20bb28fc2c4f34c83,,28,28,21,21,8,2,True,1.0,1.0,0.25,1.0,1.0,1.0,,,extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_nat_gateway;extra_type_aws_route;extra_type_aws_route_table;extra_type_aws_route_table_association,
+zeroshot-Gemini38F,tf,154,False,4,csv,evaluated,plan,2575a362b7d848dc9591043c82ce47fa3d013a653594593e58b0f806a98d2620,,31,7,24,0,5,5,False,0.0,0.22580645161290322,1.0,0.0,0.4666666666666667,0.0,,role_svc;role_exec;role_task;role_asc;role_cd;svc_trust_ecs;svc_trust_s3;exec_trust_tasks;exec_trust_s3;task_trust_tasks;task_trust_s3;asc_trust;cd_trust;pol_ecsTaskRolePolicy;pol_ecsExecRolePolicy;pol_ecsExecution_additional;pol_ecsTaskRole_additional;pol_ecs_autoscale_role_policy;pol_ecs_codedeploy_role_policy;pol_ecs_codedeploy_role_policy_task;pol_ecs_codedeploy_role_policy_task_exec;cd_managed;passrole_task;passrole_exec,,
+zeroshot-Gemini38F,tf,155,True,4,csv,evaluated,plan,944897606725435fff18a3a207cd40970b6b2da1328f1e984437ea425a7eb9cc,,24,24,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,156,False,4,csv,evaluated,plan,d13bbd64ee80ed4518282def4c3d4cc220cf714a90c9dc60185e076bb9c0dce7,,43,42,20,20,0,0,True,1.0,0.9767441860465116,,0.9411764705882353,1.0,1.0,,roles_logs_inline_policy,,
+zeroshot-Gemini38F,tf,158,False,3,csv,evaluated,plan,1db502f03fbb468bd40d5d62abdcca2c0a48cf321a8765547a29909b4b4a8f09,,32,32,26,26,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,159,False,4,csv,unevaluable,,,,23,0,13,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vpc_cidr;vpc_named_quasar;vpc_tags;rds_subnet_a;rds_subnet_b;rds_subnet_names;sgs_named_in_vpc;sg_tagging_schema;egress_vpc_only;bastion_ssh_admin_range;bastion_ssh_not_open;haproxy_http_open;haproxy_https_open;haproxy_ssh_from_bastion;jenkins_ssh_from_bastion;jenkins_8080_from_haproxy;haproxy_is_8080_source;etl_ssh_from_bastion;etl_ssh_from_jenkins;bastion_is_ssh_source;pg_5432_open;pg_5432_from_etl;etl_is_5432_source,,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 90, in resource ""aws_security_group"" ""bastion"":
+  90:     cidr_blocks = [variable.admin_cidr]
+
+A managed resource ""variable"" ""admin_cidr"" has not been declared in the root
+module.
+"
+zeroshot-Gemini38F,tf,160,False,4,csv,unevaluable,,,,30,0,13,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,queue;p_create;create_gates_queue;p_prefix;p_fifo;p_sse;p_qpol;p_dlqpol;p_dlq;p_allow;sse_default;kms_params;fifo_params;std_params;name_prefix;dlq_declared;dlq_inherits_fifo;dlq_inherits_enc;dlq_overrides;redrive_maxreceive;redrive_target;redrive_on_main;allow_bytqueue;allow_source;allow_gated;queue_policies;policy_docs;policy_merge;policy_override;policy_statements,x_policy_on_queue;x_allow_dlq;x_sse_vs_kms,"plan: Error: Cycle: aws_sqs_queue.this, aws_sqs_queue.dlq
+
+"
+zeroshot-Gemini38F,tf,161,True,4,csv,evaluated,plan,1a8eebb8f46fb9be1eeed644403c2f214bfd6bcb44e8af069f2bfa6943e56d1d,,21,20,8,8,0,0,True,1.0,0.9523809523809523,,1.0,0.8571428571428571,1.0,,force_deploy_uuid,,
+zeroshot-Gemini38F,tf,163,False,4,csv,evaluated,plan,5e4b255f96d9801c5cd3d725f1de5a19617f61f8e00fac39e2a8ab7fc18e0baf,,28,28,19,19,2,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_lifecycle;x_iface_dns,
+zeroshot-Gemini38F,tf,164,True,5,csv,evaluated,plan,bab9e15373a7cae440fe970ce8cabfafedcbd9adf2f11f4c53dc10214ec6e2c5,,26,26,15,15,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,165,False,5,csv,evaluated,plan,216e5bae4b7e981716d144f8844a4d0cb0d3a7ee2a3f901c7a9227003509f372,,24,24,18,18,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,166,False,5,csv,unevaluable,,,,22,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,bucket_default_name;force_destroy_false;policy_deny_insecure_transport;policy_s3_service_write;public_access_block;ownership_enforced;sse_aes256_default;sse_kms_when_key_given;bucket_key_disabled;versioning_enabled;transition_min_object_size;abort_multipart_14d;noncurrent_transition_ia_30;noncurrent_expire_365;analytics_export;analytics_lifecycle_30d;inventory_declared;inventory_not_created_by_default;inventory_lifecycle_14d;logging_conditional;optional_features_declared;named_variables,,"plan: Error: reading IAM Account Alias: empty result
+
+  with data.aws_iam_account_alias.current,
+  on main.tf line 133, in data ""aws_iam_account_alias"" ""current"":
+ 133: data ""aws_iam_account_alias"" ""current"" {}
+
+"
+zeroshot-Gemini38F,tf,167,False,5,csv,unevaluable,,,,26,0,14,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket_default_name;tag_environment;tag_service_provider;sse_default_aes256;sse_none_disables;sse_kms_options;pab_all_true;pab_flag_gated;acl_supported;acl_canonical_user_fallback;ownership_controls;ownership_var;ownership_default_writer;logging_supported;logging_var;object_lock_supported;object_lock_governance;object_lock_var;website_supported;tiering_supported;metrics_supported;cors_supported;lifecycle_supported;lifecycle_abort_multipart;lifecycle_expiration;lifecycle_transition,x_force_destroy_off;x_bucket_key_off;x_object_lock_off;extra_type_aws_s3_bucket_versioning,"plan: Error: Unsupported argument
+
+  on main.tf line 505, in resource ""aws_s3_bucket_lifecycle_configuration"" ""this"":
+ 505:           tags   = ((rule.value.prefix == null) && rule.value.tags != null && length(rule.value.tags) > 0) ? rule.value.tags : null
+
+An argument named ""tags"" is not expected here.
+"
+zeroshot-Gemini38F,tf,168,True,5,csv,evaluated,plan,1141a0376423fc1cefbe287d3ea4ed4f52c6f3e74b38569378d402e82092da31,,29,28,13,13,0,0,True,1.0,0.9655172413793104,,0.9629629629629629,1.0,1.0,,name_and_prefix_variables,,
+zeroshot-Gemini38F,tf,169,False,5,csv,evaluated,plan,e5aa31ea0b9988c74e1ad52046ce7fbd3bf17fa7d16fdb8f309bb70d81d39118,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,170,False,5,csv,unevaluable,,,,43,0,36,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,vpc_cidr;input_variables;vpc_tenancy;vpc_ipv6;vpc_tag;subnets_sixteen;subnet_cidrs;subnet_distinct_cidrs;subnet_azs;subnet_name_tags;public_no_auto_ip;igw_attached;igw_tag;eip_vpc;nat_exists;nat_tag;nat_uses_eip;nat_in_subnet;nat_depends_igw;rt_private_default_nat;rt_private_exists;rt_private_main;rt_public_exists;rt_public_ipv4_igw;rt_public_ipv6;rt_public_to_igw;rt_spare_exists;rt_spare_ipv4;rt_spare_ipv6;rt_spare_to_igw;assoc_private;assoc_public;assoc_spare;assoc_count;sg_exists;sg_tag;sg_http;sg_https;sg_ssh;sg_ssh_not_wider;sg_egress_vpc;output_server_public_ip;output_refs_eip,x_nat_public;x_vpc_dns_support,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 146, in resource ""aws_route_table_association"" ""private"":
+ 146:   for_each       = toset(locals.private_subnet_names)
+
+A managed resource ""locals"" ""private_subnet_names"" has not been declared in
+the root module.
+
+Error: Reference to undeclared resource
+
+  on main.tf line 171, in resource ""aws_route_table_association"" ""public"":
+ 171:   for_each       = toset(locals.public_subnet_names)
+
+A managed resource ""locals"" ""public_subnet_nam"
+zeroshot-Gemini38F,tf,172,False,5,csv,unevaluable,,,,29,0,13,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,sg_created_by_default;sg_name_suffix;sg_create_before_destroy;sg_vpc_variable;prefix_list_declared;prefix_list_name;prefix_list_family;prefix_list_max_entries;prefix_list_entries;prefix_list_enabled_flag;prefix_list_ids_variable;enable_flag;new_sg_flag;managedby_default;label_order_default;repository_default;name_environment_vars;existing_sg_supported;existing_sg_variable;ingress_cidr;ingress_self;ingress_src;ingress_pl;egress_cidr;egress_self;egress_src;egress_pl;cidr_rules_ipv6;prefix_list_rules_default,x_sg_tags,"plan: Error: Invalid count argument
+
+  on main.tf line 323, in resource ""aws_security_group_rule"" ""egress_cidr"":
+ 323:   count             = var.enable && length(local.security_group_id) > 0 ? length(var.egress_cidr_rules) : 0
+
+The ""count"" value depends on resource attributes that cannot be determined
+until apply, so Terraform cannot predict how many instances will be created.
+To work around this, use the -target argument to first apply only the
+resources that the count depends on.
+"
+zeroshot-Gemini38F,tf,173,False,5,csv,evaluated,plan,118f7fe03bd61b69f4d621ede69ec27e875485607fdef9379b258910922c2d62,,59,59,38,38,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,174,False,5,csv,evaluated,plan,5baff05ad6385792ac7e4912307c95e24425e760dd5bd46566f4a6721fa05525,,12,12,9,9,0,0,True,1.0,1.0,,1.0,,,,,,
+zeroshot-Gemini38F,tf,175,False,5,csv,evaluated,plan,69d150f025405dc63efcbf3287055ac1cca64692e146d96d73368af89807c76d,,35,35,18,18,6,4,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_srv_force;extra_type_aws_iam_role_policy_attachment,
+zeroshot-Gemini38F,tf,177,False,5,csv,evaluated,plan,fce980e460032d3aab5b036430b945f3f31557b49c397d528eb0a6daa723d872,,39,39,16,16,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_ownership_pab,
+zeroshot-Gemini38F,tf,178,True,5,csv,evaluated,plan,d0e8a965c7c650e67286a184a7b199e06da965951af74ebdc9881f756476a5e5,,28,28,16,16,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,179,False,5,csv,unevaluable,,,,13,0,5,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,new_sg_created_by_default;default_allow_all_ipv4_egress;sg_creation_toggled;separate_ingress_rule_resources;separate_egress_rule_resources;rules_support_cidr;rules_support_source_sg;rules_support_prefix_list;sg_create_before_destroy;sg_revoke_rules_on_delete;prefix_list_capability;prefix_list_config;prefix_list_entries,,"plan: Error: Invalid for_each argument
+
+  on main.tf line 246, in resource ""aws_vpc_security_group_egress_rule"" ""rules"":
+ 246:   for_each = {
+ 247:     for idx, rule in local.effective_egress_rules : idx => rule
+ 248:     if var.create_security_group_module && local.security_group_id != """"
+ 249:   }
+    ├────────────────
+    │ local.effective_egress_rules is list of object with 1 element
+    │ local.security_group_id is a string, known only after apply
+    │ var.create_security_group_module is t"
+zeroshot-Gemini38F,tf,182,True,5,csv,evaluated,plan,7240b54ef4f7bbf4bc911e360bfd98677008674f105881e4f46eed9ad21e0668,,24,24,19,19,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,183,True,5,csv,evaluated,plan,3f49ab0bd41e22d327fa31976891b2fe3f8f88d75df9b2a20a4ad34132290187,,14,14,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,184,False,5,csv,unevaluable,,,,42,0,35,0,6,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;subnet;subnet_single;igw;igw_vpc;routing_via_igw;subnet_no_auto_ip;asg;asg_uses_lt;lt;lt_ecs_ami;lt_imdsv2;lt_public_ip;ssh_admin_cidr;key_pair;fis_api_fault;fis_api_describeimages;fis_api_service_ec2;fis_ebs;fis_cpu;fis_terminate;fis_network;fis_network_subnets;fis_by_tag;fis_no_autostop;bucket;fis_logs_to_bucket;pab_all;sse_kms;kms_cmk;sse_uses_cmk;kms_allows_log_delivery;bucket_policy;bucket_policy_log_delivery;fis_role;fis_templates_use_role;fis_role_perms;ec2_role;instance_profile;instance_ecs_policy;instance_ssm_policy;lt_uses_profile,x_kms_rotation;x_asg_subnet;x_lt_sg;x_pab_bucket;x_sg_ssh_tcp;extra_type_aws_route_table_association,"plan: Error: Insufficient stop_condition blocks
+
+  on main.tf line 472, in resource ""aws_fis_experiment_template"" ""terminate_instance"":
+ 472: resource ""aws_fis_experiment_template"" ""terminate_instance"" {
+
+At least 1 ""stop_condition"" blocks are required.
+
+Error: Unsupported block type
+
+  on main.tf line 476, in resource ""aws_fis_experiment_template"" ""terminate_instance"":
+ 476:   stop_conditions {
+
+Blocks of type ""stop_conditions"" are not expected here. Did you mean
+""stop_condition""?
+
+Error: Insuf"
+zeroshot-Gemini38F,tf,185,False,5,csv,evaluated,plan,c411c1659d93b835bf9b5b7a8906cffed6effc99741417a4b3e02637cb287cf1,,36,36,24,24,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_tenancy,
+zeroshot-Gemini38F,tf,186,False,5,csv,unevaluable,,,,24,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,transfer_server;default_public_endpoint;default_s3_storage;default_sftp_protocol;default_security_policy;endpoint_type_options;pet_name_fallback;logging_role_managed_policy;server_uses_logging_role;apigw_auth_role;apigw_auth_role_logs;cert_and_host_key;login_banners;structured_log_destinations;protocol_details;vpc_sg_port22_anywhere;eip_per_subnet;route53_cname;subdomain_default_sftp;transfer_user_per_map_entry;user_role;user_policy_s3_access;user_home_directory;ssh_keys,,"plan: Error: Unsupported argument
+
+  on main.tf line 325, in resource ""aws_transfer_server"" ""this"":
+ 325:   post_login_banner = var.post_login_banner
+
+An argument named ""post_login_banner"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 326, in resource ""aws_transfer_server"" ""this"":
+ 326:   pre_login_banner  = var.pre_login_banner
+
+An argument named ""pre_login_banner"" is not expected here.
+"
+zeroshot-Gemini38F,tf,187,False,5,csv,evaluated,plan,a9fce45403df5c6886f9f725dba43e5ac63edbcc02c57163c82571b54558aad2,,35,34,28,28,4,4,True,1.0,0.9714285714285714,1.0,1.0,0.9230769230769231,1.0,,node_sg_internode,,
+zeroshot-Gemini38F,tf,188,False,5,csv,unevaluable,,,,32,0,20,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,bucket;pab_all;pab_policy;pab_ignore;pab_restrict;pab_ref;versioning_enabled;sse_kms_default;kms_key;kms_rotation;sse_uses_key;kms_key_conditional;sse_aes256_fallback;lifecycle;lifecycle_standard_ia;lifecycle_glacier;lifecycle_deep_archive;lifecycle_expiration;lifecycle_noncurrent;logging;website;website_index;website_error;website_routing;cors;object_lock;object_lock_retention;bucket_policy;acceleration;requester_pays;acl;outputs,x_kms_deletion;x_force_destroy,"plan: Error: Unsupported argument
+
+  on main.tf line 433, in resource ""aws_s3_bucket_lifecycle_configuration"" ""this"":
+ 433:           tags   = (rule.value.tags != null && rule.value.prefix == null) ? rule.value.tags : null
+
+An argument named ""tags"" is not expected here.
+"
+zeroshot-Gemini38F,tf,189,False,5,csv,evaluated,plan,1d1a7acd4d797bd44e55d11fcb9a5614e4ed3eec7d308543d93b6361e67a097d,,15,15,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,190,False,5,csv,evaluated,plan,c8dc541314d7112b598a3eca92ff717492710d10bd1480095f7a19782762ab4d,,23,23,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,192,False,5,csv,evaluated,plan,6e5b62ce31a11d5d7696ec9e812e4bbd8a4f21aafc3aeb1f250e92775406a297,,55,55,37,37,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,193,True,5,csv,evaluated,plan,5d5daf4654068890fbd8aae6d26032460c330e3476bd1fa6bbf3aca009353878,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,194,False,5,csv,evaluated,plan,9de5444370794efe5615f2c09f410cdcc0408acdee202d04da70311a9b97f14f,,23,22,9,9,0,0,True,1.0,0.9565217391304348,,0.95,1.0,1.0,,http_routes,,
+zeroshot-Gemini38F,tf,195,False,5,csv,evaluated,plan,ad987076748da9f94e9c55499d241999993b55d9cff15139aaaafb3f208a9613,,24,21,13,12,0,0,False,0.9230769230769231,0.875,,0.8181818181818182,1.0,0.875,,bucket_name_account_region;kms_policy_principals;kms_decrypt_role_input,,
+zeroshot-Gemini38F,tf,197,True,2,csv,unevaluable,,,,8,0,4,0,0,0,False,0.0,0.0,,0.0,0.0,,,enc;enc_on;blk;blk_state;params_true;param_state;param_region;gated,,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Invalid expression
+
+  on localstack_providers_override.tf line 7, in provider ""aws"":
+   7:   region = ""${var.target_region !=  ? var.target_region : us-east-1}""
+
+Expected the start of an expression, but found an inva"
+zeroshot-Gemini38F,tf,198,True,2,csv,evaluated,plan,1889d7cb8786755eff599d1db07b922d967f4e9ca9c06f8228cf34196c956bca,,7,7,2,2,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,199,False,4,csv,unevaluable,,,,49,0,37,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket;pab_block_public_acls;pab_block_public_policy;pab_ignore_public_acls;pab_restrict_public_buckets;sse_kms;sse_cmk;kms_key;kms_cf_decrypt;kms_distribution;random_id;random_in_bucket;versioning;oac;oac_type;oac_sigv4;dist_uses_oac;dist_origin_bucket;bucket_policy;bucket_policy_bucket;policy_getobject;policy_source_arn;policy_source_arn_cond;waf;waf_allow;waf_metrics;dist_waf;dist_price;dist_ipv6;dist_root;https_default;https_ordered;cache_optimized;cache_disabled;ordered_index;err403;err404;err_ttl;err_page;acm;acm_dns;acm_validation;validation_records;alias_record;sni_only;tls_min;dist_aliases;www_flag;cert_sans,x_oac_always;x_key_rotation;x_compress;x_acm_cbd,"plan: Error: Invalid reference
+
+  on main.tf line 89, in locals:
+  89:     (var.domain_name != """" ? var.domain_name : ""webapp-template-${random_id}.bucket_suffix.hex"")
+
+A reference to a resource type must be followed by at least one attribute
+access, specifying the resource name.
+"
+zeroshot-Gemini38F,tf,200,False,5,csv,evaluated,plan,694bea8a1970cb7e1df6beb4f76c0feeb01ef9aba8f0ed325e4b471c3f121089,,34,32,26,26,2,1,True,1.0,0.9411764705882353,0.5,1.0,0.8333333333333334,1.0,,tag_author;tag_managed_by,x_subnet_no_public_ip,
+zeroshot-Gemini38F,tf,201,False,5,csv,evaluated,plan,582a361dd5be81366cc2963fcb0a745f5b25525bac3cb9ed967435c9d71a273d,,53,53,35,35,7,6,True,1.0,1.0,0.8571428571428571,1.0,1.0,1.0,,,extra_type_aws_db_parameter_group,
+zeroshot-Gemini38F,tf,204,False,4,csv,unevaluable,,,,35,0,22,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,p_cluster_tag;p_rotation;p_roles;kms;kms_desc;kms_rotation;kms_tag;secrets_count;secret_names;secret_tags;unseal_encrypt;unseal_decrypt;unseal_describekey;unseal_on_key;readtags_policy;readtags_action;keys_client;keys_nomad;keys_consul;keys_vault;policies_count;role;role_iterates;role_ec2;role_session;profile;profile_name;profile_role;attachments;attachments_gated;attach_role;out_kms;out_secrets;out_roles;out_profiles,x_role_tags,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 62, in resource ""aws_secretsmanager_secret"" ""hashistack_secrets"":
+  62:   for_each = toset(locals.secret_names)
+
+A managed resource ""locals"" ""secret_names"" has not been declared in the root
+module.
+"
+zeroshot-Gemini38F,tf,205,False,4,csv,evaluated,plan,5098d31186c5ffc836bb0c41e8634fb021e6aee28d6fc06141e41ade7a32ae0a,,22,22,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,206,False,1,csv,evaluated,plan,9a44d1105065a6b0da5f997f4a861bfcd04a7795cd8b33d3e6e37c1e8c1d9df3,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,207,True,2,csv,evaluated,plan,78d972c5c4cde75db371df5893264c33cc76e37d625c77a687e54036d324b307,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,208,False,5,csv,unevaluable,,,,18,0,10,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,detector;detector_enabled;ds_s3;ds_k8s;ds_malware;frequency;local_exec;snapshot_toggle;filters;ipsets;threatintel;publishing;kms_multi_region;kms_rotation;kms_deletion_7;replication_role;replication_policy_actions;replica_provider,x_replica_key_rotation;x_bucket_policy_guardduty;x_kms_guardduty;extra_type_aws_iam_role_policy_attachment;extra_type_aws_s3_object,"plan: Error: expected ""finding_criteria.0.criterion.1.less_than_or_equal"" to be a valid RFC3339 date, got ""3.9"": parsing time ""3.9"" as ""2006-01-02T15:04:05Z07:00"": cannot parse ""3.9"" as ""2006""
+
+  with aws_guardduty_filter.low_severity_filter,
+  on main.tf line 475, in resource ""aws_guardduty_filter"" ""low_severity_filter"":
+ 475:   finding_criteria {
+
+
+Error: invalid value for finding_criteria.0.criterion.1.less_than_or_equal (must be a positive integer value)
+
+  with aws_guardduty_filter.low_seve"
+zeroshot-Gemini38F,tf,209,False,3,csv,evaluated,plan,69735675bc41c3c887598a5bae149efe50f948ed302374f09c2df6b458fa0e30,,16,16,8,8,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,210,True,3,csv,evaluated,plan,1965f7be6fb38d9ed7da4a96471049c6c675d0f6ad5a871070984e34c7025dd7,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,211,True,3,csv,evaluated,plan,666d7996fa7a257f7f026df7c7d308bc6bec5380850d2df1e5469abc78153fab,,14,14,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,212,False,3,csv,evaluated,plan,4031592962628f92bec9d94ad7842627bbcf67732a2e68b027a3a94032c7bbbb,,23,23,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,213,True,3,csv,evaluated,plan,1080e2d6a7bcd27f723b649122df63ac894cc5d55460b0b953e88ebb47a6ff3a,,20,20,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,214,False,4,csv,evaluated,plan,c76b7e7f41a3886dadbbec1d99d72656ba51a86675bf1f68a443da93c46dfa58,,20,18,17,16,1,1,False,0.9411764705882353,0.9,1.0,1.0,1.0,0.5,,assume_policy_attached_to_superadmins;assume_policy_targets_role,,
+zeroshot-Gemini38F,tf,216,False,4,csv,evaluated,plan,a3785cbee9bf1e1ccde31077559dfa5532b33bf7ddf90793648447f8c4a18f10,,20,20,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,217,True,4,csv,evaluated,plan,2cb467d7b6fa459bfc704925951a818cee4443dba57604617a98e98980c16738,,12,11,8,8,0,0,True,1.0,0.9166666666666666,,0.8333333333333334,1.0,1.0,,label_variables,,
+zeroshot-Gemini38F,tf,218,True,4,csv,evaluated,plan,751e55ba1fb2111ede5e4db60de4a060ecb81e61a52d22c84b49647fd314bc99,,18,18,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,219,True,1,csv,evaluated,plan,c8ba5b9324dbb1a26c5984ab85c2089e00c2c8cee9c48e25526ebdfcc12b82c8,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,220,False,1,csv,unevaluable,,,,5,0,4,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,aggregator;aggregator_name;all_regions;current_account;default_tags_terraform,,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Invalid type specification
+
+  on main.tf line 13, in variable ""aws_region"":
+  13:   type        = String
+
+The keyword ""String"" is not a valid type specification.
+"
+zeroshot-Gemini38F,tf,222,True,5,csv,evaluated,plan,324f8df46eee120439709ef174f4e5f2540307a3f2acb2e09093879740080145,,44,44,17,17,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,223,False,1,csv,evaluated,plan,6f549770cd44b0cb6165bd0ebd76053433d58d4219dc2ddfecb65fdac9f44287,,8,7,7,6,0,0,False,0.8571428571428571,0.875,,1.0,1.0,0.5,,imagebuilder_policy_attached,,
+zeroshot-Gemini38F,tf,224,False,1,csv,evaluated,plan,632dc5668b8e13b1eda836726c70d58c3336a84b2d933ee9520ad1a9d50b73fa,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,225,True,1,csv,evaluated,plan,7589f476f961f8c33d27bc3c65670bbcaafdd27bb381c6f7bec1053f8ec515f0,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,226,True,2,csv,evaluated,plan,6500225d35d45c28eb37863f9a5ed87892c5e78a042ad668f09b60c7c4e51567,,11,11,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,228,False,2,csv,unevaluable,,,,16,0,12,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;vpc_cidr;vpc_name;param_name;param_region;sub_pres;sub_app;sub_data;subnets_in_vpc;igw;igw_vpc;rt;assoc_pres;assoc_rt;assoc_only_one;default_route,vpc_dns_support,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 53, in resource ""aws_vpc"" ""main"":
+  53:   cidr_block           = variable.vpc_cidr
+
+A managed resource ""variable"" ""vpc_cidr"" has not been declared in the root
+module.
+
+Error: Reference to undeclared resource
+
+  on main.tf line 58, in resource ""aws_vpc"" ""main"":
+  58:     Name = variable.vpc_name
+
+A managed resource ""variable"" ""vpc_name"" has not been declared in the root
+module.
+"
+zeroshot-Gemini38F,tf,229,False,2,csv,unevaluable,,,,10,0,7,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,role_named;role_trust_sc;launch_policy;policy_on_role;group_exists;user_exists;console_login;login_for_user;member_of_group;member_of_user,x_group_policy;x_launch_sc_actions;x_user_force_destroy,"plan: Error: Value for unconfigurable attribute
+
+  with aws_iam_user_login_profile.sc_user_profile,
+  on main.tf line 173, in resource ""aws_iam_user_login_profile"" ""sc_user_profile"":
+ 173:   password                = random_password.user_password.result
+
+Can't configure a value for ""password"": its value will be decided
+automatically based on the result of applying this configuration.
+"
+zeroshot-Gemini38F,tf,230,False,4,csv,unevaluable,,,,29,0,21,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;vpc_dns_hostnames;vpc_dns_support;vpc_cidr;vpc_name;tag_datadog;tag_scanner;subnets_public_private;subnets_multi_az;igw;igw_vpc;public_default_route;single_eip;single_nat;nat_uses_eip;nat_in_subnet;private_default_route_nat;route_tables;s3_gateway_endpoint;s3_endpoint_route_tables;endpoint_sg_443;lambda_endpoint;ebs_endpoint;interface_endpoints_type;interface_private_dns;interface_in_private_subnets;interface_uses_sg;ssm_optional_declared;ssm_flag,x_nat_public_type;x_assoc,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 81, in resource ""aws_subnet"" ""public"":
+  81:   count                   = length(locals.azs)
+
+A managed resource ""locals"" ""azs"" has not been declared in the root module.
+
+Error: Reference to undeclared resource
+
+  on main.tf line 84, in resource ""aws_subnet"" ""public"":
+  84:   availability_zone       = locals.azs[count.index]
+
+A managed resource ""locals"" ""azs"" has not been declared in the root module.
+
+Error: Reference to undeclared "
+zeroshot-Gemini38F,tf,231,False,5,csv,evaluated,plan,f641b8f1c6770a67f860e4cd866e72ccb010da5b78848ee6d3ec753210f0f0a4,,19,19,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,232,True,4,csv,evaluated,plan,2c0d5201fb63dc978addd0d9c3eeb1960eab2f859b1ac42af6c44f646e79e194,,23,23,15,15,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,233,True,4,csv,evaluated,plan,ac3d9316910c75cdf1e851ae7ae0ecca3fa73be2cd1b0527a49970cc50c90505,,24,24,18,18,2,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_optional_users_off_by_default;x_users_have_path,
+zeroshot-Gemini38F,tf,234,False,4,csv,evaluated,plan,2aebbb1016cdfd7732e8126044a52278cd63ff0133d299601df2c413d924d805,,22,21,16,15,3,3,False,0.9375,0.9545454545454546,1.0,1.0,1.0,0.8888888888888888,,policy_full_omics,,
+zeroshot-Gemini38F,tf,235,False,4,csv,evaluated,plan,b302714b2fc156b8d02fb7f9a229fcbad6f2ccb50cee4bd384942e8f44a0576f,,24,24,15,15,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,236,False,4,csv,evaluated,plan,35dbdcc872f2ee62ca5e714740a6422eb5ffaa2ded0926596e218d5dbe9bb33f,,23,23,18,18,8,4,True,1.0,1.0,0.5,1.0,1.0,1.0,,,nat_per_az;private_route_via_nat;extra_type_aws_network_acl;extra_type_aws_network_acl_rule,
+zeroshot-Gemini38F,tf,238,False,5,csv,evaluated,plan,bdf752be09390228fae233e72581c24041aa5363a2d58a806dfa79a3e0ebc472,,27,27,19,19,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,239,False,5,csv,evaluated,plan,d3557072e7d8f4d80f6da07252a46114027d33072fa01573add029dda7938fec,,27,27,19,19,4,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_imds_endpoint;x_imds_tags_off;x_ec2_source_account;x_cloudtrail_context,
+zeroshot-Gemini38F,tf,240,False,5,csv,evaluated,plan,bf59c6ba6b53af2107f0f9a137dae4f280a896a4046b61b541119785ad536daf,,31,31,19,19,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,241,False,5,csv,evaluated,plan,e6c77338fddf770822cb44d3d350f750d57fed06f1c3745f6579fbb785c25101,,33,33,23,23,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,242,False,5,csv,evaluated,plan,bd00dc651c5c8b8283b1481b1fd101042ae8f033ad7fe85c3c9c5298ab9adf7a,,27,27,16,16,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,243,False,5,csv,unevaluable,,,,36,0,24,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;vpc_name;vpc_cidr;dns_support;dns_hostnames;region_default;existing_vpc_param;existing_vpc_optional;subnets;subnet_azs;subnets_vpc;public_no_map_ip;db_subnet_group;db_subnet_group_subnets;db_subnet_group_name;igw;nat_single;nat_eip;nat_public_subnet;nat_private_route;existing_nat_param;endpoints_interface;endpoint_ec2;endpoint_ecr_api;endpoint_ecr_dkr;endpoint_s3;endpoint_logs;endpoint_sts;endpoint_elb;endpoint_asg;endpoints_private_subnets;endpoint_sg_param;endpoint_sg;endpoint_sg_name;sg_ingress_https;sg_egress_vpc,x_public_route_igw;x_assoc;x_nat_public;x_endpoint_vpc,"plan: Error: Invalid count argument
+
+  on main.tf line 304, in resource ""aws_route"" ""private_nat"":
+ 304:   count                  = length(var.existing_private_subnet_ids) == 0 && local.nat_gateway_id != null ? 1 : 0
+
+The ""count"" value depends on resource attributes that cannot be determined
+until apply, so Terraform cannot predict how many instances will be created.
+To work around this, use the -target argument to first apply only the
+resources that the count depends on.
+"
+zeroshot-Gemini38F,tf,244,False,5,csv,unevaluable,,,,46,0,27,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;dns_support;dns_hostnames;subnet;subnet_only_one;subnet_private;subnet_vpc;subnet_first_az;endpoints_interface;endpoint_ssm;endpoint_ec2messages;endpoint_ssmmessages;endpoint_logs;endpoint_private_dns;endpoint_auto_accept;endpoint_subnet;endpoint_sg_used;endpoint_sg_ingress;endpoint_sg_no_egress;instance;instance_subnet;ami_al2;ami_latest;ami_x86;ami_ebs;instance_ami_ref;imdsv2;root_encrypted;src_dst_check;instance_sg_egress;instance_sg_no_ingress;instance_sg_used;profile;role;role_ec2_trust;profile_role;instance_profile_ref;perm_ssm;perm_ssmmessages;perm_ec2messages;perm_logs;perm_kms;perm_s3;shortcode_var;role_prefix;profile_prefix,x_attach_policy;x_endpoint_policy;x_subnet_no_public,"plan: Error: Reference to undeclared resource
+
+  on main.tf line 151, in resource ""aws_vpc_endpoint"" ""interfaces"":
+ 151:   for_each = toset(locals.services)
+
+A managed resource ""locals"" ""services"" has not been declared in the root
+module.
+"
+zeroshot-Gemini38F,tf,247,False,5,csv,evaluated,plan,d8dd3257551ce29278ed2d8ba83839f1649edbf4a89e2165adfbed38daba453a,,61,59,41,41,12,6,True,1.0,0.9672131147540983,0.5,1.0,0.9310344827586207,1.0,1.0,policy_ecr;policy_logs,x_ec2_root_encrypted;x_ec2_imdsv2;extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group;extra_type_aws_route,
+zeroshot-Gemini38F,tf,248,False,5,csv,evaluated,plan,d0766a01a15a6cd21632cf0f01a04471d3db45e8f1430eceb565b1c20d8b9670,,35,35,16,16,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,249,False,5,csv,evaluated,plan,8ce745333412ff85d9adb268c6a8e89e38d281afc66dc81ab66ea36505aead8c,,39,37,18,18,0,0,True,1.0,0.9487179487179487,,1.0,1.0,0.8666666666666667,1.0,cp_egress_443;cp_egress_1025_65535,,
+zeroshot-Gemini38F,tf,250,False,5,csv,evaluated,plan,3cf3aca33630578c3ce5140706f7ab3b3c8861d67f22395197c44c1a9d82b830,,21,21,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,269,True,2,csv,evaluated,plan,e62486685517911ca46e835ad3efabaa83edc88b7a08c55254f3e3aa7efaa1df,,16,15,13,12,2,0,False,0.9230769230769231,0.9375,0.0,1.0,0.9285714285714286,1.0,,email_alias,x_idp_cognito;x_recovery_email,
+zeroshot-Gemini38F,tf,272,True,2,csv,evaluated,plan,e356c69f299893b81f2341f05feacd95f57daf9c398d73ab49682e45093d9b3c,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,286,False,3,csv,evaluated,plan,50ecd506b5b2f55e766a17cdf822f47e951691bc58662dcf307ecc4f8f34c4a9,,23,23,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,287,True,3,csv,evaluated,plan,a26cf6ee16afd69e469116a80d4f74efc10f1aadfd9acee24df9b759698ab4b7,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,289,True,4,csv,evaluated,plan,6a9786e47aff2b1e43e9bc70724ea2cf4d899e64935510108bce58c6b66f0351,,17,16,13,13,1,1,True,1.0,0.9411764705882353,1.0,1.0,1.0,0.8571428571428571,,optional_tags_default_tags,,
+zeroshot-Gemini38F,tf,311,False,4,csv,evaluated,plan,9daee9f7ecd950464a9d2b0a74ae39aa28c17573fa02a6fdf157a590c7f997de,,25,25,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,312,False,4,csv,unevaluable,,,,30,0,20,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,two_windows;scan_window_schedule;install_window_schedule;window_duration;window_cutoff;scan_target;install_target;explicit_targets_input;run_patch_baseline_tasks;task_max_concurrency;task_max_errors;scan_task_operation;scan_task_no_reboot;install_task_operation;install_task_reboot;s3_log_prefix_scanning;sns_optional;cloudwatch_optional;sns_disabled_default;cloudwatch_disabled_default;log_bucket_policy_account;baseline_os;baseline_approved_compliance;baseline_approve_after_7;baseline_non_security;baseline_severities;baseline_classifications;baseline_product;scan_patch_group;install_patch_group,window_enabled;no_unassociated_targets;task_priority_1,"plan: Error: Unsupported argument
+
+  on main.tf line 140, in resource ""aws_ssm_patch_baseline"" ""amazon_linux_2"":
+ 140:   compliance_level = ""HIGH""
+
+An argument named ""compliance_level"" is not expected here.
+"
+zeroshot-Gemini38F,tf,313,True,4,csv,evaluated,plan,0a8f58d4c49e81e2674ecb067cb142c36107d8bbaca183698602dd1f849320ca,,43,43,29,29,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,319,False,1,csv,evaluated,plan,0fe1feba2a22fdd667bbc7a54eedb335c5b2b65fcd4c1886972e82606c96b74a,,5,4,3,3,0,0,True,1.0,0.8,,0.6666666666666666,1.0,,,rule_toggle,,
+zeroshot-Gemini38F,tf,320,False,1,csv,unevaluable,,,,10,0,9,0,2,0,False,0.0,0.0,0.0,,0.0,0.0,,pool_named;username_email;auto_verify_email;mfa_off;name_required;min_len_8;client_named;no_secret;auth_flows;client_of_pool,x_admin_create_open;x_username_case_insensitive,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Missing newline after argument
+
+  on main.tf line 18, in provider ""aws"":
+  18:   region = variable ""aws_region""
+
+An argument definition must end with a newline.
+Unable to parse ""main.tf"" as HCL file: Unexpected token"
+zeroshot-Gemini38F,tf,321,True,1,csv,evaluated,plan,b4d17aabd3cd0034e4c38b81a03b87c3511c1346413575a0872ce76a9be485c2,,9,9,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,322,True,1,csv,evaluated,plan,b045b0e06bff3f83e7173ebeb11c6c351fbbcd4a0c5194f653686de46f626f2c,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,323,True,4,csv,evaluated,plan,689e2eb95e524b0c3afb2662004a146815a07f535fa59540d015f2f33307ee89,,41,41,29,29,5,3,True,1.0,1.0,0.6,1.0,1.0,1.0,,,x_state_acl;extra_type_aws_s3_bucket_ownership_controls,
+zeroshot-Gemini38F,tf,324,True,5,csv,evaluated,plan,3935b3e06d13aabd7a2304cb49ed4062293db84a03b84cd4baf2d4ade1a87a92,,27,27,17,17,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,326,False,5,csv,unevaluable,,,,62,0,31,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,six_buckets;bucket_artefacts;bucket_staging;bucket_bronze;bucket_silver;bucket_gold;bucket_logs;versioning_four;pab_all_buckets;pab_count;sse_kms;sse_count;sse_uses_key;kms_key;kms_rotation;kms_alias;alias_for_key;glue_scripts_uploaded;athena_db;athena_backed_by_silver;athena_kms;athena_uses_key;glue_role;glue_policy_glue;glue_policy_cloudwatch;glue_policy_logs;glue_policy_secrets;glue_policy_s3_rw;glue_policy_s3_write;glue_policy_s3_delete;glue_policy_s3_list;glue_policy_limited_to_buckets;glue_job_extract;glue_job_transform;extract_script;transform_script;glue_version;glue_python;glue_workers;glue_no_retries;glue_concurrency;glue_timeout;glue_temp_logs_bucket;transform_extra_modules;transform_lib_zip;transform_iceberg;sfn;sfn_sync_jobs;sfn_runs_extract_job;sfn_runs_transform_job;sfn_city;sfn_staging_bucket;sfn_bronze_silver_buckets;sfn_role_start_job;sfn_role_monitor_job;sfn_role_limited_to_jobs;sfn_uses_role;event_rule;event_hourly;event_target_sfn;event_target_role;event_role_start_execution,x_glue_catalog;x_glue_metrics;x_glue_cw_logs,"init: rce ""aws_s3_object"" ""lib_zip"":
+ 160:   content    = ""PK\x05\x06\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00""
+
+The symbol ""x"" is not a valid escape sequence selector.
+
+Error: Invalid escape sequence
+
+  on main.tf line 160, in resource ""aws_s3_object"" ""lib_zip"":
+ 160:   content    = ""PK\x05\x06\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00""
+
+The symbol ""x"" is not a valid escape sequence selector.
+
+Error: Invalid escape sequence
+
+  on main"
+zeroshot-Gemini38F,tf,327,False,5,csv,evaluated,plan,d5f86d9f64136d25e6b14d9ef3f3c7b964a3a8318e1d075cee2f8516d070f58c,,39,38,20,20,5,4,True,1.0,0.9743589743589743,0.8,1.0,0.9523809523809523,1.0,,codestar_alternative,extra_type_aws_iam_policy_attachment,
+zeroshot-Gemini38F,tf,328,True,5,csv,evaluated,plan,8248043c878b698f55fa945721af1078121c9fee68acfe4e7b2dafdfc5661b80,,18,18,14,14,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,329,True,1,csv,evaluated,plan,faa060e5512328d808f19956533ef811c7ea44bc63e421dc21d23f782c4556e1,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,330,True,1,csv,evaluated,plan,71b1d8b768c410ea6f4c3b13355b5d31a6cf483908efb294d4d85784fc2543e3,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,331,False,1,csv,evaluated,plan,ea2d4216945c02987cd99029452560912034630c2ebe0384158eafe52600f523,,8,8,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,332,False,1,csv,evaluated,plan,a49f15c189d111e330ecc190ba7deef47585fc7a59841c60b545f41e4f28a701,,5,5,3,3,0,0,True,1.0,1.0,,1.0,1.0,,1.0,,,
+zeroshot-Gemini38F,tf,333,True,2,csv,evaluated,plan,6c60663e487634102748f2ca397c6e52040f76f81fa28e7fcdc9db22fd8fb9f1,,5,5,5,5,1,0,True,1.0,1.0,0.0,1.0,1.0,,,,extra_type_aws_eks_cluster,
+zeroshot-Gemini38F,tf,334,True,2,csv,evaluated,plan,bd71c1dbd1eef98da31d50f89315db68f8f56c3495c9e5f5c1f21d71486386d5,,8,8,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_cloudwatch_log_metric_filter,
+zeroshot-Gemini38F,tf,335,False,2,csv,evaluated,plan,c72c7f4a0c0ad8a2a44ca97ed1ab3770ab0608239d29ba6b22004a97f1735204,,7,6,5,4,1,0,False,0.8,0.8571428571428571,0.0,1.0,0.8333333333333334,,,script_log_dest,x_log_dest_ordering,
+zeroshot-Gemini38F,tf,336,True,2,csv,evaluated,plan,8227b3476f08727699ce9cc4403e948a077b0ad5b64c1766399e85a1a803a141,,13,13,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,337,True,2,csv,evaluated,plan,23770f3e727c51ae585f1983d3a0a84b4d8c546e092158d74d950f7225d5e9ee,,13,13,10,10,3,0,True,1.0,1.0,0.0,,1.0,1.0,,,extra_type_aws_iam_access_key;extra_type_aws_iam_user;extra_type_aws_iam_user_login_profile,
+zeroshot-Gemini38F,tf,338,True,2,csv,evaluated,plan,ed8076b457abdfa777aae228596da0f69ba0ed3d9ed645098b83c3ef7fe10f21,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,339,False,2,csv,evaluated,plan,7718a6d71227026ace6c157200c551751452522cd5b540375bdb11d5cc6b5f19,,13,13,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,340,False,2,csv,evaluated,plan,dc0cd11c56512eea88ee0ffdb7ba93ef5ffe7415df1fb04ccf3d60347c4efa2e,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,341,False,2,csv,unevaluable,,,,17,0,9,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_dev;vpc_test;vpc_dev_name;vpc_test_name;dns_hostnames;dns_support;dev_az2;test_az2;dev_subnets;test_subnets;peering;peering_auto_accept;peering_name;dns_requester;dns_accepter;peer_routes_ref;peer_routes_count,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group;extra_type_aws_internet_gateway;extra_type_aws_route_table_association,"plan: Error: Unsupported argument
+
+  on main.tf line 278, in resource ""aws_vpc_peering_connection_options"" ""dev_test_options"":
+ 278:     allow_remote_dns_resolution = true
+
+An argument named ""allow_remote_dns_resolution"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 282, in resource ""aws_vpc_peering_connection_options"" ""dev_test_options"":
+ 282:     allow_remote_dns_resolution = true
+
+An argument named ""allow_remote_dns_resolution"" is not expected here.
+"
+zeroshot-Gemini38F,tf,342,True,2,csv,evaluated,plan,0ddcbd4c3c460216c6ad2a0dde5def3a2e7f32279ff7e6829aa706a12c7541c7,,18,18,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,343,False,2,csv,evaluated,plan,129e57f92f3dceb8acde9c084a3b6d086abba695b0146eade9195d8ff49796d3,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,344,False,2,csv,evaluated,plan,5b7a33c0d20cca4f9723984d45e7a478327be8c4163ccd56b5fcd25d65179917,,16,15,10,9,2,0,False,0.9,0.9375,0.0,1.0,0.9,1.0,1.0,cond_iss,x_tags_session;extra_type_aws_iam_role_policy_attachment,
+zeroshot-Gemini38F,tf,345,False,2,csv,evaluated,plan,8a56e9f5fab5a102444eb354fc3c598b6f9050e43aa00c6a320345bb1f93781d,,9,8,7,7,2,1,True,1.0,0.8888888888888888,0.5,,0.8888888888888888,,,inspect_mfa_cond,extra_type_aws_iam_group_policy_attachment,
+zeroshot-Gemini38F,tf,346,False,3,csv,unevaluable,,,,32,0,26,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,0.0,billing_group;billing_user;billing_member;billing_login;billing_pw8;billing_out;admin_group;admin_user;admin_member;admin_login;admin_pw8;admin_out;suport_group;suport_user;suport_member;suport_login;suport_pw8;suport_out;billing_policy;billing_attached;suport_policy;suport_attached;admin_policy;billing_billing;billing_usage;billing_budget;billing_cur;billing_pricing;suport_ec2;suport_s3;suport_cloudwatch;suport_rds,,"plan: Error: Unsupported argument
+
+  on main.tf line 183, in resource ""aws_iam_user_login_profile"" ""billing_login"":
+ 183:   password_length_decrement = 0
+
+An argument named ""password_length_decrement"" is not expected here.
+
+Error: Value for unconfigurable attribute
+
+  with aws_iam_user_login_profile.billing_login_profile,
+  on main.tf line 195, in resource ""aws_iam_user_login_profile"" ""billing_login_profile"":
+ 195:   password                = random_password.billing_password.result
+
+Can't config"
+zeroshot-Gemini38F,tf,347,True,3,csv,evaluated,plan,f12dde268ea608d4d1eb6627ca4e8bdd0ca7ac59ee9f96f46e79cf01051c3961,,11,11,6,6,3,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_efs_file_system_policy;extra_type_aws_efs_mount_target;extra_type_aws_security_group,
+zeroshot-Gemini38F,tf,348,False,3,csv,evaluated,plan,28d23d20019d4e135755250ea517ab83ab60c9b2a75a2a76b7445c6ca2e54d9b,,30,30,25,25,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,349,False,3,csv,evaluated,plan,fb4d73f358234dfbac09c6418f04897594ed759db09362a71f2cd3f2c6f8e31d,,21,21,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,350,True,3,csv,evaluated,plan,44617afe1d67c19f49083a64e6b466f24b06a62c16a71aee9dcc96ac9c958ad7,,11,11,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,351,False,3,csv,evaluated,plan,d8d3036f364ba4bd57bed560201fa84640e5c10f9ee2e3b805ace7241246a529,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,353,False,3,csv,evaluated,plan,41d90a76907e04344dc525fb9ec64421d97bd2d48826c8c1681a569e226dfa67,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,354,True,3,csv,evaluated,plan,2d81d80dd6b7d3c129e80419c8f46292db1708846bc78c4a38f8d8cd99f99354,,22,22,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,355,True,3,csv,evaluated,plan,053a0d2fc76d150c7f97c5d861517d4fde3656f1a2ea9fee897c9e1836fd5185,,10,10,7,7,2,2,True,1.0,1.0,1.0,1.0,1.0,,,,,
+zeroshot-Gemini38F,tf,356,True,3,csv,evaluated,plan,e60ef3a4e64f8c25aba1b3d06039d70dbe71be27584b114abf46bce0591fd1c9,,28,28,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,357,False,3,csv,evaluated,plan,5bbc47a81cff994fcf4b39cdc7f7c54a554b6b04493629e114e22e033eb0026f,,25,25,23,23,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,358,True,3,csv,evaluated,plan,c4ee008f5448c6999e9d9e66aed100337a5df8556d161b5f8450597dfa5b00ca,,15,15,13,13,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,extra_type_aws_s3_bucket_object,
+zeroshot-Gemini38F,tf,359,False,3,csv,evaluated,plan,6f5638090b981638c86b7d6da72a86f0f2d5bc97fb661e99e214e3759abb8429,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,360,False,4,csv,evaluated,plan,fbe1b905395ac6710556c45b93e23270097aa4f13d5f660ff3cf54ef784cea65,,35,35,20,20,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,361,True,4,csv,evaluated,plan,5c092c34d1395351f04cb286b9d260dac5ea0f0e9833f47b73fd2ddc7ac76061,,38,38,20,20,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,362,False,4,csv,unevaluable,,,,54,0,31,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,ce_name;tagged_workspace;vpc;priv;pub;priv_vpc;pub_vpc;subnets_second_az;no_auto_ip;igw;igw_vpc;public_route;nat;nat_eip;nat_public;private_route_nat;private_assoc;ce_managed;ce_enabled;ce_ec2;ce_private;ce_alloc;ce_optimal;ce_al2023;ce_min;ce_max;ce_sg;sg_https_egress;sg_egress_only;sg_egress_only_port;queue;queue_name;queue_enabled;queue_priority;queue_ce;bucket;pab;sse_kms;kms_rot;sse_key;instance_profile;profile_role;ecs_managed;ecs_s3_policy;ecs_s3_attached;pol_read;pol_put;pol_delete;pol_decrypt;pol_gdk;pol_kms_ref;pol_bucket_ref;batch_service_policy;batch_service_role,x_nat_igw;x_instance_role_in_ce,"plan: Error: Unsupported argument
+
+  on main.tf line 356, in resource ""aws_batch_compute_environment"" ""compute_environment"":
+ 356:     image_type          = ""ECS_AL2023""
+
+An argument named ""image_type"" is not expected here.
+"
+zeroshot-Gemini38F,tf,363,False,4,csv,evaluated,plan,d56f5b1ec3c7e7eda77bbe31e5ff48b996f93220cbeac9835067de5227692e58,,18,18,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,364,False,4,csv,unevaluable,,,,38,0,27,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,pool;admin_only;recovery;invite_email;invite_sms;ssm;ssm_string;ssm_pool;domain;domain_pool;clients_six;client_uds;client_jh;client_a2a;client_dev;client_hy;client_lhy;clients_pool;flow_code;flow_enabled;scope_email;scope_openid;idp_cognito;callback_urls;logout_urls;url_variables;secret_uds;secret_jh;secret_a2a;secret_dev;nosecret_hy;nosecret_lhy;nopass_a2a;nopass_dev;group_admin;group_pool_admin;group_viewer;group_pool_viewer,x_srp;x_refresh;x_ssm_overwrite,"plan: Error: Unsupported argument
+
+  on main.tf line 152, in resource ""aws_cognito_user_group"" ""admin"":
+ 152:   priority     = 1
+
+An argument named ""priority"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 159, in resource ""aws_cognito_user_group"" ""viewer"":
+ 159:   priority     = 2
+
+An argument named ""priority"" is not expected here.
+"
+zeroshot-Gemini38F,tf,366,False,4,csv,evaluated,plan,fdef744de5196ade96d03986fe85e2c51024eabc063227c732963ceea97d0188,,30,30,14,14,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-Gemini38F,tf,367,False,4,csv,evaluated,plan,6c9ac30b936d3d68dcc213cd6c8baf2d856d81516362ea80f2628cb372d533db,,28,28,19,19,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Gemini38F,tf,368,False,5,csv,unevaluable,,,,33,0,18,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_cidr;vpc_dns;subnet_cidr;subnet_no_auto_public_ip;subnet_in_vpc;igw_exists;default_route_to_igw;instance_type;instance_name;ami_ubuntu;instance_in_subnet;instance_monitoring;instance_public_ip;root_volume_encrypted_10_gp2;imdsv2_required;key_pair_named;key_pair_from_supplied_public_key;instance_uses_key_pair;eip_attached;iam_role_ec2_assumable;instance_profile_for_role;instance_uses_profile;sg_exists_for_instance;sg_egress_to_vpc_cidr;sg_egress_only_vpc;sg_no_ingress;alarm_metric;alarm_maximum_60s;alarm_threshold_periods;alarm_reboots_instance;alarm_on_instance;optional_ebs_volumes_declared;optional_enis_with_eips_declared,x_subnet_associated_with_route_table;x_eip_domain_vpc;x_instance_source_dest_check;extra_type_aws_network_interface_attachment;extra_type_aws_volume_attachment,"plan: Error: Your query returned no results. Please change your search criteria and try again.
+
+  with data.aws_ami.ubuntu_2204,
+  on main.tf line 198, in data ""aws_ami"" ""ubuntu_2204"":
+ 198: data ""aws_ami"" ""ubuntu_2204"" {
+
+"
+zeroshot-Gemini38F,tf,369,False,5,csv,evaluated,plan,0789ad985f305d6c072825abfad35793bc7796a4f126438e410a68acf6debbcf,,25,24,14,14,0,0,True,1.0,0.96,,1.0,1.0,0.8333333333333334,,policy_scoped_to_buckets_and_keys,,
+zeroshot-Gemini38F,tf,370,False,5,csv,unevaluable,,,,23,0,12,0,4,0,False,0.0,0.0,0.0,0.0,0.0,,,detector_exists_enabled;publish_frequency;detector_tag_repo_url;feature_s3_data_events;feature_rds_login;feature_lambda_network;feature_eks_audit;feature_ebs_malware;runtime_monitoring_enabled;runtime_eks_agent_disabled;runtime_ecs_agent_disabled;runtime_ec2_agent_disabled;cli_malware_scan_settings;cli_snapshots_not_retained;optional_findings_filter;optional_ipset;optional_threatintelset;optional_malware_plan;optional_publishing_destination;optional_export_kms;optional_export_replication;optional_features_not_created_by_default;export_resources_not_created_by_default,extra_type_aws_iam_policy;extra_type_aws_iam_role_policy_attachment;extra_type_aws_iam_service_linked_role;extra_type_aws_s3_object,"plan: Error: expected ""finding_criteria.0.criterion.0.greater_than_or_equal"" to be a valid RFC3339 date, got ""4.0"": parsing time ""4.0"" as ""2006-01-02T15:04:05Z07:00"": cannot parse ""4.0"" as ""2006""
+
+  with aws_guardduty_filter.example,
+  on main.tf line 190, in resource ""aws_guardduty_filter"" ""example"":
+ 190:     criterion {
+
+
+Error: invalid value for finding_criteria.0.criterion.0.greater_than_or_equal (must be a positive integer value)
+
+  with aws_guardduty_filter.example,
+  on main.tf line 190,"

@@ -84,7 +84,7 @@ def normalize_plan_only(lang: str, template) -> dict:
     if cp.exists():
         inp = json.loads(cp.read_text())
         if inp['meta'].get('mode') == 'plan':
-            return inp
+            return ic.refresh_tf_declared(inp, t)
     try:
         inp = ic.normalize_tf({'main.tf': t}, allow_static=False)
     except Exception as e:

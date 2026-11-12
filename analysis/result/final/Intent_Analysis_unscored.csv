@@ -1,0 +1,44 @@
+lang_,system,model,row_number,intent_status,reason
+CFN,Zero-shot,DeepSeek-V4-Flash,28,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,29,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,45,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,48,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,77,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 1
+CFN,Zero-shot,DeepSeek-V4-Flash,82,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,105,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,DeepSeek-V4-Flash,112,unevaluable,not a CloudFormation template (no Resources mapping)
+CFN,Zero-shot,DeepSeek-V4-Flash,117,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,124,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,143,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,177,unevaluable,not a CloudFormation template (no Resources mapping)
+CFN,Zero-shot,DeepSeek-V4-Flash,198,unevaluable,"CFN parse error: [[E0000: Parsing error found when parsing the template] (Unhashable type ""{'Fn::Sub': '${OIDC"
+CFN,Zero-shot,DeepSeek-V4-Flash,242,unevaluable,not a CloudFormation template (no Resources mapping)
+CFN,Zero-shot,DeepSeek-V4-Flash,244,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,251,unevaluable,"CFN parse error: [[E0000: Parsing error found when parsing the template] (Unhashable type ""{'Fn::Sub': '${Pool"
+CFN,IaCGen-MAS,GLM-5.3-Flash,155,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,21,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,53,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,85,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,124,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 1
+CFN,Zero-shot,GLM-5.3-Flash,128,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,GLM-5.3-Flash,155,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (Duplicate found 'AllowedOAuthFlows' 
+CFN,Zero-shot,GLM-5.3-Flash,209,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 2
+CFN,Zero-shot,GLM-5.3-Flash,211,unevaluable,cannot use 'dict' as a dict key (unhashable type: 'dict')
+CFN,Zero-shot,GLM-5.3-Flash,215,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,247,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,266,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (Duplicate found 'NoEcho' (line 16)) 
+CFN,Zero-shot,Gemini-3.8-Flash,7,unevaluable,"CFN parse error: [[E0000: Parsing error found when parsing the template] (Unhashable type ""{'Ref': 'AttributeK"
+CFN,Zero-shot,Gemini-3.8-Flash,36,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,Gemini-3.8-Flash,158,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,Gemini-3.8-Flash,247,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 1
+TF,IaCGen-MAS,DeepSeek-V4-Flash,144,unevaluable,"plan: Error: Missing required argument on main.tf line 146, in data ""aws_iam_policy_document"" ""kms_key"": 146: "
+TF,IaCGen-MAS,DeepSeek-V4-Flash,208,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,IaCGen-MAS,DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS,GLM-5.3-Flash,185,unevaluable,"plan: Error: Insufficient operating_regions blocks on main.tf line 261, in resource ""aws_vpc_ipam"" ""main"": 261"
+TF,IaCGen-MAS,GLM-5.3-Flash,192,unevaluable,"plan: Error: Invalid resource type on main.tf line 375, in resource ""aws_cloudwatch_synthetics_canary"" ""vpc_ca"
+TF,IaCGen-MAS,GLM-5.3-Flash,197,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,IaCGen-MAS,GLM-5.3-Flash,208,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,IaCGen-MAS,GLM-5.3-Flash,249,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,IaCGen-MAS,GLM-5.3-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS,GLM-5.3-Flash,370,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,IaCGen-MAS,Gemini-3.8-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a

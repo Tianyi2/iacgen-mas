@@ -1,0 +1,19 @@
+lang,system,model,passed,passed_strict,passed_not_strict,failed_strict,failed_not_strict,passed_missing_intent_pct
+CFN,IaCGen-MAS,DeepSeek-V4-Flash,247.0,191.0,56.0,2.0,1.0,22.7
+CFN,Zero-shot,DeepSeek-V4-Flash,97.0,94.0,3.0,113.0,40.0,3.1
+CFN,IaCGen-MAS,GLM-5.3-Flash,235.0,176.0,59.0,7.0,8.0,25.1
+CFN,Zero-shot,GLM-5.3-Flash,68.0,61.0,7.0,102.0,80.0,10.3
+CFN,IaCGen-MAS,Gemini-3.8-Flash,248.0,211.0,37.0,0.0,2.0,14.9
+CFN,Zero-shot,Gemini-3.8-Flash,126.0,119.0,7.0,98.0,26.0,5.6
+CFN,IaCGen-MAS,Claude-Opus-5.5,246.0,223.0,23.0,2.0,2.0,9.3
+CFN,Zero-shot,Claude-Opus-5.5,159.0,155.0,4.0,82.0,9.0,2.5
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,227.0,203.0,24.0,10.0,13.0,10.6
+CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,214.0,172.0,42.0,26.0,10.0,19.6
+CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,234.0,167.0,67.0,4.0,12.0,28.6
+CFN,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,236.0,181.0,55.0,8.0,6.0,23.3
+TF,IaCGen-MAS,DeepSeek-V4-Flash,246.0,205.0,41.0,1.0,3.0,16.7
+TF,IaCGen-MAS,GLM-5.3-Flash,246.0,198.0,48.0,1.0,3.0,19.5
+TF,IaCGen-MAS,Gemini-3.8-Flash,249.0,231.0,18.0,1.0,0.0,7.2
+CFN,IaCGen,DeepSeek-V4-Flash,181.0,143.0,38.0,45.0,24.0,21.0
+CFN,IaCGen + gate,DeepSeek-V4-Flash,216.0,174.0,42.0,18.0,16.0,19.4
+CFN,IaCGen-MAS without Retriever,Claude-Opus-5.5,244.0,209.0,35.0,5.0,1.0,14.3

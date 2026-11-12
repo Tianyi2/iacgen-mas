@@ -494,6 +494,32 @@ def _hcl_locals(files: dict[str, str]) -> dict[str, list[str]]:
     return out
 
 
+_LOCAL_LITERAL = re.compile(r'^[ \t]*([A-Za-z_][\w-]*)[ \t]*=[ \t]*"((?:[^"\\$]|\\.|\$(?!\{))*)"[ \t]*(?:#.*|//.*)?$', re.M)
+
+
+def _hcl_local_literals(files: dict[str, str]) -> dict[str, str]:
+    out = {}
+    for t in files.values():
+        for m in re.finditer(r'\blocals\s*\{', t):
+            i, depth = m.end(), 1
+            while i < len(t) and depth:
+                depth += {'{': 1, '}': -1}.get(t[i], 0)
+                i += 1
+            for am in _LOCAL_LITERAL.finditer(t[m.end():i - 1]):
+                out[am.group(1)] = am.group(2)
+    return out
+
+
+def _subst_local_literals(v, lits: dict[str, str]):
+    if isinstance(v, str):
+        return re.sub(r'\$\{local\.([\w-]+)\}', lambda m: lits.get(m.group(1), m.group(0)), v) if '${local.' in v else v
+    if isinstance(v, list):
+        return [_subst_local_literals(x, lits) for x in v]
+    if isinstance(v, dict):
+        return {k: _subst_local_literals(x, lits) for k, x in v.items()}
+    return v
+
+
 def tf_declared(files: dict[str, str]) -> list[dict]:
     try:
         doc, _, _ = _tf_static_doc(files)
@@ -504,6 +530,7 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
         bodies = {}
     out = []
     locals_ = _hcl_locals(files)
+    local_lits = _hcl_local_literals(files)
     for t in files.values():
         for m in re.finditer(r'^\s*(resource|data)\s+"([^"]+)"\s+"([^"]+)"\s*\{', t, re.M):
             i, depth = m.end(), 1
@@ -512,7 +539,7 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
                 i += 1
             gate = re.search(r'^\s*(count|for_each)\s*=\s*(.+)$', t[m.end():i], re.M)
             rtype = m.group(2) if m.group(1) == 'resource' else f'data.{m.group(2)}'
-            body = bodies.get((rtype, m.group(3)), {})
+            body = _subst_local_literals(bodies.get((rtype, m.group(3)), {}), local_lits)
             cfgaddr = f'{rtype}.{m.group(3)}'
             refs = _static_refs(body, locals_) if body else set(
                 '.'.join(x.split('.')[:3 if x.startswith('data.') else 2])
@@ -662,13 +689,164 @@ def _hcl_unwrap(d: dict) -> dict:
     return out
 
 
-def _tf_static_doc(files: dict[str, str]):
+_HCL_REF = re.compile(r'[A-Za-z_][\w-]*(?:\.[\w-]+|\[[^\]]*\])*')
+
+
+def _hcl_expr_to_repr(text: str) -> str:
+    out, stack, i, n = [], [], 0, len(text)
+    lit = lambda: bool(stack) and stack[-1] in '{['
+    while i < n:
+        c = text[i]
+        if c == '"':
+            j, depth = i + 1, 0
+            while j < n and not (text[j] == '"' and depth == 0):
+                if text[j] == '\\':
+                    j += 2
+                    continue
+                if text.startswith('${', j):
+                    depth += 1
+                elif text[j] == '}' and depth:
+                    depth -= 1
+                j += 1
+            raw = text[i:j + 1]
+            k = j + 1
+            while k < n and text[k] in ' \t\r\n':
+                k += 1
+            if lit():
+                body = raw[1:-1].replace("'", "\\'")
+                if stack[-1] == '{' and k < n and text[k] == '=' and text[k + 1:k + 2] != '=':
+                    out.append(f"'{body}': ")
+                    i = k + 1
+                    while i < n and text[i] in ' \t':
+                        i += 1
+                    continue
+                out.append(f"'{body}'")
+            else:
+                out.append(raw)
+            i = j + 1
+        elif c.isalpha() or c == '_':
+            m = _HCL_REF.match(text, i)
+            tok, k = m.group(0), m.end()
+            kk = k
+            while kk < n and text[kk] in ' \t\r\n':
+                kk += 1
+            if stack and stack[-1] == '{' and kk < n and text[kk] == '=' and text[kk + 1:kk + 2] != '=' and '.' not in tok:
+                out.append(f"'{tok}': ")
+                i = kk + 1
+                while i < n and text[i] in ' \t':
+                    i += 1
+            elif tok in ('true', 'false', 'null'):
+                out.append({'true': 'True', 'false': 'False', 'null': 'None'}[tok])
+                i = k
+            elif tok in ('for', 'in', 'if', 'else') or (kk < n and text[kk] == '('):
+                out.append(tok)
+                i = k
+            elif lit():
+                out.append("'${" + tok + "}'")
+                i = k
+            else:
+                out.append(tok)
+                i = k
+        else:
+            if c in '{[(':
+                stack.append(c)
+            elif c in '}])' and stack:
+                stack.pop()
+            out.append(c)
+            i += 1
+    return ''.join(out)
+
+
+def _hcl_whole_interp(v: str):
+    if not (v.startswith('${') and v.endswith('}')):
+        return None
+    depth, i = 0, 0
+    while i < len(v):
+        if v.startswith('${', i):
+            depth += 1
+            i += 2
+            continue
+        ch = v[i]
+        if ch == '"':
+            j = i + 1
+            while j < len(v) and v[j] != '"':
+                j += 2 if v[j] == '\\' else 1
+            i = j + 1
+            continue
+        if ch == '{':
+            depth += 1
+        elif ch == '}':
+            depth -= 1
+            if depth == 0:
+                return v[2:i] if i == len(v) - 1 else None
+        i += 1
+    return None
+
+
+def _hcl8_dq(v):
+    if isinstance(v, str):
+        if len(v) >= 2 and v[0] == '"' and v[-1] == '"':
+            return v[1:-1].replace('\\"', '"')
+        inner = _hcl_whole_interp(v)
+        if inner is not None:
+            return '${' + _hcl_expr_to_repr(inner) + '}'
+        return v
+    if isinstance(v, list):
+        return [_hcl8_dq(x) for x in v]
+    if isinstance(v, dict):
+        out = {}
+        for k, x in v.items():
+            if str(k).startswith('__'):
+                continue
+            km = re.fullmatch(r'\$\{\((.*)\)\}', k, re.S) if isinstance(k, str) else None
+            out[km.group(1) if km else _hcl8_dq(k)] = _hcl8_dq(x)
+        return out
+    return v
+
+
+def _hcl8_body(body: dict) -> dict:
+    out = {}
+    for k, v in body.items():
+        if str(k).startswith('__'):
+            continue
+        if k == 'dynamic' and isinstance(v, list):
+            out[k] = [{_hcl8_dq(lbl): _hcl8_body(b) for lbl, b in e.items() if isinstance(b, dict)}
+                      for e in v if isinstance(e, dict)]
+        elif isinstance(v, list) and v and all(isinstance(e, dict) and '__is_block__' in e for e in v):
+            out[k] = [_hcl8_body(e) for e in v]
+        else:
+            out[k] = [_hcl8_dq(v)]
+    return out
+
+
+def _hcl8_to_04(d: dict) -> dict:
+    out = {}
+    for kind, blocks in d.items():
+        if kind in ('resource', 'data'):
+            out[kind] = [{_hcl8_dq(t): {_hcl8_dq(nm): _hcl8_body(b) for nm, b in named.items()}
+                          for t, named in blk.items()} for blk in blocks]
+        elif kind in ('variable', 'output', 'provider'):
+            out[kind] = [{_hcl8_dq(nm): _hcl8_body(b) for nm, b in blk.items() if isinstance(b, dict)}
+                         for blk in blocks]
+        else:
+            out[kind] = blocks
+    return out
+
+
+def _hcl_loads(t: str) -> dict:
     import hcl2
+    d = hcl2.loads(t)
+    if '__is_block__' in repr(d):
+        d = _hcl8_to_04(d)
+    return d
+
+
+def _tf_static_doc(files: dict[str, str]):
     doc = {'resource': [], 'data': [], 'variable': [], 'output': []}
     warnings = []
     for n, t in files.items():
         try:
-            d = hcl2.loads(t)
+            d = _hcl_loads(t)
         except Exception as e:
             warnings.append(f'hcl2 parse failed for {n}: {str(e)[:200]}')
             continue
@@ -1234,6 +1412,12 @@ def strip_fences(text: str) -> str:
     return m.group(1) if m else text
 
 
+def refresh_tf_declared(inp: dict, template: str) -> dict:
+    inp['resources'] = [r for r in inp['resources'] if r.get('type') != '__declared__'] + \
+        tf_declared({'main.tf': strip_fences(str(template)).strip()})
+    return inp
+
+
 def normalize_candidate(lang: str, template: str) -> dict:
     if template is None or (isinstance(template, float) and template != template):
         raise ValueError('empty template')
@@ -1243,7 +1427,8 @@ def normalize_candidate(lang: str, template: str) -> dict:
     key = sha(f'{lang}\nv{ADAPTER_VERSION}\n{template}')
     cp = CACHE / 'candidates' / lang / f'{key}.json'
     if cp.exists():
-        return json.loads(cp.read_text())
+        inp = json.loads(cp.read_text())
+        return refresh_tf_declared(inp, template) if lang == 'tf' else inp
     inp = normalize_cfn(template) if lang == 'cfn' else normalize_tf({'main.tf': template})
     inp['meta']['cache_key'] = key
     cp.parent.mkdir(parents=True, exist_ok=True)

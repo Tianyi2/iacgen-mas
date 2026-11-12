@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 import json
 import sys
 import tempfile
@@ -210,6 +209,26 @@ variable "n" { default = "api" }'''
     sp3 = {'checks': [{'id': 'c', 'kind': 'exists', 'tier': 'core', 'select': SG}]}
     if ic.add_extra_type_checks(sp3, fx) != ['aws_vpc', 'aws_kms_key'] or ic.add_extra_type_checks(sp3, fx):
         failures.append('add_extra_type_checks wrong or not idempotent')
+
+    tf_src = (
+        'locals {\n  prefix = "log-group-"\n}\n'
+        'resource "aws_cloudwatch_log_group" "g" {\n'
+        '  name = "${local.prefix}${random_pet.s.id}"\n'
+        '  tags = { (var.k) = null_resource.a.id }\n}\n'
+        'resource "aws_efs_file_system_policy" "p" {\n'
+        '  policy = jsonencode({ Effect = "Allow", Principal = { AWS = "*" }, Action = "elasticfilesystem:*", '
+        'Resource = aws_efs_file_system.f.arn })\n}\n'
+        'resource "aws_s3_bucket_server_side_encryption_configuration" "e" {\n'
+        '  rule {\n    apply_server_side_encryption_by_default {\n      kms_master_key_id = aws_kms_key.k.arn\n    }\n  }\n}\n')
+    props = {d['values']['type']: d['values'].get('properties') or {} for d in ic.tf_declared({'main.tf': tf_src})}
+    lg = props.get('aws_cloudwatch_log_group', {})
+    pol = str(props.get('aws_efs_file_system_policy', {}).get('policy', ''))
+    enc = str(props.get('aws_s3_bucket_server_side_encryption_configuration', {}).get('rule'))
+    if not (str(lg.get('name', '')).startswith('log-group-${random_pet.s.id}')
+            and '${null_resource.a.id}' in str(lg.get('tags'))
+            and "'Action': 'elasticfilesystem:*'" in pol and "'Principal': {'AWS': '*'}" in pol
+            and '${aws_efs_file_system.f.arn}' in pol and '${aws_kms_key.k.arn}' in enc):
+        failures.append(f'tf_declared properties wrong (python-hcl2 shape or local literal): {lg} {pol} {enc}')
 
     if failures:
         print('FAILED:\n  ' + '\n  '.join(failures))
