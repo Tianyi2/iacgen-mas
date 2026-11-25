@@ -1,0 +1,33 @@
+## CloudFormation (DeepSeek-V4-Flash unless stated)
+- IaCGen-MAS: passItr@1/3/5/10/15 = 19.2 / 62.4 / 80.0 / 93.2 / 98.8
+- OpenCode + Validator: passItr@1/3/5/10/15 = 31.6 / 70.4 / 82.0 / 88.0 / 90.8
+- IaCGen + gate: passItr@1/3/5/10/15 = 19.6 / 58.4 / 72.0 / 84.0 / 86.4
+- IaCGen: passItr@1/3/5/10/15 = 20.0 / 48.8 / 63.2 / 68.8 / 72.4
+- OpenCode (AWS CLI): 85.6
+- Zero-shot: 38.8
+- vs OpenCode + Validator (same budget): IaCGen-MAS ahead from n = 7, significantly better (Holm) from n = 13; baseline significantly better at n = 1; difference at n = 15: +8.0 [+4.7, +12.1] pp (McNemar p = <0.001)
+- vs IaCGen + gate (same budget): IaCGen-MAS ahead from n = 2, significantly better (Holm) from n = 4; baseline significantly better at n = -; difference at n = 15: +12.4 [+8.6, +17.0] pp (McNemar p = <0.001)
+- vs IaCGen (same budget): IaCGen-MAS ahead from n = 2, significantly better (Holm) from n = 3; baseline significantly better at n = -; difference at n = 15: +26.4 [+21.0, +32.2] pp (McNemar p = <0.001)
+- vs OpenCode (AWS CLI) (final result): IaCGen-MAS ahead from n = 7, significantly better (Holm) from n = 11; baseline significantly better at n = 1, 2, 3, 4; difference at n = 15: +13.2 [+9.1, +18.0] pp (McNemar p = <0.001)
+- vs Zero-shot (final result): IaCGen-MAS ahead from n = 2, significantly better (Holm) from n = 3; baseline significantly better at n = 1; difference at n = 15: +60.0 [+53.6, +65.8] pp (McNemar p = <0.001)
+- nAUC: IaCGen-MAS minus OpenCode + Validator = +0.5 pp [-2.9 to 4.0], Wilcoxon p = 0.130
+- nAUC: IaCGen-MAS minus IaCGen + gate = +8.0 pp [4.5 to 11.7], Wilcoxon p = <0.001
+- nAUC: IaCGen-MAS minus IaCGen = +19.7 pp [15.2 to 24.4], Wilcoxon p = <0.001
+- nAUC: IaCGen-MAS minus Zero-shot = +42.2 pp [36.2 to 48.0], Wilcoxon p = <0.001
+- nAUC of IaCGen-MAS per model: DeepSeek-V4-Flash 81.0, GLM-5.3-Flash 77.9, Gemini-3.8-Flash 92.6, Claude-Opus-5.5 94.8
+- Spread across the four models: 43.2 pp at n = 1, 17.6 at n = 5, 5.2 at n = 15 (Cochran's Q p = <0.001 / <0.001 / <0.001)
+- First template vs zero-shot: DeepSeek-V4-Flash 19.2 vs 38.8 (p_Holm = <0.001); GLM-5.3-Flash 18.4 vs 27.2 (p_Holm = 0.032); Gemini-3.8-Flash 49.2 vs 50.4 (p_Holm = 1.000); Claude-Opus-5.5 61.6 vs 63.6 (p_Holm = 1.000)
+
+## Terraform (DeepSeek-V4-Flash unless stated)
+- IaCGen-MAS: passItr@1/3/5/10/15 = 40.0 / 74.0 / 84.4 / 95.2 / 98.4
+- OpenCode + Validator: passItr@1/3/5/10/15 = 53.6 / 84.0 / 89.6 / 95.2 / 96.8
+- OpenCode (AWS CLI): 89.2
+- Zero-shot: 44.4
+- vs OpenCode + Validator (same budget): IaCGen-MAS ahead from n = 11, significantly better (Holm) from n = never; baseline significantly better at n = 1, 2, 3; difference at n = 15: +1.6 [-0.5, +4.2] pp (McNemar p = 0.219)
+- vs OpenCode (AWS CLI) (final result): IaCGen-MAS ahead from n = 7, significantly better (Holm) from n = 11; baseline significantly better at n = 1, 2, 3; difference at n = 15: +9.2 [+5.9, +13.4] pp (McNemar p = <0.001)
+- vs Zero-shot (final result): IaCGen-MAS ahead from n = 2, significantly better (Holm) from n = 2; baseline significantly better at n = -; difference at n = 15: +54.0 [+47.6, +60.0] pp (McNemar p = <0.001)
+- nAUC: IaCGen-MAS minus OpenCode + Validator = -3.6 pp [-6.6 to -0.6], Wilcoxon p = <0.001
+- nAUC: IaCGen-MAS minus Zero-shot = +41.5 pp [35.4 to 47.4], Wilcoxon p = <0.001
+- nAUC of IaCGen-MAS per model: DeepSeek-V4-Flash 85.9, GLM-5.3-Flash 80.9, Gemini-3.8-Flash 89.1, Claude-Opus-5.5 97.2
+- Spread across the four models: 56.0 pp at n = 1, 16.4 at n = 5, 1.6 at n = 15 (Cochran's Q p = <0.001 / <0.001 / 0.063)
+- First template vs zero-shot: DeepSeek-V4-Flash 40.0 vs 44.4 (p_Holm = 0.744); GLM-5.3-Flash 20.8 vs 29.6 (p_Holm = 0.041); Gemini-3.8-Flash 20.4 vs 38.4 (p_Holm = <0.001); Claude-Opus-5.5 76.4 vs 71.2 (p_Holm = 0.316)

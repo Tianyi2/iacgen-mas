@@ -1,0 +1,5 @@
+lang,baseline,both_pass,mas_mean,base_mean,mas_median,base_median,mas_fewer,base_fewer,ties,wilcoxon_p
+CFN,OpenCode + Validator,226,3.48,2.7,2.0,2.0,49,104,73,<0.001
+CFN,IaCGen + gate,216,3.32,3.34,2.0,2.0,73,73,70,0.822
+CFN,IaCGen,180,2.98,3.32,2.0,2.0,66,56,58,0.243
+TF,OpenCode + Validator,241,2.88,2.11,2.0,1.0,40,102,99,<0.001

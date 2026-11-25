@@ -1,0 +1,8 @@
+experiment,scenario,run_day,validity,signature
+TF_RealAWS_OneShot_DSV4F,72,2026-10-05,invalid_environment,InvalidKMSKey.InvalidState
+TF_RealAWS_OneShot_DSV4F,152,2026-10-05,invalid_environment,InvalidKMSKey.InvalidState
+TF_RealAWS_OpenCode_DSV4F,287,2026-10-07,invalid_environment,VpcLimitExceeded
+CFN_RealAWS_Opus55,174,2026-10-08,valid_fail,PendingDeletion
+CFN_RealAWS_Opus55,1,2026-10-09,invalid_environment,VPC_QUOTA_EXHAUSTED
+TF_RealAWS_ZeroShot_Opus55,72,2026-10-09,invalid_environment,InvalidKMSKey.InvalidState
+TF_RealAWS_ZeroShot_Opus55,152,2026-10-09,invalid_environment,InvalidKMSKey.InvalidState

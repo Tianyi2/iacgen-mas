@@ -1,0 +1,15 @@
+lang,system,model,nAUC_pct,mean_iters_to_pass_fail16,mas_minus_this_pp,ci95,wilcoxon_p
+CFN,IaCGen-MAS,DSV4F,81.0,3.86,,,
+CFN,IaCGen-MAS,GLM53F,77.9,4.31,,,
+CFN,IaCGen-MAS,Gemini38F,92.6,2.11,,,
+CFN,IaCGen-MAS,Opus55,94.8,1.78,,,
+CFN,OpenCode + Validator,DSV4F,80.5,3.93,0.5,-2.9 to 4.0,0.130
+CFN,IaCGen + gate,DSV4F,72.9,5.06,8.0,4.5 to 11.7,<0.001
+CFN,IaCGen,DSV4F,61.2,6.82,19.7,15.2 to 24.4,<0.001
+CFN,Zero-shot,DSV4F,38.8,10.18,42.2,36.2 to 48.0,<0.001
+TF,IaCGen-MAS,DSV4F,85.9,3.12,,,
+TF,IaCGen-MAS,GLM53F,80.9,3.87,,,
+TF,IaCGen-MAS,Gemini38F,89.1,2.63,,,
+TF,IaCGen-MAS,Opus55,97.2,1.42,,,
+TF,OpenCode + Validator,DSV4F,89.5,2.57,-3.6,-6.6 to -0.6,<0.001
+TF,Zero-shot,DSV4F,44.4,9.34,41.5,35.4 to 47.4,<0.001

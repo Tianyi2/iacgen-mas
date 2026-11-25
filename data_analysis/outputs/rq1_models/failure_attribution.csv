@@ -1,0 +1,8 @@
+lang,scenario,model,cause,evidence
+CFN,1,Claude,Environment,Harness VPC-quota guard refused every deployment; the template creates no VPC. Now labelled invalid_environment (the finaliser used to miss VPC_QUOTA_EXHAUSTED).
+CFN,174,Claude,Environment,Account default EBS key unusable (PendingDeletion; InvalidKMSKey in other runs that week). Claude diagnosed it; whether it would pass otherwise is unknown.
+CFN,210,Claude,Request vs. checks,Parameters without defaults cannot deploy in the harness. Claude keeps the requirement; the others drop it (intent check params_no_default).
+CFN,99,Claude,Request vs. checks,"Build needs internet egress and a public AMI. Claude documents exceptions; the others break the build, hide the egress, and drop public sharing."
+CFN,6,Gemini,Model,Repeats Cloud WAN policy errors that name the exact field; Claude fixes them in one turn.
+CFN,174,Gemini,Model,"Non-existent Elastic Beanstalk solution stack, resubmitted nearly unchanged; DeepSeek passes the scenario."
+TF,249,Gemini,Environment,Leftover resources from an earlier attempt (AlreadyExists); labelled invalid_environment.

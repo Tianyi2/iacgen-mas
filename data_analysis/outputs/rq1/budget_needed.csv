@@ -1,0 +1,13 @@
+lang,system,model,final_pct,n_to_80%,n_to_90%,n_to_95%,n_to_90%_of_final,n_to_95%_of_final,gain_5_to_15_pp,gain_10_to_15_pp
+CFN,IaCGen-MAS,DSV4F,98.8,5.0,8.0,12.0,8,11,18.8,5.6
+CFN,IaCGen-MAS,GLM53F,94.0,5.0,12.0,,7,11,14.0,6.4
+CFN,IaCGen-MAS,Gemini38F,99.2,3.0,3.0,5.0,3,4,3.6,0.8
+CFN,IaCGen-MAS,Opus55,98.4,2.0,3.0,4.0,2,3,0.8,0.0
+CFN,OpenCode + Validator,DSV4F,90.8,5.0,12.0,,5,6,8.8,2.8
+CFN,IaCGen + gate,DSV4F,86.4,8.0,,,7,9,14.4,2.4
+CFN,IaCGen,DSV4F,72.4,,,,6,10,9.2,3.6
+TF,IaCGen-MAS,DSV4F,98.4,4.0,7.0,10.0,7,10,14.0,3.2
+TF,IaCGen-MAS,GLM53F,98.4,5.0,9.0,12.0,7,11,16.4,5.2
+TF,IaCGen-MAS,Gemini38F,99.6,3.0,5.0,6.0,5,6,5.6,0.4
+TF,IaCGen-MAS,Opus55,100.0,2.0,2.0,3.0,2,3,1.6,0.4
+TF,OpenCode + Validator,DSV4F,96.8,3.0,6.0,9.0,4,6,7.2,1.6

@@ -1,0 +1,63 @@
+source,lang,system,model,budget,draft,recomputed,match
+Table rq1-pass,CFN,Zero-shot,DSV4F,single call,38.8,38.8,True
+Table rq1-pass,CFN,IaCGen-MAS,DSV4F,@1,19.2,19.2,True
+Table rq1-pass,CFN,IaCGen-MAS,DSV4F,@5,80.0,80.0,True
+Table rq1-pass,CFN,IaCGen-MAS,DSV4F,@10,93.2,93.2,True
+Table rq1-pass,CFN,IaCGen-MAS,DSV4F,@15,98.8,98.8,True
+Table rq1-pass,CFN,Zero-shot,GLM53F,single call,27.2,27.2,True
+Table rq1-pass,CFN,IaCGen-MAS,GLM53F,@1,18.4,18.4,True
+Table rq1-pass,CFN,IaCGen-MAS,GLM53F,@5,80.0,80.0,True
+Table rq1-pass,CFN,IaCGen-MAS,GLM53F,@10,87.6,87.6,True
+Table rq1-pass,CFN,IaCGen-MAS,GLM53F,@15,94.0,94.0,True
+Table rq1-pass,CFN,Zero-shot,Gemini38F,single call,50.4,50.4,True
+Table rq1-pass,CFN,IaCGen-MAS,Gemini38F,@1,49.2,49.2,True
+Table rq1-pass,CFN,IaCGen-MAS,Gemini38F,@5,95.6,95.6,True
+Table rq1-pass,CFN,IaCGen-MAS,Gemini38F,@10,98.4,98.4,True
+Table rq1-pass,CFN,IaCGen-MAS,Gemini38F,@15,99.2,99.2,True
+Table rq1-pass,CFN,Zero-shot,Opus55,single call,63.6,63.6,True
+Table rq1-pass,CFN,IaCGen-MAS,Opus55,@1,61.6,61.6,True
+Table rq1-pass,CFN,IaCGen-MAS,Opus55,@5,97.6,97.6,True
+Table rq1-pass,CFN,IaCGen-MAS,Opus55,@10,98.4,98.4,True
+Table rq1-pass,CFN,IaCGen-MAS,Opus55,@15,98.4,98.4,True
+Table rq1-pass,TF,Zero-shot,DSV4F,single call,44.4,44.4,True
+Table rq1-pass,TF,IaCGen-MAS,DSV4F,@1,40.0,40.0,True
+Table rq1-pass,TF,IaCGen-MAS,DSV4F,@5,84.4,84.4,True
+Table rq1-pass,TF,IaCGen-MAS,DSV4F,@10,95.2,95.2,True
+Table rq1-pass,TF,IaCGen-MAS,DSV4F,@15,98.4,98.4,True
+Table rq1-pass,TF,Zero-shot,GLM53F,single call,29.6,29.6,True
+Table rq1-pass,TF,IaCGen-MAS,GLM53F,@1,20.8,20.8,True
+Table rq1-pass,TF,IaCGen-MAS,GLM53F,@5,82.0,82.0,True
+Table rq1-pass,TF,IaCGen-MAS,GLM53F,@10,93.2,93.2,True
+Table rq1-pass,TF,IaCGen-MAS,GLM53F,@15,98.4,98.4,True
+Table rq1-pass,TF,Zero-shot,Gemini38F,single call,38.4,38.4,True
+Table rq1-pass,TF,IaCGen-MAS,Gemini38F,@1,20.4,20.4,True
+Table rq1-pass,TF,IaCGen-MAS,Gemini38F,@5,94.0,94.0,True
+Table rq1-pass,TF,IaCGen-MAS,Gemini38F,@10,99.2,99.2,True
+Table rq1-pass,TF,IaCGen-MAS,Gemini38F,@15,99.6,99.6,True
+Table rq1-pass,TF,Zero-shot,Opus55,single call,71.2,71.2,True
+Table rq1-pass,TF,IaCGen-MAS,Opus55,@1,76.4,76.4,True
+Table rq1-pass,TF,IaCGen-MAS,Opus55,@5,98.4,98.4,True
+Table rq1-pass,TF,IaCGen-MAS,Opus55,@10,99.6,99.6,True
+Table rq1-pass,TF,IaCGen-MAS,Opus55,@15,100.0,100.0,True
+Fig. rq1-baselines,CFN,IaCGen-MAS,DSV4F,@3,62.4,62.4,True
+Fig. rq1-baselines,TF,IaCGen-MAS,DSV4F,@3,74.0,74.0,True
+Fig. rq1-baselines,CFN,OpenCode + Validator,DSV4F,@1,31.6,31.6,True
+Fig. rq1-baselines,CFN,OpenCode + Validator,DSV4F,@3,70.4,70.4,True
+Fig. rq1-baselines,CFN,OpenCode + Validator,DSV4F,@5,82.0,82.0,True
+Fig. rq1-baselines,CFN,OpenCode + Validator,DSV4F,@10,88.0,88.0,True
+Fig. rq1-baselines,CFN,OpenCode + Validator,DSV4F,@15,90.8,90.8,True
+Fig. rq1-baselines,TF,OpenCode + Validator,DSV4F,@1,53.6,53.6,True
+Fig. rq1-baselines,TF,OpenCode + Validator,DSV4F,@3,84.0,84.0,True
+Fig. rq1-baselines,TF,OpenCode + Validator,DSV4F,@5,89.6,89.6,True
+Fig. rq1-baselines,TF,OpenCode + Validator,DSV4F,@10,95.2,95.2,True
+Fig. rq1-baselines,TF,OpenCode + Validator,DSV4F,@15,96.8,96.8,True
+Fig. rq1-baselines,CFN,IaCGen + gate,DSV4F,@1,19.6,19.6,True
+Fig. rq1-baselines,CFN,IaCGen + gate,DSV4F,@15,86.4,86.4,True
+Fig. rq1-baselines,CFN,IaCGen,DSV4F,@1,20.0,20.0,True
+Fig. rq1-baselines,CFN,IaCGen,DSV4F,@3,48.8,48.8,True
+Fig. rq1-baselines,CFN,IaCGen,DSV4F,@5,63.2,63.2,True
+Fig. rq1-baselines,CFN,IaCGen,DSV4F,@10,68.8,68.8,True
+Fig. rq1-baselines,CFN,IaCGen,DSV4F,@15,72.4,72.4,True
+Fig. rq1-baselines,CFN,OpenCode (AWS CLI),DSV4F,final,85.6,85.6,True
+Fig. rq1-baselines,TF,OpenCode (AWS CLI),DSV4F,final,89.2,89.2,True
+RQ1 text,CFN,"IaCGen, deploys only",DSV4F,@15,87.6,87.6,True

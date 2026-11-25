@@ -1,0 +1,7 @@
+lang,comparison,scenarios,claude,gemini,only_claude,only_gemini,mcnemar_p
+CFN,(a) as reported,250,246.0,248.0,1,3,0.625
+CFN,(b) without environment-affected scenarios,248,246.0,247.0,1,2,1.000
+TF,(a) as reported,250,250.0,249.0,1,0,1.000
+TF,(b) without environment-affected scenarios,249,249.0,249.0,0,0,1.000
+CFN,"(c) passes and meets intent (RQ5, %)",250,89.2,84.4,,,
+TF,"(c) passes and meets intent (RQ5, %)",250,88.8,92.4,,,

@@ -1,0 +1,9 @@
+lang,baseline,comparison,mas_ahead_from_n,mas_significantly_better_from_n,baseline_significantly_better_at,diff_at_15,p_at_15,p_holm_at_15
+CFN,OpenCode + Validator,same budget,7,13,1,"+8.0 [+4.7, +12.1]",<0.001,<0.001
+CFN,IaCGen + gate,same budget,2,4,-,"+12.4 [+8.6, +17.0]",<0.001,<0.001
+CFN,IaCGen,same budget,2,3,-,"+26.4 [+21.0, +32.2]",<0.001,<0.001
+CFN,OpenCode (AWS CLI),final result,7,11,"1, 2, 3, 4","+13.2 [+9.1, +18.0]",<0.001,<0.001
+CFN,Zero-shot,final result,2,3,1,"+60.0 [+53.6, +65.8]",<0.001,<0.001
+TF,OpenCode + Validator,same budget,11,,"1, 2, 3","+1.6 [-0.5, +4.2]",0.219,1.000
+TF,OpenCode (AWS CLI),final result,7,11,"1, 2, 3","+9.2 [+5.9, +13.4]",<0.001,<0.001
+TF,Zero-shot,final result,2,2,-,"+54.0 [+47.6, +60.0]",<0.001,<0.001

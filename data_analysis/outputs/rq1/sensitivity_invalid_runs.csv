@@ -1,0 +1,17 @@
+lang,baseline,setting,scenarios,mas_pct,base_pct,diff,only_mas,only_base,p
+CFN,OpenCode + Validator,"all 250, invalid = fail",250,98.8,90.8,"+8.0 [+4.7, +12.1]",21,1,<0.001
+CFN,OpenCode + Validator,valid in both,247,99.6,91.9,"+7.7 [+4.3, +11.8]",20,1,<0.001
+CFN,IaCGen + gate,"all 250, invalid = fail",250,98.8,86.4,"+12.4 [+8.6, +17.0]",31,0,<0.001
+CFN,IaCGen + gate,valid in both,249,99.2,86.7,"+12.4 [+8.7, +17.1]",31,0,<0.001
+CFN,IaCGen,"all 250, invalid = fail",250,98.8,72.4,"+26.4 [+21.0, +32.2]",67,1,<0.001
+CFN,IaCGen,valid in both,247,99.2,73.3,"+25.9 [+20.5, +31.8]",65,1,<0.001
+CFN,OpenCode (AWS CLI),"all 250, invalid = fail",250,98.8,85.6,"+13.2 [+9.1, +18.0]",34,1,<0.001
+CFN,OpenCode (AWS CLI),valid in both,237,99.2,90.3,"+8.9 [+5.3, +13.3]",22,1,<0.001
+CFN,Zero-shot,"all 250, invalid = fail",250,98.8,38.8,"+60.0 [+53.6, +65.8]",150,0,<0.001
+CFN,Zero-shot,valid in both,244,99.2,39.8,"+59.4 [+53.0, +65.3]",145,0,<0.001
+TF,OpenCode + Validator,"all 250, invalid = fail",250,98.4,96.8,"+1.6 [-0.5, +4.2]",5,1,0.219
+TF,OpenCode + Validator,valid in both,246,99.2,98.4,"+0.8 [-1.2, +3.2]",3,1,0.625
+TF,OpenCode (AWS CLI),"all 250, invalid = fail",250,98.4,89.2,"+9.2 [+5.9, +13.4]",23,0,<0.001
+TF,OpenCode (AWS CLI),valid in both,249,98.8,89.6,"+9.2 [+6.0, +13.5]",23,0,<0.001
+TF,Zero-shot,"all 250, invalid = fail",250,98.4,44.4,"+54.0 [+47.6, +60.0]",135,0,<0.001
+TF,Zero-shot,valid in both,244,98.4,45.5,"+52.9 [+46.4, +59.0]",129,0,<0.001

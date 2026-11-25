@@ -1,0 +1,5 @@
+model,mas_first_templates,mas_iterations_any,mas_scenarios_any,zero_shot_templates
+DeepSeek-V4-Flash,0,0,0,0
+GLM-5.3-Flash,26,77,75,0
+Gemini-3.8-Flash,119,236,230,0
+Claude-Opus-5.5,0,0,0,0

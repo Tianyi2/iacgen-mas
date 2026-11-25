@@ -1,0 +1,13 @@
+lang,scenario,level,model,passed_at,validity,unchanged_resubmissions,run_day,last_error,DeepSeek@,GLM@
+CFN,1,1,Claude,x,invalid_environment,12,2026-10-09,VPC: VPC_QUOTA_EXHAUSTED: 5/5 VPCs in use in us-east-1 — free VPC quota before deploying,1.0,x
+CFN,1,1,Gemini,2.0,valid_pass,0,2026-09-29,,1.0,x
+CFN,6,1,Claude,2.0,valid_pass,0,2026-10-08,,x,x
+CFN,6,1,Gemini,x,valid_fail,0,2026-09-29,"CoreNetwork: Resource handler returned message: ""Incorrect policy. (Service: NetworkManager, Status Code: 400, Request …",x,x
+CFN,99,3,Claude,x,valid_fail,10,2026-10-08,[AWS-0104] CRITICAL: A security group rule should not allow unrestricted egress to any IP address. — Security group rul…,14.0,12.0
+CFN,99,3,Gemini,3.0,valid_pass,0,2026-09-30,,14.0,12.0
+CFN,174,5,Claude,x,valid_fail,0,2026-10-08,template: validate_template failed: An error occurred (ValidationError) when calling the ValidateTemplate operation: 1 …,6.0,x
+CFN,174,5,Gemini,x,valid_fail,6,2026-10-01,"BlueEnvironment: Resource handler returned message: ""No Solution Stack named '64bit Amazon Linux 2023 v6.3.0 running No…",6.0,x
+CFN,210,1,Claude,x,valid_fail,13,2026-10-06,App: Required parameter has no Default value | Env: Required parameter has no Default value | Name: Required parameter …,4.0,7.0
+CFN,210,1,Gemini,2.0,valid_pass,0,2026-10-02,,4.0,7.0
+TF,249,5,Claude,12.0,valid_pass,1,2026-10-07,,x,x
+TF,249,5,Gemini,x,invalid_environment,1,2026-10-01,"aws_kms_alias.eks_secrets: creating KMS Alias (alias/demo-eks-secrets): operation error KMS: CreateAlias, https respons…",x,x

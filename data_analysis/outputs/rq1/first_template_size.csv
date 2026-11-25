@@ -1,0 +1,9 @@
+lang,model,scenarios,zs_median,mas1_median,zs_mean,mas1_mean,mas1_larger,same,zs_larger,wilcoxon_p
+CFN,DeepSeek-V4-Flash,216,7.0,7.0,10.06,10.44,61,113,42,0.049
+CFN,GLM-5.3-Flash,220,6.0,6.0,9.75,9.71,65,111,44,0.114
+CFN,Gemini-3.8-Flash,236,7.0,7.0,10.06,10.39,50,160,26,0.042
+CFN,Claude-Opus-5.5,229,7.0,8.0,9.74,11.02,80,132,17,<0.001
+TF,DeepSeek-V4-Flash,189,10.0,10.0,10.66,11.61,67,79,43,0.010
+TF,GLM-5.3-Flash,150,7.0,8.0,8.79,10.14,57,76,17,<0.001
+TF,Gemini-3.8-Flash,152,7.0,8.0,9.61,10.4,43,98,11,<0.001
+TF,Claude-Opus-5.5,249,8.0,10.0,10.48,12.95,119,109,21,<0.001

@@ -1,0 +1,9 @@
+lang,model,scenarios_param_default_error,param_error_fixed_next_turn_pct,comment_lines_per_template,templates_justifying_deviation,templates_mentioning_harness,templates_declining_objective,scenarios_AWS0104,AWS0104_runs_passed,passing_SGs_explicit_egress,passing_SGs_default_egress
+CFN,DeepSeek-V4-Flash,28,100.0,4.46,2,0,0,14,14,12.0,8.0
+CFN,GLM-5.3-Flash,21,58.536585365853654,3.012,9,0,0,5,4,1.0,4.0
+CFN,Gemini-3.8-Flash,20,100.0,3.84,1,0,0,10,9,13.0,0.0
+CFN,Claude-Opus-5.5,2,6.666666666666667,8.448,26,0,0,10,9,16.0,1.0
+TF,DeepSeek-V4-Flash,0,,13.652,13,7,0,19,17,,
+TF,GLM-5.3-Flash,0,,5.852,10,2,0,9,9,,
+TF,Gemini-3.8-Flash,0,,7.1,0,0,0,14,13,,
+TF,Claude-Opus-5.5,0,,16.168,41,105,2,9,9,,

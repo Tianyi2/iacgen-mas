@@ -1,0 +1,17 @@
+lang,model,template,pass,syntax,schema,syntax/schema,security,deployment,environment
+CFN,DeepSeek-V4-Flash,Zero-shot,38.8,4.8,22.4,0.0,12.4,19.2,2.4
+CFN,DeepSeek-V4-Flash,"IaCGen-MAS, iteration 1",19.2,17.6,39.2,0.0,10.4,13.6,0.0
+CFN,GLM-5.3-Flash,Zero-shot,27.2,4.0,43.2,0.0,10.8,13.2,1.6
+CFN,GLM-5.3-Flash,"IaCGen-MAS, iteration 1",18.4,12.8,48.0,0.0,6.0,14.8,0.0
+CFN,Gemini-3.8-Flash,Zero-shot,50.4,2.4,19.2,0.0,12.4,13.2,2.4
+CFN,Gemini-3.8-Flash,"IaCGen-MAS, iteration 1",49.2,4.0,16.0,0.0,14.0,16.8,0.0
+CFN,Claude-Opus-5.5,Zero-shot,63.6,0.8,3.2,0.0,13.6,17.6,1.2
+CFN,Claude-Opus-5.5,"IaCGen-MAS, iteration 1",61.6,8.4,3.2,0.0,17.6,9.2,0.0
+TF,DeepSeek-V4-Flash,Zero-shot,44.4,0.0,0.0,30.0,17.2,5.6,2.8
+TF,DeepSeek-V4-Flash,"IaCGen-MAS, iteration 1",40.0,0.0,0.0,30.8,13.2,11.2,4.8
+TF,GLM-5.3-Flash,Zero-shot,29.6,0.0,0.0,54.0,8.0,8.0,0.4
+TF,GLM-5.3-Flash,"IaCGen-MAS, iteration 1",20.8,0.0,0.0,32.0,12.4,22.0,12.8
+TF,Gemini-3.8-Flash,Zero-shot,38.4,0.0,0.0,45.2,13.6,2.8,0.0
+TF,Gemini-3.8-Flash,"IaCGen-MAS, iteration 1",20.4,0.0,0.0,11.2,19.2,49.2,0.0
+TF,Claude-Opus-5.5,Zero-shot,71.2,0.0,0.0,2.0,16.8,8.8,1.2
+TF,Claude-Opus-5.5,"IaCGen-MAS, iteration 1",76.4,0.0,0.0,0.8,13.6,3.2,6.0
