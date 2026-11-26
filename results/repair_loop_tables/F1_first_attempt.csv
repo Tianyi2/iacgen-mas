@@ -26,6 +26,6 @@ TF_Ablation_TrivyAllSeverities,0.0,0.0,8.0,0.0,50.0,42.0,0.0
 TF_IaCEval_DSV4F_LintOnly,0.0,0.0,30.9,0.0,0.0,69.1,0.0
 TF_RealAWS_DSV4F,11.2,0.0,40.0,0.0,13.2,35.6,0.0
 TF_RealAWS_GLM53F,22.0,0.0,20.8,0.0,12.4,44.8,0.0
-TF_RealAWS_Gemini38F,49.2,0.0,1.6,0.0,14.0,35.2,0.0
+TF_RealAWS_Gemini38F,48.0,0.0,20.4,0.0,14.0,17.6,0.0
 TF_RealAWS_OpenCode_DSV4F,7.6,0.4,53.6,0.0,10.8,27.6,0.0
 TF_RealAWS_Opus55,3.6,0.0,76.4,0.0,13.6,6.4,0.0

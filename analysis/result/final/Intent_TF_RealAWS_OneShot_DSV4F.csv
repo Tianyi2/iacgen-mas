@@ -48,12 +48,16 @@ zeroshot-DSV4F,tf,51,True,2,csv,evaluated,plan,bf98ac641d3e249d4c18f209f3b625478
 zeroshot-DSV4F,tf,52,False,2,csv,evaluated,plan,9a526b10b2c030f3ecac6b7a101fe1a1bafbbc78c2650fbbd0318cb7521d5e73,,10,10,9,9,8,5,True,1.0,1.0,0.625,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
 zeroshot-DSV4F,tf,53,False,2,csv,evaluated,plan,023428a43ebd8978ea8c825777972bdd7ee97c0f65c823a6bfa2f00594cc7206,,8,8,5,5,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,immutable_tags,
 zeroshot-DSV4F,tf,54,False,2,csv,evaluated,plan,5c1167862b683089f4f643c0ec9725df201f3d67e13def16070121887fe05dff,,5,5,4,4,0,0,True,1.0,1.0,,1.0,,1.0,,,,
-zeroshot-DSV4F,tf,56,False,2,csv,unevaluable,,,,11,0,5,0,1,0,False,0.0,0.0,0.0,0.0,0.0,,,cluster;multi_region;peering_declared;creation_controlled;deletion_protection_var;kms_key_var;force_destroy_var;peering_gated;peering_clusters;peering_witness;peering_timeout,peering_uses_cluster,"plan: Error: Missing required argument
+zeroshot-DSV4F,tf,56,False,2,csv,unevaluable,,,,11,0,5,0,1,0,False,0.0,0.0,0.0,0.0,0.0,,,cluster;multi_region;peering_declared;creation_controlled;deletion_protection_var;kms_key_var;force_destroy_var;peering_gated;peering_clusters;peering_witness;peering_timeout,peering_uses_cluster,"init: Initializing provider plugins...
+- Finding hashicorp/aws versions matching "">= 5.81.0""...
+- Installing hashicorp/aws v6.73.0...
 
-  on main.tf line 144, in resource ""aws_dsql_cluster_peering"" ""this"":
- 144: resource ""aws_dsql_cluster_peering"" ""this"" {
+Error: Failed to install provider
 
-The argument ""identifier"" is required, but no definition was found.
+Error while installing hashicorp/aws v6.73.0: releases.hashicorp.com: read
+tcp
+[2405:6e00:c3e:2fc7:19:fad3:c5f8:22f7]:60422->[2600:9000:2774:3400:5:e2b6:b380:93a1]:443:
+read: no route to host
 "
 zeroshot-DSV4F,tf,60,False,2,csv,unevaluable,,,,22,0,11,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket;bucket_name_param;object_lock_param;tags_param;force_destroy_default;block_public_access;pab_on_bucket;kms_key;default_encryption_kms;encryption_uses_cmk;encryption_on_bucket;bucket_policy_declared;policy_document;policy_conditional;policy_on_bucket;policy_uses_document;stmt_sid;stmt_actions;stmt_effect;stmt_resources;stmt_principals;policy_id_version,kms_rotation,"plan: Error: No value for required variable
 
@@ -196,7 +200,7 @@ Error: Unsupported argument
   on main.tf li"
 zeroshot-DSV4F,tf,121,True,3,csv,evaluated,plan,08d0d5839caa09b2758f3e8f1b59701ec623df173d78977bac7eeac67c6bb2a5,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,122,True,3,csv,evaluated,plan,cb97aa7bc53abd060dd52f4c6e51f5f7f18c789065d28afa63ded2e5a9f7284d,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-DSV4F,tf,123,True,3,csv,evaluated,plan,3d3661888e365b09099ca093d415802783992c77062976e417226554aa66f0e8,,41,40,24,23,2,1,False,0.9583333333333334,0.975609756097561,0.5,1.0,0.9545454545454546,1.0,,bucket_prefix_name,x_kms_context,
+zeroshot-DSV4F,tf,123,True,3,csv,evaluated,plan,3d3661888e365b09099ca093d415802783992c77062976e417226554aa66f0e8,,41,41,24,24,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_kms_context,
 zeroshot-DSV4F,tf,124,False,3,csv,unevaluable,,,,19,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,repo_exists;namespace_var;petname;mutability_immutable;scan_on_push;lifecycle_declared;lifecycle_var;read_policy_named;read_policy_actions;write_policy_named;write_policy_actions;policies_on_repo_arn;repo_policy_exists;repo_policy_sid;repo_policy_read;repo_policy_caller;trusted_accounts_var;repo_policy_trusted_accounts;repo_policy_on_repo,,"plan: Error: Error in function call
 
   on main.tf line 120, in locals:
@@ -274,7 +278,7 @@ Error: Missing required argument
 
   on main.tf line 218, in resource ""aws_default_network_acl"" ""internal"":
  21"
-zeroshot-DSV4F,tf,156,False,4,csv,evaluated,plan,8cf204d21983c9878fc645b004457fb7b17a10d244cc605c48ef1faa23bad82b,,43,42,20,20,0,0,True,1.0,0.9767441860465116,,0.9411764705882353,1.0,1.0,,container_port_5678,,
+zeroshot-DSV4F,tf,156,False,4,csv,evaluated,plan,8cf204d21983c9878fc645b004457fb7b17a10d244cc605c48ef1faa23bad82b,,43,43,20,20,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,158,True,3,csv,evaluated,plan,2cc66c0f2502586e24f5171c7e30010585c88205be8888093a762e7138ff1997,,32,32,26,26,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,159,True,4,csv,evaluated,plan,322c37ff4e9eb8f25903ae75f73c3d3e22867fb66c8b74ec9dbcd46f9b7b7069,,23,23,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,160,True,4,csv,evaluated,plan,7a24d3b1b089ee44b59b5e2d119fb3f6b6ae97eea8e73ec8af8739c465bcd5b6,,30,29,13,13,3,3,True,1.0,0.9666666666666667,1.0,0.8888888888888888,1.0,1.0,,create_gates_queue,,
@@ -490,8 +494,8 @@ automatically based on the result of applying this configuration.
 zeroshot-DSV4F,tf,230,False,4,csv,evaluated,plan,85ce65e1fd335ab0e6ae7c8e11e7838e79fee008f214deb3875d5b4951cee06c,,29,29,21,21,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,231,False,5,csv,unevaluable,,,,19,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,new_sg_by_default;fallback_vpc_cidr;sg_in_fallback_vpc;fallback_vpc_conditional;sg_creation_toggle;existing_sg_rules;enable_toggle;sg_name_suffix;sg_tagged_by_label;prefix_list_optional;prefix_list_name_suffix;prefix_list_ipv4;prefix_list_max_5;rules_ingress_inputs;rules_egress_inputs;rules_cidr_category;rules_self_category;rules_source_sg_category;rules_prefix_list_default_new,,"plan: Error: Unsupported argument
 
-  on main.tf line 210, in module ""labels_sg"":
- 210:   tags       = var.tags
+  on main.tf line 219, in module ""labels_prefix"":
+ 219:   tags       = var.tags
 
 An argument named ""tags"" is not expected here.
 "
@@ -616,7 +620,7 @@ Error: Value for unconfigurable attribute
   on main.tf line 133, "
 zeroshot-DSV4F,tf,347,True,3,csv,evaluated,plan,2e64f9da57864aa20fbe51861de82398195d0c7b00222865c4d80183bbb46f7b,,11,11,6,6,3,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_efs_file_system_policy;extra_type_aws_efs_mount_target;extra_type_aws_security_group,
 zeroshot-DSV4F,tf,348,False,3,csv,evaluated,plan,3090e3dcfce44fa013204cee65c938388854da8c620d4d8d31d4b0d9b46da892,,30,30,25,25,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-DSV4F,tf,349,True,3,csv,evaluated,plan,71002894163f9d2debe0c4e3c6e6b08ad2ee89d6501ab02b816971803afcbc1d,,21,19,13,11,0,0,False,0.8461538461538461,0.9047619047619048,,1.0,0.8461538461538461,1.0,,stack_bucket_path;stack_ecr_uri,,
+zeroshot-DSV4F,tf,349,True,3,csv,evaluated,plan,71002894163f9d2debe0c4e3c6e6b08ad2ee89d6501ab02b816971803afcbc1d,,21,20,13,12,0,0,False,0.9230769230769231,0.9523809523809523,,1.0,0.9230769230769231,1.0,,stack_ecr_uri,,
 zeroshot-DSV4F,tf,350,False,3,csv,evaluated,plan,09cc474eef177b003f4c896ee3f44bc235c90c9984adbc4d7f610bc61e9ad01e,,11,11,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_getsecret_only_action,
 zeroshot-DSV4F,tf,351,True,3,csv,evaluated,plan,dd2cbff032bb1bb43fcb10f340b215eacf1c947a6bf30a1fea93b503ddde8f55,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,353,True,3,csv,evaluated,plan,4b53b11fb182d95a232d1c57d9b37d4ccbace5ccd5605127c1635710479517b0,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,

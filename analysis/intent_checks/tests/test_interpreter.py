@@ -230,6 +230,39 @@ variable "n" { default = "api" }'''
             and '${aws_efs_file_system.f.arn}' in pol and '${aws_kms_key.k.arn}' in enc):
         failures.append(f'tf_declared properties wrong (python-hcl2 shape or local literal): {lg} {pol} {enc}')
 
+    src2 = (
+        'locals {\n  prefix = "/aws/x"\n  maxn   = 5\n  role   = "${var.name}-role"\n'
+        '  bucket = "bk-${random_string.s.result}"\n  full   = "${local.prefix}/api"\n}\n'
+        'variable "name" {\n  type = string\n}\n'
+        'resource "aws_cloudwatch_log_group" "g" {\n  name = "${local.prefix}/${aws_x.y.id}/v1"\n}\n'
+        'resource "aws_iam_role" "r" {\n  name = local.role\n  max = local.maxn\n}\n'
+        'resource "aws_s3_bucket" "b" {\n  bucket = local.bucket\n}\n'
+        'resource "aws_security_group" "sg" {\n  name = "sg"\n}\n'
+        'resource "aws_vpc_security_group_ingress_rule" "ssh" {\n  security_group_id = aws_security_group.sg.id\n'
+        '  ip_protocol = "tcp"\n  from_port = 22\n  to_port = 22\n  cidr_ipv4 = "10.0.0.0/16"\n}\n')
+    d2 = {d['values']['type']: d['values'].get('properties') or {} for d in ic.tf_declared({'main.tf': src2})}
+    ok = (d2['aws_cloudwatch_log_group']['name'] == '/aws/x/${aws_x.y.id}/v1'
+          and d2['aws_iam_role']['name'] == '${var.name}-role' and d2['aws_iam_role']['max'] == 5
+          and d2['aws_s3_bucket']['bucket'] == 'bk-${random_string.s.result}')
+    if not ok:
+        failures.append(f'local resolution wrong: {d2}')
+    inp = {'meta': {'mode': 'plan'}, 'resources': [
+        {'id': 'aws_cloudwatch_log_group.g', 'cfg': 'aws_cloudwatch_log_group.g', 'type': 'aws_cloudwatch_log_group',
+         'values': {'retention_in_days': 7}, 'refs': []},
+        {'id': 'aws_security_group.sg', 'cfg': 'aws_security_group.sg', 'type': 'aws_security_group', 'values': {'name': 'sg'}, 'refs': []},
+        {'id': 'aws_vpc_security_group_ingress_rule.ssh', 'cfg': 'aws_vpc_security_group_ingress_rule.ssh',
+         'type': 'aws_vpc_security_group_ingress_rule',
+         'values': {'cidr_ipv4': '10.0.0.0/16', 'ip_protocol': 'tcp', 'from_port': 22, 'to_port': 22}, 'refs': []}]}
+    inp['resources'] += ic.tf_declared({'main.tf': src2})
+    ic.tf_postprocess(inp)
+    ic.tf_postprocess(inp)
+    lg2 = inp['resources'][0]['values']
+    sg2 = inp['resources'][1]['values']
+    if lg2.get('name') != '/aws/x/${aws_x.y.id}/v1' or not (len(sg2.get('ingress', [])) == 1
+            and sg2['ingress'][0]['cidr_blocks'] == ['10.0.0.0/16'] and sg2['ingress'][0]['from_port'] == 22
+            and sg2['ingress'][0]['protocol'] == 'tcp'):
+        failures.append(f'tf_postprocess wrong: {lg2} {sg2}')
+
     if failures:
         print('FAILED:\n  ' + '\n  '.join(failures))
         sys.exit(1)

@@ -1,13 +1,13 @@
 condition,lang,row_number,final_validation_passed,difficulty,template_source,intent_status,eval_mode,candidate_key,eval_warnings,n_checks,n_pass,n_core,n_core_pass,n_extra,n_extra_pass,intent_strict,core_score,intent_score,extra_score,resource_score,attribute_score,relationship_score,output_score,failed_checks,failed_extra,error
 zeroshot-GLM53F,tf,0,False,1,csv,evaluated,plan,07fe097e738e6232a6befc070fbc7aa7503400e9dc865e9f7a8c1dd685c0ceaf,,13,13,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,1,True,1,csv,evaluated,plan,9ffb5b23583b24c287c5e63d9b298f08d30f80a17f819c07e35eca6123215be6,,10,8,6,5,0,0,False,0.8333333333333334,0.8,,1.0,0.6666666666666666,,,tag_value_null_id;tag_key_variable,,
-zeroshot-GLM53F,tf,2,True,1,csv,evaluated,plan,e7d103d25db73f345e2f5b81f6a751763d7da1e0ee773331b38b795687a534c3,,8,7,7,6,0,0,False,0.8571428571428571,0.875,,1.0,0.8333333333333334,1.0,,kms_rotation_off,,
+zeroshot-GLM53F,tf,1,True,1,csv,evaluated,plan,9ffb5b23583b24c287c5e63d9b298f08d30f80a17f819c07e35eca6123215be6,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-GLM53F,tf,2,True,1,csv,evaluated,plan,e7d103d25db73f345e2f5b81f6a751763d7da1e0ee773331b38b795687a534c3,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,3,True,1,csv,evaluated,plan,68ffdec510291c50a7352ce76a7ea2c9ba578e5067f2cf0e7138bee84503ef4f,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,4,False,1,csv,evaluated,plan,123869c676171e8a84f6abcc883a5374254df72159c670d9d26736bf4f70cc17,,4,4,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,5,False,1,csv,evaluated,plan,34bb9719dc68db79dc6d1ad1a83cf4ef1c1a65dd13134ce9bd2b7cef3c3bb074,,10,8,9,7,0,0,False,0.7777777777777778,0.8,,0.75,0.0,1.0,,eip_exists;eip_attached_to_var_instance,,
+zeroshot-GLM53F,tf,5,False,1,csv,evaluated,plan,34bb9719dc68db79dc6d1ad1a83cf4ef1c1a65dd13134ce9bd2b7cef3c3bb074,,10,9,9,8,0,0,False,0.8888888888888888,0.9,,0.75,1.0,1.0,,eip_exists,,
 zeroshot-GLM53F,tf,6,False,1,csv,evaluated,plan,64826e112fb8faf5c18303eb84b3fd0bb3fc2062aef036010ff2fdc3acdbf65d,,7,7,7,7,0,0,True,1.0,1.0,,1.0,,1.0,,,,
-zeroshot-GLM53F,tf,7,True,3,csv,evaluated,plan,fedbed6c1b896ca0ad6e2cb0020ea0fa71458e90696a37d39af5a4550bf1bd71,,12,9,10,9,1,1,False,0.9,0.75,1.0,0.6666666666666666,0.8333333333333334,,,count_based_buckets;collection_buckets;sse_uses_key,,
-zeroshot-GLM53F,tf,8,False,1,csv,evaluated,plan,32db31f96a01ab8b2a8e6ca50d230ecea31bc0a3a44c2033bc06e203da79a066,,19,17,19,17,1,1,False,0.8947368421052632,0.8947368421052632,1.0,1.0,0.9166666666666666,0.8,,topic_policy_principal;topic_policy_publish,,
+zeroshot-GLM53F,tf,7,True,3,csv,evaluated,plan,fedbed6c1b896ca0ad6e2cb0020ea0fa71458e90696a37d39af5a4550bf1bd71,,12,12,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,,,,,
+zeroshot-GLM53F,tf,8,False,1,csv,evaluated,plan,32db31f96a01ab8b2a8e6ca50d230ecea31bc0a3a44c2033bc06e203da79a066,,19,19,19,19,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,10,True,1,csv,evaluated,plan,1c8ff021b118aa7526d8ddfe21e40e105aad2f55ee7077da49b8f5e82675bc9f,,6,6,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,11,False,1,csv,evaluated,plan,bfd268eb1240f817028b25b3cdb7c970568ef59f76949c8e8f40c2f20730fa33,,11,11,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,12,False,1,csv,unevaluable,,,,10,0,7,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,efs_exists;efs_encrypted;efs_token;efs_name_tag;policy_on_efs;policy_id;statement_sid;policy_allow;policy_all_efs_actions;policy_any_principal,,"plan: Error: Unsupported argument
@@ -18,10 +18,10 @@ zeroshot-GLM53F,tf,12,False,1,csv,unevaluable,,,,10,0,7,0,0,0,False,0.0,0.0,,0.0
 An argument named ""policy"" is not expected here.
 "
 zeroshot-GLM53F,tf,13,False,1,csv,evaluated,plan,9d8ba1fb8fb415c8d3776cf9b9fc16190c66f3a21dcc4ebd3c86e54cfba76dd0,,14,14,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,14,True,1,csv,evaluated,plan,4c9e8e1ec45ce67b26e49e4f59814f321c9ca127ff399351952fa750820a1806,,5,4,5,4,0,0,False,0.8,0.8,,1.0,0.5,1.0,,log_group_prefix,,
+zeroshot-GLM53F,tf,14,True,1,csv,evaluated,plan,4c9e8e1ec45ce67b26e49e4f59814f321c9ca127ff399351952fa750820a1806,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,15,True,1,csv,evaluated,plan,edf982165d7c0493a882ea50a707474411c070c8755128eecee8d5f2cc75ba11,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,16,False,1,csv,evaluated,plan,cb0c750ad15a3a16d1af363361761fc7946db1bc9e70b75cdac82e29beff0cc4,,16,14,11,9,0,0,False,0.8181818181818182,0.875,,1.0,0.7142857142857143,1.0,,account_acls_disabled;account_policy_disabled,,
-zeroshot-GLM53F,tf,17,True,1,csv,evaluated,plan,5ac6a68b76e02ced8f0c0d6f6f53c7f2f8ad66455d531c98f6151383898ddacf,,14,13,11,11,0,0,True,1.0,0.9285714285714286,,1.0,0.8888888888888888,1.0,,policy_objects_resource,,
+zeroshot-GLM53F,tf,16,False,1,csv,evaluated,plan,cb0c750ad15a3a16d1af363361761fc7946db1bc9e70b75cdac82e29beff0cc4,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-GLM53F,tf,17,True,1,csv,evaluated,plan,5ac6a68b76e02ced8f0c0d6f6f53c7f2f8ad66455d531c98f6151383898ddacf,,14,14,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,18,True,1,csv,evaluated,plan,73b47d83e71482353a87ed1ee974c996b8d579296a54382e7649e89d9e1cec47,,14,13,4,4,0,0,True,1.0,0.9285714285714286,,1.0,0.8333333333333334,,,tag_app,,
 zeroshot-GLM53F,tf,19,False,1,csv,evaluated,plan,0f1c7f8ce2d91203b608229521ab908aea7d695facc73f82be16c36e35f09cac,,20,20,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,20,True,1,csv,evaluated,plan,ca7767bdcc8bf8ce4115c827ae9148bbdeebba47739f8061e8ac6137b949d228,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
@@ -29,11 +29,11 @@ zeroshot-GLM53F,tf,21,True,1,csv,evaluated,plan,4cb5822154909e646353e01def7a0614
 zeroshot-GLM53F,tf,22,False,1,csv,evaluated,plan,6007ab93cc9098061f25358fd37d8108c21d7b08525df3681e2379faf90e43e8,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,23,False,1,csv,evaluated,plan,076132cf840d363b6d1d8388e92690ffd2219a259b29db6f946491cdc8c4fea0,,15,15,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,24,True,1,csv,evaluated,plan,5c4e53fc61141b3c43f6806b0d3ed3da6d9ccfdf36679f2a875a7f634f69ab8b,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,25,True,1,csv,evaluated,plan,7d2051b13e7123e1e46a31e07ffa878ab394ada558308c271542a4afdb0173c3,,21,20,14,13,0,0,False,0.9285714285714286,0.9523809523809523,,1.0,0.875,1.0,,payload_json_encoded,,
+zeroshot-GLM53F,tf,25,True,1,csv,evaluated,plan,7d2051b13e7123e1e46a31e07ffa878ab394ada558308c271542a4afdb0173c3,,21,21,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,26,False,1,csv,evaluated,plan,20abd3c85d495b37ccfefcc8bef9ea18f22613f3d3fd3ea27aee1daf3c8af7e4,,10,10,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,28,False,1,csv,evaluated,plan,bb6ab553f300d49c1c9586144a92152fce2212ed5407ba16c9edacb6c42f5f13,,8,7,7,6,0,0,False,0.8571428571428571,0.875,,1.0,0.5,1.0,,resource_on_root,,
+zeroshot-GLM53F,tf,28,False,1,csv,evaluated,plan,bb6ab553f300d49c1c9586144a92152fce2212ed5407ba16c9edacb6c42f5f13,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,30,False,1,csv,evaluated,plan,22099b795dea6f0cc785bf2c2e31fb8f6a5c819a70001724aa4edb628af9e05a,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,31,False,1,csv,evaluated,plan,3cf19261118e29e3843a415431593cd02b4fa03a4dc66e1858ea5d17a914cfdd,,16,15,12,12,0,0,True,1.0,0.9375,,1.0,0.8,1.0,,policy_bucket_and_objects,,
+zeroshot-GLM53F,tf,31,False,1,csv,evaluated,plan,3cf19261118e29e3843a415431593cd02b4fa03a4dc66e1858ea5d17a914cfdd,,16,16,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,33,False,1,csv,evaluated,plan,042a7e9ee7faca4df716f34539e9935c0cbb6e6b70c4ed4253bff35f97dfbd74,,8,8,8,8,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,34,False,2,csv,unevaluable,,,,13,0,12,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,topic_named;kms_key_created;kms_rotation;topic_uses_key;topic_policy_attached;policy_id;stmt1_sid;stmt2_sid;stmt1_actions;stmt1_all_aws_principals;stmt1_sourceowner;stmt1_account_id;stmt2_events_publish,policy_doc_refs_topic;policy_attached_to_topic_via_doc,"plan: Error: Self-referential block
 
@@ -51,10 +51,10 @@ Configuration for aws_sns_topic.incident_response may not refer to itself.
 "
 zeroshot-GLM53F,tf,35,False,1,csv,evaluated,plan,1b216a5ab08c8d9bf6b99396eb1cc310fe18772b6390c08dd09d291296116164,,7,7,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
 zeroshot-GLM53F,tf,36,True,1,csv,evaluated,plan,9a5ce53ba2dbaf038561bb4ce6b6197e2d0671b6199eb284a22581b1ac534eca,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,37,True,1,csv,evaluated,plan,253343762508e62131a8ec1d3b40cbaebb3813e5a2397a8f0cf7fcd38478031c,,7,6,7,6,0,0,False,0.8571428571428571,0.8571428571428571,,1.0,0.8,,,alt_provider,,
-zeroshot-GLM53F,tf,38,True,1,csv,evaluated,plan,ba4c4593709fcabba2d576b79f157dea570f3f81ef9d551bae384843c34c19e4,,15,14,12,11,0,0,False,0.9166666666666666,0.9333333333333333,,1.0,0.8,1.0,,resource_on_root,,
-zeroshot-GLM53F,tf,39,True,1,csv,evaluated,plan,91ef5dc35319d3b9c7a2341a87dc3b7605c4ef4d01c132f1a9c83e1f6a3d16aa,,8,7,7,6,1,1,False,0.8571428571428571,0.875,1.0,1.0,0.75,1.0,,key_policy_caller_identity,,
-zeroshot-GLM53F,tf,40,False,1,csv,evaluated,plan,3bf695442e1e81a5c3e5f6aee30b9d096d32ff4b1134fb33d8aa30da6995a27b,,11,8,5,2,0,0,False,0.4,0.7272727272727273,,0.4,1.0,,,nv_provider_alias;mum_provider_alias;two_vpcs,,
+zeroshot-GLM53F,tf,37,True,1,csv,evaluated,plan,253343762508e62131a8ec1d3b40cbaebb3813e5a2397a8f0cf7fcd38478031c,,7,7,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-GLM53F,tf,38,True,1,csv,evaluated,plan,ba4c4593709fcabba2d576b79f157dea570f3f81ef9d551bae384843c34c19e4,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-GLM53F,tf,39,True,1,csv,evaluated,plan,91ef5dc35319d3b9c7a2341a87dc3b7605c4ef4d01c132f1a9c83e1f6a3d16aa,,8,8,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-GLM53F,tf,40,False,1,csv,evaluated,plan,3bf695442e1e81a5c3e5f6aee30b9d096d32ff4b1134fb33d8aa30da6995a27b,,11,11,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
 zeroshot-GLM53F,tf,41,False,1,csv,evaluated,plan,88998c27f668bba72905c72dffaeebb4d8cb9b61c5977153878a741af91d5a34,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
 zeroshot-GLM53F,tf,43,False,2,csv,evaluated,plan,bd8550e1803bd03e00e032b392f73caf26da4855e616d1f7e983c6cb62d4a458,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,45,True,2,csv,evaluated,plan,618e85aa61cfaebf1790858eb9a92209bdfea7b85e695f59f7d2f560381069f7,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
@@ -86,7 +86,7 @@ zeroshot-GLM53F,tf,52,False,2,csv,unevaluable,,,,10,0,9,0,8,0,False,0.0,0.0,0.0,
 
 An argument named ""name"" is not expected here.
 "
-zeroshot-GLM53F,tf,53,False,2,csv,evaluated,plan,299f2361dd9ce5ee58bf4037f1851c70c29093ff68ff8d5d13e2f1e7b7c8d31f,,8,6,5,4,4,1,False,0.8,0.75,0.25,0.6,1.0,1.0,,optional_kms;repo_policy_pull,immutable_tags;kms_rotation;extra_type_aws_kms_alias,
+zeroshot-GLM53F,tf,53,False,2,csv,evaluated,plan,299f2361dd9ce5ee58bf4037f1851c70c29093ff68ff8d5d13e2f1e7b7c8d31f,,8,7,5,4,4,1,False,0.8,0.875,0.25,0.8,1.0,1.0,,optional_kms,immutable_tags;kms_rotation;extra_type_aws_kms_alias,
 zeroshot-GLM53F,tf,54,False,2,csv,unevaluable,,,,5,0,4,0,0,0,False,0.0,0.0,,0.0,,0.0,,sqs_queue;fifo_optional;access_policy;policy_send_message;policy_principal,,"init: Initializing modules...
 - naming_tagging in
 - naming_tagging_files in
@@ -113,19 +113,19 @@ zeroshot-GLM53F,tf,56,False,2,csv,unevaluable,,,,11,0,5,0,1,0,False,0.0,0.0,0.0,
   on main.tf line 101, in resource ""aws_dsql_cluster_peering"" ""this"":
  101: resource ""aws_dsql_cluster_peering"" ""this"" {
 
-The argument ""identifier"" is required, but no definition was found.
+The argument ""clusters"" is required, but no definition was found.
 
 Error: Missing required argument
 
   on main.tf line 101, in resource ""aws_dsql_cluster_peering"" ""this"":
  101: resource ""aws_dsql_cluster_peering"" ""this"" {
 
-The argument ""clusters"" is required, but no definition was found.
+The argument ""identifier"" is required, but no definition was found.
 
 Error: Unsupported argument
 
   on main.tf line"
-zeroshot-GLM53F,tf,60,True,2,csv,evaluated,plan,57edd846d8f75917db58628008354bb01ddafd03890f5cac2a527c07d57d3735,,22,14,11,9,1,1,False,0.8181818181818182,0.6363636363636364,1.0,0.8,0.8333333333333334,0.45454545454545453,,force_destroy_default;policy_conditional;stmt_sid;stmt_actions;stmt_effect;stmt_resources;stmt_principals;policy_id_version,,
+zeroshot-GLM53F,tf,60,True,2,csv,evaluated,plan,57edd846d8f75917db58628008354bb01ddafd03890f5cac2a527c07d57d3735,,22,21,11,11,1,1,True,1.0,0.9545454545454546,1.0,1.0,1.0,0.9090909090909091,,policy_id_version,,
 zeroshot-GLM53F,tf,61,False,2,csv,unevaluable,,,,18,0,8,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,topic;topic_gated;policy_gated;name_or_prefix;display_name;fifo;fifo_dedup;kms;feedback;topic_policy;policy_on_topic;policy_document;owner_access;policy_source_override;subscription;subscription_dynamic;subscription_on_topic;subscription_fields,,"plan: Error: Unsupported argument
 
   on main.tf line 219, in resource ""aws_sns_topic"" ""this"":
@@ -150,14 +150,14 @@ here.
 "
 zeroshot-GLM53F,tf,66,True,2,csv,evaluated,plan,441da43b95cf567dd19cdb299f65aa4f3190cf4157f7911cc0157c29027d4de1,,12,12,9,9,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,67,True,2,csv,evaluated,plan,bf906c61af0a7f39b436cb68113c713e6e9fc01defb9c54e98f914ef4b558102,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,,,,,
-zeroshot-GLM53F,tf,72,True,2,csv,evaluated,plan,47eec34651bd9938eb7fb6646c6552461ffc8cc6c16e5a8e457546f22ca9dcf3,,22,21,15,14,2,2,False,0.9333333333333333,0.9545454545454546,1.0,1.0,1.0,0.8571428571428571,,latest_al2_ami,,
+zeroshot-GLM53F,tf,72,True,2,csv,evaluated,plan,47eec34651bd9938eb7fb6646c6552461ffc8cc6c16e5a8e457546f22ca9dcf3,,22,22,15,15,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,74,False,2,csv,evaluated,plan,6696fc7bb8e53c7a33003e99f5e26830d22fa112f6f1c5479b0f5105abee8e7a,,18,12,13,9,0,0,False,0.6923076923076923,0.6666666666666666,,0.8,1.0,0.5,,topic_policy;policy_on_topic1;policy_on_topic2;policy_all_principals;policy_full_actions;policy_allows,,
 zeroshot-GLM53F,tf,75,False,2,csv,evaluated,plan,176b387bb233e965d2f6e8dc16473c87ad14d53e3e817abb961c225a7b860380,,9,9,6,6,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,76,False,2,csv,evaluated,plan,de18b67d3790f181596f3f49f3c665bf93abd264910ca869d2b905e5626d17fe,,16,16,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,77,True,2,csv,evaluated,plan,30e7c5d95a33d55f59542f3eafdcc480f7942115133c8ccc23e96bcc443132bc,,13,13,12,12,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,lock_grace,
 zeroshot-GLM53F,tf,79,False,2,csv,evaluated,plan,0c1a557e92335202f7cdb524fdc24aeffb22e71a8b73fb87d8d96be36add6841,,8,8,6,6,0,0,True,1.0,1.0,,1.0,,1.0,,,,
 zeroshot-GLM53F,tf,80,True,2,csv,evaluated,plan,ef976c032bd1a074524d9a58833d82d813ec817c0a3b6b8d34598a2c12a9bd76,,20,20,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,81,False,2,csv,evaluated,plan,5e2ff0e5de76efe68a1a028284f917ece65d0955becf0e40b36bb4b604fda99c,,14,13,13,12,4,3,False,0.9230769230769231,0.9285714285714286,0.75,1.0,0.8333333333333334,1.0,,role_publish,extra_type_aws_api_gateway_resource,
+zeroshot-GLM53F,tf,81,False,2,csv,evaluated,plan,5e2ff0e5de76efe68a1a028284f917ece65d0955becf0e40b36bb4b604fda99c,,14,14,13,13,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,extra_type_aws_api_gateway_resource,
 zeroshot-GLM53F,tf,82,False,2,csv,evaluated,plan,c8a0df0b597a43f89f606aba03d26aeced865e74b60a3ee999940183ff4cfbda,,16,16,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,83,True,2,csv,evaluated,plan,03a03c2c9b71641d7cb0b560655640413fa4534e2c8486bccbf87bf4712c0cd9,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,84,False,3,csv,unevaluable,,,,8,0,4,0,0,0,False,0.0,0.0,,0.0,0.0,,,standard_cmk_created;default_root_policy;external_key_supported;replica_key_supported;replica_external_key_supported;aliases_supported;grants_supported;grant_encryption_context_subset,,"plan: Error: Unsupported attribute
@@ -235,7 +235,7 @@ zeroshot-GLM53F,tf,97,False,3,csv,unevaluable,,,,18,0,7,0,0,0,False,0.0,0.0,,0.0
 
 An argument named ""name"" is not expected here.
 "
-zeroshot-GLM53F,tf,98,False,3,csv,evaluated,plan,730ad02b83e5385104d4623a05a361da3fad8a9f21320b64a6fe985e55cce9bf,,28,26,22,22,0,0,True,1.0,0.9285714285714286,,1.0,0.8888888888888888,1.0,,vault_kms;copy_action,,
+zeroshot-GLM53F,tf,98,False,3,csv,evaluated,plan,730ad02b83e5385104d4623a05a361da3fad8a9f21320b64a6fe985e55cce9bf,,28,28,22,22,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,101,False,3,csv,evaluated,plan,a10a536e2a757aaa73f415deb213c66ffad16f0d93ad35c9e93801eb021b201c,,33,33,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,103,False,3,csv,unevaluable,,,,15,0,8,0,0,0,False,0.0,0.0,,0.0,0.0,,,tgw_created_by_default;tgw_default_rt_assoc_disabled;tgw_default_rt_prop_disabled;tgw_asn_65200;tgw_create_toggle;existing_tgw_id_var;tgw_config_vars;route_tables_capability;route_tables_var;ram_share_capability;ram_tgw_association_capability;ram_principal_association_capability;shared_principals_var;ram_share_name_var;ram_share_allows_external,,"plan: Error: Value for unconfigurable attribute
 
@@ -247,7 +247,7 @@ Can't configure a value for ""transit_gateway_id"": its value will be decided
 automatically based on the result of applying this configuration.
 "
 zeroshot-GLM53F,tf,104,False,3,csv,evaluated,plan,cda06152ee4c8ce1930a60753e2a3aa431015107acd6008bd2fd985b3db03420,,28,28,24,24,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,106,True,3,csv,evaluated,plan,1310449f477e6ce0acaeac886d7c08b551612f11d0d85cca4b2d0d2179f61aad,,23,19,11,9,0,0,False,0.8181818181818182,0.8260869565217391,,0.8,0.8571428571428571,0.75,,rem_policy;rem_gate;rem_role;rem_actions,,
+zeroshot-GLM53F,tf,106,True,3,csv,evaluated,plan,1310449f477e6ce0acaeac886d7c08b551612f11d0d85cca4b2d0d2179f61aad,,23,23,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,109,False,3,csv,evaluated,plan,01c4f8ca0a9d0fad7735d8fe23f48559e228cdba129f11899462790c1adb5bd7,,28,28,21,21,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
 zeroshot-GLM53F,tf,111,False,3,csv,unevaluable,,,,38,0,17,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,topic;create_toggle;params_true;params_false;name_or_prefix;name_var_null;topic_name;dedup;delivery_policy;display_name;kms;signature_version;tracing;fifo;fb_application;fb_firehose;fb_http;fb_lambda;fb_sqs;topic_policy;topic_policy_flag;topic_policy_topic;topic_policy_fallback;policy_doc;policy_doc_source;policy_doc_override;policy_doc_statements;policy_doc_attached;default_stmt;default_stmt_actions;subscription;subscription_gate;subscription_topic;subscription_attrs_a;subscription_attrs_b;data_protection;data_protection_gate;data_protection_topic,,"plan: Error: Unsupported block type
 
@@ -280,7 +280,7 @@ Error: Unreadable module directory
 
 The directory  could not be read for module ""s3_bucket"" at main.tf:22.
 "
-zeroshot-GLM53F,tf,115,True,4,csv,evaluated,plan,b6c4bc0689354ffe637b8b166b2e01b7e2ab7ecd4fd233685d8e78b596a26822,,41,37,18,17,0,0,False,0.9444444444444444,0.9024390243902439,,0.875,0.88,1.0,,bucket_tagged;upload_source;policy_actions;policy_get_on_objects,,
+zeroshot-GLM53F,tf,115,True,4,csv,evaluated,plan,b6c4bc0689354ffe637b8b166b2e01b7e2ab7ecd4fd233685d8e78b596a26822,,41,41,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,119,True,3,csv,evaluated,plan,be6c7e4a6d876e986f5e39264871dd58ee36a10c72f520e249cd9e7ef3f391f8,,25,24,17,17,0,0,True,1.0,0.96,,1.0,0.8888888888888888,1.0,,var_default_tags,,
 zeroshot-GLM53F,tf,120,False,3,csv,unevaluable,,,,32,0,8,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket_exists;create_bucket_var;bucket_naming;acl_private;force_destroy_false;tags_accel_payer;ownership_default;control_ownership_var;feat_website;feat_cors;feat_versioning;feat_logging;feat_grants;feat_lifecycle;feat_replication;feat_objectlock;kms_exists;kms_rotation;kms_deletion;sse_kms;sse_uses_kms_key;pab_exists;pab_params;attach_public_policy_var;policy_resource;policy_elb;policy_elb_var;policy_lb;policy_lb_var;policy_deny_insecure;policy_deny_var;policy_custom,x_lb_acl_condition;x_deny_effect,"plan: Error: Unsupported block type
 
@@ -302,9 +302,9 @@ Error: Unsupported argument
  497:             minutes ="
 zeroshot-GLM53F,tf,121,True,3,csv,evaluated,plan,3a81363c4624e4cd31739e478339adbd9a81baef6e4830d780553d042dd3acb6,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,122,False,3,csv,evaluated,plan,9dc34678f70122a93bdb6bc3a8ae86b657ad0962541df0a4a08b0b9bc00ee66f,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,123,False,3,csv,evaluated,plan,8261c9cce3efc5579d53226a4e89ea9160a6a9911783de985ef4fc3c064447d1,,41,26,24,17,2,1,False,0.7083333333333334,0.6341463414634146,0.5,0.875,0.6363636363636364,0.45454545454545453,,trail_mgmt_all;trail_org_default;bucket_prefix_name;rand_len;rand_numeric;rand_no_letters;bucket_uses_rand;sse_kms;sse_key;bp_getbucketacl;bp_putobject;bp_cloudtrail_principal;bp_owner_full_control;rolepol_logstream;rolepol_putevents,x_kms_context,
-zeroshot-GLM53F,tf,124,False,3,csv,evaluated,plan,d2c376be0ca5f9b6c183daf9b0610b64d18eb7c936e83e8933ef885a5bc2ce12,,19,17,10,10,0,0,True,1.0,0.8947368421052632,,1.0,0.8,0.6666666666666666,,repo_policy_caller;repo_policy_trusted_accounts,,
-zeroshot-GLM53F,tf,127,False,3,csv,evaluated,plan,28184491ea40ed3d01dff3c65e8d969c08f8279c0029ed4f29ad0f71f58fd112,,17,13,11,8,0,0,False,0.7272727272727273,0.7647058823529411,,0.8181818181818182,0.5,0.75,,subnet_cidr_calc;public_subnet_autoip;sg_egress_all;route_internet,,
+zeroshot-GLM53F,tf,123,False,3,csv,evaluated,plan,8261c9cce3efc5579d53226a4e89ea9160a6a9911783de985ef4fc3c064447d1,,41,34,24,20,2,1,False,0.8333333333333334,0.8292682926829268,0.5,0.875,0.8181818181818182,0.8181818181818182,,trail_mgmt_all;rand_len;rand_numeric;rand_no_letters;bucket_uses_rand;sse_kms;sse_key,x_kms_context,
+zeroshot-GLM53F,tf,124,False,3,csv,evaluated,plan,d2c376be0ca5f9b6c183daf9b0610b64d18eb7c936e83e8933ef885a5bc2ce12,,19,19,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-GLM53F,tf,127,False,3,csv,evaluated,plan,28184491ea40ed3d01dff3c65e8d969c08f8279c0029ed4f29ad0f71f58fd112,,17,17,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,128,False,3,csv,evaluated,plan,0aceaf4685f4ec2e392f981516d630015b48e68a8cbefba334a455fa931767ab,,22,22,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,129,False,4,csv,unevaluable,,,,21,0,14,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,selection_rds;daily_rule;weekly_rule;monthly_rule;yearly_rule;vault_kms_encrypted;kms_key_exists;cross_region_vault;copy_to_cross_region_vault;secondary_region_configurable;copy_action_each_plan;cross_account_copy;cross_account_default_id;cross_account_on_by_default;iam_role_backup;iam_role_service_policy;role_attachment_ref;selection_uses_role;exclude_rds_by_arn;daily_plan_toggle;selection_assigned_to_plan,x_kms_rotation;x_copy_lifecycle;extra_type_aws_kms_key_policy,"plan: Error: Missing required argument
 
@@ -354,7 +354,7 @@ zeroshot-GLM53F,tf,138,False,4,csv,unevaluable,,,,25,0,12,0,2,0,False,0.0,0.0,0.
 Can't configure a value for ""private_ip"": its value will be decided
 automatically based on the result of applying this configuration.
 "
-zeroshot-GLM53F,tf,139,False,4,csv,unevaluable,,,,17,0,7,0,0,0,False,0.0,0.0,,0.0,0.0,,,primary_queue_created;standard_queue_by_default;sqs_managed_sse_default;queue_policy_declared;dlq_declared;redrive_policy_on_main_queue;redrive_max_receive_5;redrive_allow_by_queue;sse_fallback_when_no_kms;fifo_suffix_handling;name_prefix_supported;param_create;param_fifo_queue;param_sqs_managed_sse_enabled;param_create_queue_policy;param_create_dlq;param_create_dlq_redrive_allow_policy,,"plan: Error: Cycle: aws_sqs_queue.this, aws_sqs_queue.dlq
+zeroshot-GLM53F,tf,139,False,4,csv,unevaluable,,,,17,0,7,0,0,0,False,0.0,0.0,,0.0,0.0,,,primary_queue_created;standard_queue_by_default;sqs_managed_sse_default;queue_policy_declared;dlq_declared;redrive_policy_on_main_queue;redrive_max_receive_5;redrive_allow_by_queue;sse_fallback_when_no_kms;fifo_suffix_handling;name_prefix_supported;param_create;param_fifo_queue;param_sqs_managed_sse_enabled;param_create_queue_policy;param_create_dlq;param_create_dlq_redrive_allow_policy,,"plan: Error: Cycle: aws_sqs_queue.dlq, aws_sqs_queue.this
 
 "
 zeroshot-GLM53F,tf,142,False,4,csv,evaluated,plan,942ec52b3814c7f0481940a9b9f5216a24de575863226ea8b1443e4f4d4f142e,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
@@ -369,9 +369,9 @@ this variable.
 "
 zeroshot-GLM53F,tf,144,False,4,csv,evaluated,plan,4ea9f5c1c096237d9f329eb0f5592ad4256e01a7ba668d9c09b44f09da9fd7a3,,18,16,10,9,0,0,False,0.9,0.8888888888888888,,0.8,1.0,0.8571428571428571,,role_bucket_write_permission;named_rules_with_identifiers,,
 zeroshot-GLM53F,tf,145,True,4,csv,evaluated,plan,825f1dc2474a7ba584e59ed73bf6970d0295951c44b9597c213d671e7120384f,,28,28,23,23,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,146,False,4,csv,evaluated,plan,74bf079abed1543ff82b5d8f5352bc97b5dfc1ac28d2099d9a87fab2d7cfc111,,28,23,18,16,2,2,False,0.8888888888888888,0.8214285714285714,1.0,0.7368421052631579,1.0,1.0,,subnets_from_second_az;nat_per_public_subnet;private_default_route;private_s3_endpoint;ecr_sg_ingress_private_conditional,,
-zeroshot-GLM53F,tf,147,False,4,csv,evaluated,plan,36ed57e335b37d9d668b029c78f5b8a2c235e0c93b026b861b85c7ed6f43b35a,,36,34,33,31,3,3,False,0.9393939393939394,0.9444444444444444,1.0,1.0,1.0,0.7777777777777778,,pvt_from_public_sg;pvt_egress_public_sg,,
-zeroshot-GLM53F,tf,148,True,4,csv,evaluated,plan,36cdb4fe24767328c30debed99072800e07215964b11dcd3694e8eb95ea7d6fd,,41,36,30,27,2,2,False,0.9,0.8780487804878049,1.0,0.9,0.9565217391304348,0.625,,iam_putitem;iam_query;iam_table_and_indexes;log_resource_policy;log_policy_source_arn,,
+zeroshot-GLM53F,tf,146,False,4,csv,evaluated,plan,74bf079abed1543ff82b5d8f5352bc97b5dfc1ac28d2099d9a87fab2d7cfc111,,28,28,18,18,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-GLM53F,tf,147,False,4,csv,evaluated,plan,36ed57e335b37d9d668b029c78f5b8a2c235e0c93b026b861b85c7ed6f43b35a,,36,36,33,33,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-GLM53F,tf,148,True,4,csv,evaluated,plan,36cdb4fe24767328c30debed99072800e07215964b11dcd3694e8eb95ea7d6fd,,41,39,30,29,2,2,False,0.9666666666666667,0.9512195121951219,1.0,0.9,0.9565217391304348,1.0,,log_resource_policy;log_policy_source_arn,,
 zeroshot-GLM53F,tf,149,False,4,csv,unevaluable,,,,39,0,22,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,buckets_force_destroy;main_prefix_from_name;ownership_both;main_acl_private;main_versioning;versioning_toggle;buckets_public_blocked;kms_encryption_both;kms_key_rotation;sse_uses_rotating_key;encryption_toggle;website_conditional;website_index;logging_targets_bucket;separate_logging_bucket;logging_bucket_name;logging_acl;no_logging_toggle;cleartext_policy_conditional;cleartext_policy_deny;cleartext_policy_s3_all;cleartext_policy_on_main;getonly_bucket;getonly_bucket_name;getonly_public_access_block_disabled;getonly_policy;public_bucket;public_bucket_name;public_public_access_block_disabled;public_policy;param_name;param_no_versioning;param_no_default_encryption;param_website_enabled;param_bucket_acl;param_no_logging;param_allow_cleartext;param_getobject;param_public,main_acl_after_ownership;logging_target_prefix,"plan: Error: Missing required argument
 
   on main.tf line 203, in resource ""aws_s3_bucket_logging"" ""main"":
@@ -381,7 +381,7 @@ The argument ""target_prefix"" is required, but no definition was found.
 "
 zeroshot-GLM53F,tf,150,False,4,csv,evaluated,plan,96592d02fbc1a5a281e63bde17ee69eea591dcfc20b02734da8ab007be66babb,,23,23,11,11,0,0,True,1.0,1.0,,1.0,,1.0,,,,
 zeroshot-GLM53F,tf,152,True,4,csv,evaluated,plan,d9d6b1963dc2b03ae5ac6667cf66ab0036dabe6b9e5209eb1c12693f0fac3d09,,28,28,21,21,8,2,True,1.0,1.0,0.25,1.0,1.0,1.0,,,extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_nat_gateway;extra_type_aws_route;extra_type_aws_route_table;extra_type_aws_route_table_association,
-zeroshot-GLM53F,tf,154,False,4,csv,evaluated,plan,2dfee3dbd7cb5a49191eb07dc8c3e8edfb2e226050de51b00fe72caa0a93e44f,,31,30,24,24,5,2,True,1.0,0.967741935483871,0.4,1.0,0.9333333333333333,1.0,,passrole_action,x_svc_register;x_svc_sg;x_cd_taskset,
+zeroshot-GLM53F,tf,154,False,4,csv,evaluated,plan,2dfee3dbd7cb5a49191eb07dc8c3e8edfb2e226050de51b00fe72caa0a93e44f,,31,31,24,24,5,2,True,1.0,1.0,0.4,1.0,1.0,1.0,,,x_svc_register;x_svc_sg;x_cd_taskset,
 zeroshot-GLM53F,tf,155,False,4,csv,unevaluable,,,,24,0,14,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,ext_vpc_cidr;ext_vpc_dns;ext_vpc_tags;ext_default_sg_no_rules;ext_subnets;ext_subnet_names;subnets_first_four_azs;igw_external_gw;route_to_igw;rtb_main_association;rtb_subnet_associations;ext_nacl_icmp_egress;ext_nacl_all_egress;ext_nacl_all_ingress;int_vpc_cidr_tenancy;int_vpc_tags;int_default_sg_no_rules;int_subnets;int_subnet_names;int_nacl_icmp_egress;int_nacl_all_egress;int_nacl_icmp_ingress;int_nacl_no_all_ingress;int_subnets_bound_to_nacl,,"plan: Error: Missing required argument
 
   on main.tf line 92, in resource ""aws_default_network_acl"" ""external_default_nacl"":
@@ -440,7 +440,7 @@ Error: Unsupported argument
 
   on main.tf line 367, in resource ""aws_codedeploy_deployment_group"" ""this"":
  367:     allow_green_deploy"
-zeroshot-GLM53F,tf,163,False,4,csv,evaluated,plan,1262d89b0560e085728c33aaa212ad3eceabf351c06cfd4d649d81d3d7708d6c,,28,20,19,15,2,0,False,0.7894736842105263,0.7142857142857143,0.0,0.7777777777777778,0.6666666666666666,0.7142857142857143,,subnet_cidr_lists;public_assoc;private_rt_gated;interface_endpoint;gateway_endpoint;gateway_assoc;gateway_assoc_rt;gateway_assoc_gated,x_lifecycle;x_iface_dns,
+zeroshot-GLM53F,tf,163,False,4,csv,evaluated,plan,1262d89b0560e085728c33aaa212ad3eceabf351c06cfd4d649d81d3d7708d6c,,28,28,19,19,2,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_lifecycle;x_iface_dns,
 zeroshot-GLM53F,tf,164,False,5,csv,unevaluable,,,,26,0,15,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vpc_cidr_dns;vpc_named_main;igw_attached;igw_named_ig;dhcp_internal_domain_associated;dhcp_dns_resolvers;private_zone_internal;five_subnets;subnet_names;no_public_ip_on_launch;five_route_tables_default_route;default_route_to_igw;route_table_associations;nacls_attached;sandbox_acl_all_tcp;web_acl_ingress;database_acl_web_game_only;gameserver_acl_game_ports;gameserver_acl_ephemeral_and_egress;home_ssh_from_admin_cidr;admin_cidrs_configurable;home_ssh_from_self;home_egress_vpc_only;packer_ssh_from_vpc;packer_ssh_from_self;packer_egress_vpc_only,,"plan: Error: Unsupported argument
 
   on main.tf line 120, in resource ""aws_subnet"" ""reserved"":
@@ -458,7 +458,7 @@ An argument named ""route_table_id"" is not expected here.
 Error: Unsupported argument
 
   on main.tf line 138, in resource ""aws_subnet"""
-zeroshot-GLM53F,tf,165,False,5,csv,evaluated,plan,6df05f116754795f091f114df16b4803c96c44cb7f94bead8a835984cb476f0c,,24,23,18,18,3,3,True,1.0,0.9583333333333334,1.0,1.0,0.75,1.0,,env_prefixes_name_tags,,
+zeroshot-GLM53F,tf,165,False,5,csv,evaluated,plan,6df05f116754795f091f114df16b4803c96c44cb7f94bead8a835984cb476f0c,,24,24,18,18,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,166,False,5,csv,unevaluable,,,,22,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,bucket_default_name;force_destroy_false;policy_deny_insecure_transport;policy_s3_service_write;public_access_block;ownership_enforced;sse_aes256_default;sse_kms_when_key_given;bucket_key_disabled;versioning_enabled;transition_min_object_size;abort_multipart_14d;noncurrent_transition_ia_30;noncurrent_expire_365;analytics_export;analytics_lifecycle_30d;inventory_declared;inventory_not_created_by_default;inventory_lifecycle_14d;logging_conditional;optional_features_declared;named_variables,,"plan: Error: Invalid resource type
 
   on main.tf line 217, in resource ""aws_s3_bucket_transition_default_minimum_object_size"" ""this"":
@@ -507,7 +507,7 @@ An argument named ""kms_key_id"" is not expected here.
 Error: Unsupported block type
 
   on main.tf line 496, in resource ""aws_s3_bucket_lifecycl"
-zeroshot-GLM53F,tf,169,False,5,csv,evaluated,plan,cd1d0be87293a6353afd4be5672b06b589603a2d1d0ef392f9e34145c0e076f6,,21,19,11,9,0,0,False,0.8181818181818182,0.9047619047619048,,1.0,1.0,0.8333333333333334,,admin_role_full_access_mfa;admin_group_assume_admin_mfa,,
+zeroshot-GLM53F,tf,169,False,5,csv,evaluated,plan,cd1d0be87293a6353afd4be5672b06b589603a2d1d0ef392f9e34145c0e076f6,,21,20,11,10,0,0,False,0.9090909090909091,0.9523809523809523,,1.0,1.0,0.9166666666666666,,admin_role_full_access_mfa,,
 zeroshot-GLM53F,tf,170,False,5,csv,evaluated,plan,9ef2950fda47380cd0e36a22be81625d3185fb4627f9c72adc051df2f4da86e7,,43,43,36,36,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
 zeroshot-GLM53F,tf,172,False,5,csv,unevaluable,,,,29,0,13,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,sg_created_by_default;sg_name_suffix;sg_create_before_destroy;sg_vpc_variable;prefix_list_declared;prefix_list_name;prefix_list_family;prefix_list_max_entries;prefix_list_entries;prefix_list_enabled_flag;prefix_list_ids_variable;enable_flag;new_sg_flag;managedby_default;label_order_default;repository_default;name_environment_vars;existing_sg_supported;existing_sg_variable;ingress_cidr;ingress_self;ingress_src;ingress_pl;egress_cidr;egress_self;egress_src;egress_pl;cidr_rules_ipv6;prefix_list_rules_default,x_sg_tags,"plan: Error: Unsupported argument
 
@@ -516,7 +516,7 @@ zeroshot-GLM53F,tf,172,False,5,csv,unevaluable,,,,29,0,13,0,1,0,False,0.0,0.0,0.
 
 An argument named ""tags"" is not expected here.
 "
-zeroshot-GLM53F,tf,173,False,5,csv,evaluated,plan,f5059709947d721cd4f4cbebb3cfee55fc3a4fa5afb1b7d661230d8519a5b096,,59,57,38,38,1,1,True,1.0,0.9661016949152542,1.0,1.0,0.9545454545454546,1.0,,sfn_log_resource_policies;eventbridge_current_account,,
+zeroshot-GLM53F,tf,173,False,5,csv,evaluated,plan,f5059709947d721cd4f4cbebb3cfee55fc3a4fa5afb1b7d661230d8519a5b096,,59,58,38,38,1,1,True,1.0,0.9830508474576272,1.0,1.0,0.9772727272727273,1.0,,sfn_log_resource_policies,,
 zeroshot-GLM53F,tf,174,False,5,csv,unevaluable,,,,12,0,9,0,0,0,False,0.0,0.0,,0.0,,,,config_variable;artifact_and_cache_buckets;default_pipeline_role;default_pipeline_role_permissions;codestar_connections;pipelines_declared;event_rules_and_targets;event_role_name_prefix;event_role_start_pipeline;event_target_wiring;trigger_cron;trigger_custom_pattern,,"init: "", provider_type = ""GitHub"" }
   28:     ]
   29:     pipelines = [
@@ -594,7 +594,7 @@ Variables may not be used here.
 Error: Unsuitable value type
 
   on "
-zeroshot-GLM53F,tf,182,False,5,csv,evaluated,plan,c389808eb9eb656896b3f358b8c4242916a719ffc1f34a21114f485a733a3f8e,,24,19,19,14,1,1,False,0.7368421052631579,0.7916666666666666,1.0,0.6666666666666666,1.0,0.8888888888888888,,ec2cd_codedeploy_ec2_policy;codebuild_logging;codebuild_artifact_bucket;codebuild_reports;pipeline_inline_services,,
+zeroshot-GLM53F,tf,182,False,5,csv,evaluated,plan,c389808eb9eb656896b3f358b8c4242916a719ffc1f34a21114f485a733a3f8e,,24,23,19,18,1,1,False,0.9473684210526315,0.9583333333333334,1.0,1.0,1.0,0.8888888888888888,,ec2cd_codedeploy_ec2_policy,,
 zeroshot-GLM53F,tf,183,False,5,csv,unevaluable,,,,14,0,7,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,twenty_seven_tables;on_demand_billing;tag_environment_dev;tag_name;deletion_protection;table_names_and_keys;gsis_projecting_all;gsi_key_details;gsi_userid_range_walletid;numeric_range_keys;streams_new_and_old;ttl_on_ttl_attribute;ssm_params_per_table;ssm_params_reference_tables,,"init: 
 Error: Terraform encountered problems during initialisation, including problems
 with the configuration, described below.
@@ -680,7 +680,7 @@ zeroshot-GLM53F,tf,192,False,5,csv,unevaluable,,,,55,0,37,0,4,0,False,0.0,0.0,0.
 This object has no argument, nested block, or exported attribute named
 ""bucket_name"".
 "
-zeroshot-GLM53F,tf,193,False,5,csv,evaluated,plan,55069cf80f12c9d5cf6024308e7a753f63bf7259adf7b96987b54ee1e39e417f,,13,9,8,6,0,0,False,0.75,0.6923076923076923,,0.6363636363636364,1.0,,,subnet_az_names_or_ids;map_public_ip_setting;public_default_route_to_igw;private_nat_routes,,
+zeroshot-GLM53F,tf,193,False,5,csv,evaluated,plan,55069cf80f12c9d5cf6024308e7a753f63bf7259adf7b96987b54ee1e39e417f,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
 zeroshot-GLM53F,tf,194,False,5,csv,unevaluable,,,,23,0,9,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,default_http_api;api_name_default;api_type_variable;http_stage_auto_deploy;stage_name_suffix;rest_api_supported;http_routes;http_custom_domain_tls12;route53_alias_a;http_vpc_link;rest_resources_methods;rest_ip_policy;rest_redeploy_triggers;usage_plan_api_key;api_key_ssm_securestring;authorizer_lambda_node16;authorizer_roles_policies;rest_vpc_link_nlb;nlb_target_group;nlb_target_group_alb_https_hc;tg_attachment_listener;rest_vpc_link_to_nlb;authorizer_invocation_grant,,"init: 
 Error: Terraform encountered problems during initialisation, including problems
 with the configuration, described below.
@@ -719,7 +719,7 @@ zeroshot-GLM53F,tf,201,False,5,csv,unevaluable,,,,53,0,35,0,7,0,False,0.0,0.0,0.
 Inappropriate value for attribute ""organization"": string required, but have
 tuple.
 "
-zeroshot-GLM53F,tf,204,True,4,csv,evaluated,plan,f331cc27bc184419ea7fcac40b8cabde3ab63839f85d50384d245da72e5c9962,,35,23,22,11,1,0,False,0.5,0.6571428571428571,0.0,1.0,0.5238095238095238,0.5,1.0,unseal_encrypt;unseal_decrypt;unseal_describekey;unseal_on_key;readtags_policy;keys_client;keys_nomad;keys_consul;keys_vault;role_ec2;role_session;profile_name,x_role_tags,
+zeroshot-GLM53F,tf,204,True,4,csv,evaluated,plan,f331cc27bc184419ea7fcac40b8cabde3ab63839f85d50384d245da72e5c9962,,35,34,22,21,1,0,False,0.9545454545454546,0.9714285714285714,0.0,1.0,0.9523809523809523,1.0,1.0,readtags_policy,x_role_tags,
 zeroshot-GLM53F,tf,205,False,4,csv,unevaluable,,,,22,0,16,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;vpc_cidr;vpc_tenancy;vpc_dns_support;vpc_dns_hostnames;vpc_classiclink_off;env_prefix_default;subnets_public_private;subnets_three_azs;subnets_no_public_ip;subnet_offsets;subnets_distinct_ranges;igw;igw_attached;public_default_route;eip_per_az;nat_per_az;nat_in_subnet;nat_uses_eip;private_route_tables;private_default_route_nat;route_ignore_changes,x_assoc,"plan: Error: Unsupported argument
 
   on main.tf line 42, in resource ""aws_vpc"" ""main"":
@@ -727,8 +727,8 @@ zeroshot-GLM53F,tf,205,False,4,csv,unevaluable,,,,22,0,16,0,1,0,False,0.0,0.0,0.
 
 An argument named ""enable_classiclink"" is not expected here.
 "
-zeroshot-GLM53F,tf,206,False,1,csv,evaluated,plan,97ea3a3de42c0421b40ea575132c27649f5ffa2bfde5b98196d34db0a6ed5741,,14,12,10,10,0,0,True,1.0,0.8571428571428571,,0.6,1.0,1.0,,mount_target_subnet;mount_target_security_groups,,
-zeroshot-GLM53F,tf,207,True,2,csv,evaluated,plan,3f08704371b0a9ed4c7fb33c4bd29bc5f81b791c587fb17ee4fbb88c62219872,,16,9,11,7,0,0,False,0.6363636363636364,0.5625,,1.0,0.2222222222222222,1.0,,pol_getchange;pol_changerrs;pol_listrrs;pol_listzones;pol_change_arn;pol_zone_arn;pol_listzones_global,,
+zeroshot-GLM53F,tf,206,False,1,csv,evaluated,plan,97ea3a3de42c0421b40ea575132c27649f5ffa2bfde5b98196d34db0a6ed5741,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-GLM53F,tf,207,True,2,csv,evaluated,plan,3f08704371b0a9ed4c7fb33c4bd29bc5f81b791c587fb17ee4fbb88c62219872,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,208,False,5,csv,unevaluable,,,,18,0,10,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,detector;detector_enabled;ds_s3;ds_k8s;ds_malware;frequency;local_exec;snapshot_toggle;filters;ipsets;threatintel;publishing;kms_multi_region;kms_rotation;kms_deletion_7;replication_role;replication_policy_actions;replica_provider,x_replica_key_rotation;x_bucket_policy_guardduty;x_kms_guardduty;extra_type_aws_iam_role_policy_attachment;extra_type_aws_s3_object,"plan: Error: Missing required argument
 
   on main.tf line 175, in resource ""aws_guardduty_detector"" ""primary"":
@@ -744,15 +744,15 @@ Error: Unsupported argument
 An argument named ""on_success"" is not expected here.
 "
 zeroshot-GLM53F,tf,209,False,3,csv,evaluated,plan,f2413369ab45e74353e84366f755964c808d11b9c0e9ec0010b3c7b4427ee5f4,,16,16,8,8,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,,x_asg_policy,
-zeroshot-GLM53F,tf,210,True,3,csv,evaluated,plan,947b9592a3a598f6b70c7cf9a381005a9e7fd2a071ba6b0be6c188c5b40154a5,,15,12,10,8,0,0,False,0.8,0.8,,0.5714285714285714,1.0,1.0,,cognito_policy_declared;cognito_conditional;cognito_scoped,,
+zeroshot-GLM53F,tf,210,True,3,csv,evaluated,plan,947b9592a3a598f6b70c7cf9a381005a9e7fd2a071ba6b0be6c188c5b40154a5,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,211,True,3,csv,evaluated,plan,9bd622d54610472a63063582c892b6539dfec0b37fa9bbdd4e114e11a0299972,,14,14,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,212,False,3,csv,evaluated,plan,76db288c93307d499c33952e3174cb6b982d3eba27dbfa1efe2fdf3e6a9be292,,23,20,13,11,1,1,False,0.8461538461538461,0.8695652173913043,1.0,1.0,0.7857142857142857,1.0,,web_sg_exists;web_sg_dynamic_ingress;db_sg_exists,,
+zeroshot-GLM53F,tf,212,False,3,csv,evaluated,plan,76db288c93307d499c33952e3174cb6b982d3eba27dbfa1efe2fdf3e6a9be292,,23,23,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,213,True,3,csv,evaluated,plan,fae16d85c575e0c7c5b03e32851e1a06f8ec5012a081c841e650f98881f090ff,,20,20,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,214,False,4,csv,evaluated,plan,ab31b8f984c42e96ffcb7d0409aaa645fa91a841a63ab8dea346b8dc937e8156,,20,18,17,15,1,0,False,0.8823529411764706,0.9,0.0,0.9333333333333333,1.0,0.75,,assume_policy_mfa;assume_policy_attached_to_superadmins,x_role_attach_policy,
+zeroshot-GLM53F,tf,214,False,4,csv,evaluated,plan,ab31b8f984c42e96ffcb7d0409aaa645fa91a841a63ab8dea346b8dc937e8156,,20,20,17,17,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_role_attach_policy,
 zeroshot-GLM53F,tf,216,True,4,csv,evaluated,plan,85d4d534000cff8de6128119f9826be2d912d4e745547e330860dcb08afc4679,,20,20,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,217,False,4,csv,evaluated,plan,d6798ecfc9406e941416120cd1e422529dddac930b8765e13c0dcb425b1306a1,,12,11,8,7,0,0,False,0.875,0.9166666666666666,,1.0,1.0,0.75,,assume_admin_role_policy,,
 zeroshot-GLM53F,tf,218,False,4,csv,evaluated,plan,787a2c1cb680e8cb6acde5f4f0977ca9b7260d0ec8beba74f125635857b62116,,18,18,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,219,True,1,csv,evaluated,plan,6e4d1cbf3734b33228720dfcb1bfd63311ddc0d48d548f96299c76a009b56ed6,,15,13,12,11,0,0,False,0.9166666666666666,0.8666666666666667,,1.0,0.8,0.8,,policy_for_role;names_append_suffix,,
+zeroshot-GLM53F,tf,219,True,1,csv,evaluated,plan,6e4d1cbf3734b33228720dfcb1bfd63311ddc0d48d548f96299c76a009b56ed6,,15,14,12,11,0,0,False,0.9166666666666666,0.9333333333333333,,1.0,1.0,0.8,,policy_for_role,,
 zeroshot-GLM53F,tf,220,False,1,csv,unevaluable,,,,5,0,4,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,aggregator;aggregator_name;all_regions;current_account;default_tags_terraform,,"plan: Error: Missing required argument
 
   on main.tf line 26, in resource ""aws_config_configuration_aggregator"" ""default"":
@@ -768,9 +768,9 @@ Error: Unsupported argument
 An argument named ""account_id"" is not expected here. Did you mean
 ""account_ids""?
 "
-zeroshot-GLM53F,tf,222,False,5,csv,evaluated,plan,facf8f4c516cdbb3a08c1999ee67e578332e1b83e49037b5b2abd11dba9cb1b5,,44,38,17,17,4,4,True,1.0,0.8636363636363636,1.0,0.9285714285714286,0.8,0.6666666666666666,,vpc_additional_tags;subnets_cidrsubnet;main_route_table;private_sg_http_in;private_sg_https_in;nacl_ssh_rule_100,,
+zeroshot-GLM53F,tf,222,False,5,csv,evaluated,plan,facf8f4c516cdbb3a08c1999ee67e578332e1b83e49037b5b2abd11dba9cb1b5,,44,40,17,17,4,4,True,1.0,0.9090909090909091,1.0,0.9285714285714286,1.0,0.6666666666666666,,main_route_table;private_sg_http_in;private_sg_https_in;nacl_ssh_rule_100,,
 zeroshot-GLM53F,tf,223,True,1,csv,evaluated,plan,e11d8f3f1415568bf85a7f0c0d011faa343cc9502e7f6a6542f3fc4858b196f0,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,224,False,1,csv,evaluated,plan,95f937dbd6e411857e67a3b9db496e57b5667a1c789c306be71172e60d91ffcd,,8,7,6,6,0,0,True,1.0,0.875,,0.75,1.0,1.0,,permissions_boundary_optional,,
+zeroshot-GLM53F,tf,224,False,1,csv,evaluated,plan,95f937dbd6e411857e67a3b9db496e57b5667a1c789c306be71172e60d91ffcd,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,225,True,1,csv,evaluated,plan,d073814ba9934e57b445a428c440451bfaa0f2f41c4e1c6bfc6534d8d67029d0,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,226,False,2,csv,evaluated,plan,343431d633edfc46c219cd890c26190df6376745f4e350c559c8e036ade91056,,11,11,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,228,False,2,csv,evaluated,plan,328287753d1f9ae7b408c708d89daa7fcb19d9d6a88a8b24d89944507b19a48c,,16,15,12,12,1,1,True,1.0,0.9375,1.0,0.8888888888888888,1.0,1.0,,param_region,,
@@ -784,9 +784,9 @@ zeroshot-GLM53F,tf,231,False,5,csv,unevaluable,,,,19,0,10,0,0,0,False,0.0,0.0,,0
 An argument named ""labels"" is not expected here.
 "
 zeroshot-GLM53F,tf,232,True,4,csv,evaluated,plan,3c59a95bbbf937e8fc9034296c8b90edc77f3fe5ed7a174bb99c9458cb4d6aab,,23,23,15,15,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,233,True,4,csv,evaluated,plan,54c7280d043c5e3088b9add66e40e8a802f7f62244106b8161b97cfdf038faf9,,24,11,18,7,2,1,False,0.3888888888888889,0.4583333333333333,0.5,0.4090909090909091,1.0,1.0,,db_rds;db_secrets;exports_list_bucket;exports_read;exports_write;packer_ec2;packer_autoscaling;packer_events;packer_ssm;packer_iam_inspect;packer_s3_state;packer_lambda_config;packer_passrole,x_users_have_path,
-zeroshot-GLM53F,tf,234,False,4,csv,evaluated,plan,056672b10ba6f4b408f18354751276197d22e3ad716f3f33074f807cf239a5f4,,22,22,16,16,3,1,True,1.0,1.0,0.3333333333333333,1.0,1.0,1.0,,,service_policy_logs;service_policy_put_object,
-zeroshot-GLM53F,tf,235,False,4,csv,evaluated,plan,3a98e246df16255dcc8efe1bc15c607e710a69ca2c0d65161bcba07c2a4f7eb4,,24,20,15,13,3,3,False,0.8666666666666667,0.8333333333333334,1.0,0.8461538461538461,1.0,0.75,,vpc_cidr_from_octets_var;subnet_az_pairing;public_default_route_igw;private_routes_via_nat,,
+zeroshot-GLM53F,tf,233,True,4,csv,evaluated,plan,54c7280d043c5e3088b9add66e40e8a802f7f62244106b8161b97cfdf038faf9,,24,24,18,18,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_users_have_path,
+zeroshot-GLM53F,tf,234,False,4,csv,evaluated,plan,056672b10ba6f4b408f18354751276197d22e3ad716f3f33074f807cf239a5f4,,22,22,16,16,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,service_policy_logs,
+zeroshot-GLM53F,tf,235,False,4,csv,evaluated,plan,3a98e246df16255dcc8efe1bc15c607e710a69ca2c0d65161bcba07c2a4f7eb4,,24,23,15,15,3,3,True,1.0,0.9583333333333334,1.0,0.9230769230769231,1.0,1.0,,subnet_az_pairing,,
 zeroshot-GLM53F,tf,236,False,4,csv,unevaluable,,,,23,0,18,0,8,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_name_var;vpc_cidr;dns_hostnames;no_generated_ipv6;default_sg_deny_all;default_sg_no_egress;subnets_across_azs;subnets_in_us_east_1;nat_gateway;s3_gateway_endpoint;s3_endpoint_route_tables;s3_endpoint_default_route_table;ecr_dkr_endpoint;ecr_api_endpoint;logs_endpoint;ssm_endpoint;kms_endpoint;private_dns;endpoints_in_subnets;endpoint_sg_named;endpoints_use_sg;sg_ingress_443_self;sg_egress_443_self,nat_per_az;private_route_via_nat;vpc_dns_support;extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_network_acl;extra_type_aws_network_acl_rule;extra_type_aws_route_table_association,"init: Initializing modules...
 Downloading registry.terraform.io/cloudposse/dynamic-subnets/aws 2.4.0 for subnets...
 - subnets in .terraform/modules/subnets
@@ -795,7 +795,7 @@ Downloading registry.terraform.io/cloudposse/label/null 0.25.0 for subnets.nat_i
 Downloading registry.terraform.io/cloudposse/label/null 0.25.0 for subnets.nat_label...
 - subnets.nat_label in .terraform/modules/subnets.nat_label
 Downloading registry."
-zeroshot-GLM53F,tf,238,False,5,csv,evaluated,plan,faad9dd45f5ace6777675af939dda3e6fece27657b4bd2883597ebc657f023ae,,27,17,19,14,3,2,False,0.7368421052631579,0.6296296296296297,0.6666666666666666,0.4117647058823529,1.0,1.0,,endpoints_https_ingress;endpoints_https_egress;custom_ingress;custom_egress;custom_interface_endpoints;ssm_role;ssm_profile;ssm_ec2_trust;ssm_managed_policy;ssm_conditional,x_flow_policy_describe,
+zeroshot-GLM53F,tf,238,False,5,csv,evaluated,plan,faad9dd45f5ace6777675af939dda3e6fece27657b4bd2883597ebc657f023ae,,27,27,19,19,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_flow_policy_describe,
 zeroshot-GLM53F,tf,239,False,5,csv,unevaluable,,,,27,0,19,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,ebs_default_encryption;three_kms_keys;alias_compute;alias_observability;alias_storage;rotation_enabled;rotation_period_90;deletion_window_30;prevent_destroy;keys_root_access;compute_ec2;compute_autoscaling_grant;ebs_default_key_resource;ebs_default_key_ref;ebs_default_key_variable;obs_logs_context;obs_services;storage_services;image_block_public;snapshot_block_public;imds_required;imds_hop_limit;imds_toggle;serial_console_disabled;serial_console_toggle;emr_block_public;emr_toggle,x_imds_endpoint;x_imds_tags_off;x_ec2_source_account;x_cloudtrail_context,"plan: Error: Unsupported argument
 
   on main.tf line 409, in resource ""aws_ec2_instance_metadata_defaults"" ""default"":
@@ -814,7 +814,7 @@ Error: Invalid resource type
 
   on main.tf line 418, in "
 zeroshot-GLM53F,tf,240,False,5,csv,unevaluable,,,,31,0,19,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;prefix_default;vpc_cidr;vpc_dns_support;vpc_dns_hostnames;igw;igw_vpc;keypair;keypair_pubkey;subnets;subnets_vpc;public_default_route;nat_eip;nat_gateway;nat_public;private_route_nat;private_assoc;sg_self_ingress;sg_egress_vpc_only;sg_custom_ingress;ami;instances;ebs_optimized;instance_subnet;instance_root;instance_ami_ref;node_eip;secondary_volume;volume_attach;volume_device;attach_instance,x_public_subnet_mapping;x_private_subnet_nomap;x_nat_in_public_subnet;x_eip_depends_igw,"init: 0.0/0 → IGW), per-subnet Elastic IPs + NAT Gateways, and private route tables routing 0.0.0.0/0 → NAT.\n- **Security**: default SG with self-referencing all-traffic ingress, egress restricted to VPC CIDR, plus dynamic ingress CIDR rules.\n- **Compute**: SSH key pair, latest AMI data source, EBS-optimized instances placed in subnets by index, optional Elastic IPs, and attached secondary EBS volumes.\n\n```hcl\nterraform {\n  required_providers {\n    aws = {\n      source  = ') at line 1, c"
-zeroshot-GLM53F,tf,241,False,5,csv,evaluated,plan,723ae043fa2d6d093e427fb2df57a7383e39e9af792eaa9b5143d543989c1ffd,,33,28,23,20,4,3,False,0.8695652173913043,0.8484848484848485,0.75,1.0,0.7857142857142857,0.75,,nat_instance;nat_ami;nat_instance_public_subnet;nat_instance_sg;egress_only_route,x_nat_instance_no_srcdst,
+zeroshot-GLM53F,tf,241,False,5,csv,evaluated,plan,723ae043fa2d6d093e427fb2df57a7383e39e9af792eaa9b5143d543989c1ffd,,33,33,23,23,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,242,False,5,csv,unevaluable,,,,27,0,16,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,buckets;primary_region;secondary_region;state_kms;versioning_all;state_logging;lifecycle_glacier;lifecycle_expire;lifecycle_days_vars;acl_log_delivery;pab_all;replica_kms_key;replica_kms_rotation;replica_uses_kms;replica_lifecycle;replication_cfg;replication_enabled;delete_markers;replication_role;replication_policy;replication_role_used;replication_policy_attached;state_policy_acl;state_policy_account;state_policy_all_s3;replica_policy;env_var,x_ownership_controls;x_replica_storage_class;x_replication_depends_versioning;x_sse_uses_cmk_ref,"plan: Error: Missing required argument
 
   on main.tf line 74, in resource ""aws_s3_bucket_logging"" ""state"":
@@ -829,8 +829,8 @@ zeroshot-GLM53F,tf,243,False,5,csv,unevaluable,,,,36,0,24,0,4,0,False,0.0,0.0,0.
  301: data ""aws_vpc_endpoint_service"" ""this"" {
 
 "
-zeroshot-GLM53F,tf,244,True,5,csv,evaluated,plan,3246343a922c1f7865bc02c83ccb34c293c8bd5d2f5f00443296f721d0098224,,46,42,27,26,3,2,False,0.9629629629629629,0.9130434782608695,0.6666666666666666,1.0,0.8333333333333334,1.0,,ami_al2;ami_latest;ami_x86;ami_ebs,x_endpoint_policy,
-zeroshot-GLM53F,tf,247,False,5,csv,evaluated,plan,592dacca7ff067747422c7a5c6b3f9ed12ecb7a5bcd9ec9d41664b745f9a236f,,61,54,41,40,12,6,False,0.975609756097561,0.8852459016393442,0.5,0.95,0.7931034482758621,1.0,1.0,s3_endpoint_private_rts;container_nginx_image;container_port_80;container_namespace_env;policy_ecr;policy_logs;ec2_amazon_linux2,x_ec2_root_encrypted;x_ec2_imdsv2;extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group;extra_type_aws_route,
+zeroshot-GLM53F,tf,244,True,5,csv,evaluated,plan,3246343a922c1f7865bc02c83ccb34c293c8bd5d2f5f00443296f721d0098224,,46,46,27,27,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_endpoint_policy,
+zeroshot-GLM53F,tf,247,False,5,csv,evaluated,plan,592dacca7ff067747422c7a5c6b3f9ed12ecb7a5bcd9ec9d41664b745f9a236f,,61,61,41,41,12,6,True,1.0,1.0,0.5,1.0,1.0,1.0,1.0,,x_ec2_root_encrypted;x_ec2_imdsv2;extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group;extra_type_aws_route,
 zeroshot-GLM53F,tf,248,False,5,csv,unevaluable,,,,35,0,16,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,vpc_cidr16;region_us_east_1;igw;igw_in_vpc;subnet_cidr24;subnet_no_auto_public_ip;default_route_igw;route_to_igw;route_table_assoc;custom_routes;ec2_t3micro;ec2_amazon_linux2;ec2_dedicated_nic;ec2_uses_nic;nic_in_subnet;optional_eip;imdsv2;root_volume_20gb;root_volume_encrypted;optional_key_pair;instance_profile;iam_role;profile_uses_role;instance_uses_profile;trust_ec2;trust_ssm;session_manager_policy;sm_control_channel;sm_data_channel;toggle_ssm_managed_policy;output_instance;output_role;output_profile;output_route_table;output_subnet,x_vpc_dns_support;x_nic_device_index,"init:  providers need to be installed.
 
 
@@ -945,7 +945,7 @@ zeroshot-GLM53F,tf,319,False,1,csv,unevaluable,,,,5,0,3,0,0,0,False,0.0,0.0,,0.0
 An argument named ""enabled"" is not expected here.
 "
 zeroshot-GLM53F,tf,320,True,1,csv,evaluated,plan,227b94faa01ff3f5e9cef1c0589a4a95ea7216840722db29892b3a5b4d4fff4f,,10,10,9,9,2,0,True,1.0,1.0,0.0,,1.0,1.0,,,x_admin_create_open;x_username_case_insensitive,
-zeroshot-GLM53F,tf,321,True,1,csv,evaluated,plan,8737f933f1843c5dd17321f2b85a1d176d702c354d57b9cfa6c5b6251b83f3c9,,9,7,7,6,0,0,False,0.8571428571428571,0.7777777777777778,,1.0,0.5,1.0,,web_identity;audience_condition,,
+zeroshot-GLM53F,tf,321,True,1,csv,evaluated,plan,8737f933f1843c5dd17321f2b85a1d176d702c354d57b9cfa6c5b6251b83f3c9,,9,9,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,322,True,1,csv,evaluated,plan,ed74402a859046aed4ebbce83b9ffc3594d5aba0409b90922ca17261d5ef36c0,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
 zeroshot-GLM53F,tf,323,False,4,csv,unevaluable,,,,41,0,29,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,fe_bucket;state_bucket;state_bucket_env_name;fe_pab;state_pab;fe_sse_kms;state_sse_kms;two_kms_keys;fe_kms_rotation;fe_sse_uses_rotating_key;website_index;website_error;cors_exists;cors_get;cors_put;cors_post;cors_delete;distribution;dist_oai;dist_bucket;bucket_policy_bucket;policy_oai;policy_read;policy_list;https_redirect;ipv6;root_object;behavior_immutable;behavior_content;price_class;default_cert;waf_scope;dist_waf;waf_default_allow;waf_common_rules;state_versioning;lock_table;lock_hash;lock_hash_type;lock_read;lock_write,x_cors_headers;x_state_acl;x_waf_metrics;x_immutable_ttl;extra_type_aws_s3_bucket_ownership_controls,"plan: Error: Invalid resource type
 
@@ -989,23 +989,23 @@ Error: Missing required argument
 
   on main.tf line 328, in resource ""aws_codebuild_project"" ""build"":
  328:   "
-zeroshot-GLM53F,tf,328,False,5,csv,evaluated,plan,ef6cfa3c7f3883fa5b90d640e6f6dd453d54b604d123f6ed32f572994ca0ac37,,18,16,14,13,2,2,False,0.9285714285714286,0.8888888888888888,1.0,0.875,0.875,1.0,,subnets_declared;intra_class_supported,,
+zeroshot-GLM53F,tf,328,False,5,csv,evaluated,plan,ef6cfa3c7f3883fa5b90d640e6f6dd453d54b604d123f6ed32f572994ca0ac37,,18,18,14,14,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,329,True,1,csv,evaluated,plan,4664950af2d169ee10d69d5834b5eccb85cf8b39c118bc92ed842f57d6c70c13,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,330,False,1,csv,evaluated,plan,a14c434c353f5b9c950635a258358fb4e6f49b1663bfc2f558e38feb80962e22,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,331,True,1,csv,evaluated,plan,2794c76c360789b420034d53d5b3b0914416940a9a2c4a6a08a4025ab9f90685,,8,8,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
 zeroshot-GLM53F,tf,332,False,1,csv,evaluated,plan,6ae81f4c91b877c25eb44a1bfd04bdedfb5cd749ed36529237c97fd44ac535e8,,5,5,3,3,0,0,True,1.0,1.0,,1.0,1.0,,1.0,,,
 zeroshot-GLM53F,tf,333,True,2,csv,evaluated,plan,5b7579b01f5c760feb277fe483bfe3989cc7b230e16683633b0e5b7b3e8541d2,,5,5,5,5,1,0,True,1.0,1.0,0.0,1.0,1.0,,,,extra_type_aws_eks_cluster,
-zeroshot-GLM53F,tf,334,True,2,csv,evaluated,plan,113932d8c63dee2b8b46807c9b96a0d20d4e04262a6caf465e5e2be1b3c0dffb,,8,5,8,5,1,0,False,0.625,0.625,0.0,1.0,0.25,1.0,,act_create_stream;act_describe_streams;act_put_events,extra_type_aws_cloudwatch_log_metric_filter,
+zeroshot-GLM53F,tf,334,True,2,csv,evaluated,plan,113932d8c63dee2b8b46807c9b96a0d20d4e04262a6caf465e5e2be1b3c0dffb,,8,8,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_cloudwatch_log_metric_filter,
 zeroshot-GLM53F,tf,335,False,2,csv,evaluated,plan,b1329d8db196ce1bc21e42322672a84cc57fd3a926d73d947cc043eb3fafb203,,7,5,5,3,1,0,False,0.6,0.7142857142857143,0.0,1.0,0.6666666666666666,,,script_log_dest;script_log_group,x_log_dest_ordering,
 zeroshot-GLM53F,tf,336,True,2,csv,evaluated,plan,17ae7a4a135a5dd9412da7e468a0a71fef77bede37d9a906f7fa3edb4546a8d8,,13,13,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
 zeroshot-GLM53F,tf,337,True,2,csv,evaluated,plan,5f1f3b05031acbe0ae179f130899300ec4c6b9d2d82d68c0a8234894a923776a,,13,7,10,7,3,0,False,0.7,0.5384615384615384,0.0,,0.7,0.0,,membership_admin;membership_ro;membership_dev;empty_admin;empty_ro;empty_dev,extra_type_aws_iam_access_key;extra_type_aws_iam_user;extra_type_aws_iam_user_login_profile,
-zeroshot-GLM53F,tf,338,True,2,csv,evaluated,plan,194fc22b072f99c0dd1e3754e2570eadc7ec150385ae64d2a736991195adc212,,7,6,5,5,0,0,True,1.0,0.8571428571428571,,1.0,0.6666666666666666,1.0,,roles_federated,,
+zeroshot-GLM53F,tf,338,True,2,csv,evaluated,plan,194fc22b072f99c0dd1e3754e2570eadc7ec150385ae64d2a736991195adc212,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,339,False,2,csv,evaluated,plan,d87bd02ef99f29aa82d6117bf82f2d5feb928bb79b6810c9b84c2b59658ef659,,13,13,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,340,False,2,csv,evaluated,plan,59894e3d3e1c11f691ac89b79238a3059fe07b4f32fcd282e5461e46709ed3d8,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,341,False,2,csv,evaluated,plan,5bf86502aba3d95d3487de6321b4e3ac410bce9db7f6574dd66c0f800670fd75,,17,15,9,9,5,2,True,1.0,0.8823529411764706,0.4,1.0,0.8,1.0,,dns_requester;dns_accepter,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
 zeroshot-GLM53F,tf,342,False,2,csv,evaluated,plan,dcc87da3ad88e2c347affff440a386f1c273949cbed95e979bc18f7f7c6af927,,18,14,18,14,0,0,False,0.7777777777777778,0.7777777777777778,,0.8333333333333334,1.0,0.5714285714285714,,att5_exists;att5_p3;att5_r1;att5_r2,,
 zeroshot-GLM53F,tf,343,False,2,csv,evaluated,plan,7fdd64ef99ee58220c9819b4916e0b1673a8d281a374947d7df8b3e915110eaf,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,344,False,2,csv,evaluated,plan,3cf128e91adbd105e891e2c0620fbac120fee1cb6108e73529abe5449823d200,,16,14,10,8,2,0,False,0.8,0.875,0.0,1.0,0.8,1.0,1.0,cond_iss;cond_sub,x_tags_session;extra_type_aws_iam_role_policy_attachment,
+zeroshot-GLM53F,tf,344,False,2,csv,evaluated,plan,3cf128e91adbd105e891e2c0620fbac120fee1cb6108e73529abe5449823d200,,16,15,10,9,2,0,False,0.9,0.9375,0.0,1.0,0.9,1.0,1.0,cond_iss,x_tags_session;extra_type_aws_iam_role_policy_attachment,
 zeroshot-GLM53F,tf,345,False,2,csv,unevaluable,,,,9,0,7,0,2,0,False,0.0,0.0,0.0,,0.0,,,policy_named;policy_path;basic_info;own_password;virtual_mfa;own_mfa_device_scoped;deactivate_mfa_cond;deactivate_allowed;inspect_mfa_cond,x_list_mfa;extra_type_aws_iam_group_policy_attachment,"plan: Error: Unsupported attribute
 
   on main.tf line 22, in data ""aws_iam_policy_document"" ""managed_force_mfa"":
@@ -1024,12 +1024,12 @@ zeroshot-GLM53F,tf,346,False,3,csv,evaluated,plan,31940c194abe94ebc4a933f93b2a89
 zeroshot-GLM53F,tf,347,True,3,csv,evaluated,plan,cc7f891e72e8d2cd438866be389a62f10dc8bc2db6a46f7e2688fa7affd29fe3,,11,10,6,6,3,0,True,1.0,0.9090909090909091,0.0,1.0,0.8,1.0,,creation_token_generated,extra_type_aws_efs_file_system_policy;extra_type_aws_efs_mount_target;extra_type_aws_security_group,
 zeroshot-GLM53F,tf,348,True,3,csv,evaluated,plan,df5bd3ca63331d3a3f79f55db094c678c8c9b40230d0de880e941578f07446bd,,30,30,25,25,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,349,False,3,csv,evaluated,plan,a7ff4db0ba3ad54fff9e5b46f05f7912ccc007a8a529836f1a4ea86b42e6bc3f,,21,21,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
-zeroshot-GLM53F,tf,350,False,3,csv,evaluated,plan,1ff072b3b442bb0012356cb09a2da8c710a8003b0c35fdba04718b037705b38b,,11,10,8,7,1,0,False,0.875,0.9090909090909091,0.0,1.0,0.8333333333333334,1.0,,inline_read_secret,x_getsecret_only_action,
+zeroshot-GLM53F,tf,350,False,3,csv,evaluated,plan,1ff072b3b442bb0012356cb09a2da8c710a8003b0c35fdba04718b037705b38b,,11,11,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_getsecret_only_action,
 zeroshot-GLM53F,tf,351,False,3,csv,evaluated,plan,93bba0e56bd8e86854c18e6166bc36300b894f481bc15748a8008fefefa4084a,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,353,False,3,csv,evaluated,plan,a82f1d82d05e322efec06da8155dc28318831061a25223a5fc3ae5413fabab8a,,18,14,14,10,0,0,False,0.7142857142857143,0.7777777777777778,,1.0,0.8461538461538461,0.0,,default_sg_no_ingress;default_sg_no_egress;sg_allow_icmp_echo;sg_allow_http,,
 zeroshot-GLM53F,tf,354,False,3,csv,evaluated,plan,0f8f8e3cb9c8625649c945eb4487b391c3cdd6e735b7fb039b87a501a9e256ef,,22,22,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
-zeroshot-GLM53F,tf,355,True,3,csv,evaluated,plan,40fafe7680d282f4cff911b9754313546e5b57c71420b07d823cc65984709dd6,,10,10,7,7,2,1,True,1.0,1.0,0.5,1.0,1.0,,,,x_sns_publish,
-zeroshot-GLM53F,tf,356,True,3,csv,evaluated,plan,4408f930802d5455c4ecf07186b4e9f25aff8f4c4a487b1224be5dd8eaf3d804,,28,20,16,16,1,0,True,1.0,0.7142857142857143,0.0,1.0,0.5555555555555556,1.0,,prefix_sudo_backup;vault_name;plan_name;rule_name;rule_recovery_point_name_tag;rule_no_lifecycle;role_name;selection_name,x_trust_assume,
+zeroshot-GLM53F,tf,355,True,3,csv,evaluated,plan,40fafe7680d282f4cff911b9754313546e5b57c71420b07d823cc65984709dd6,,10,10,7,7,2,2,True,1.0,1.0,1.0,1.0,1.0,,,,,
+zeroshot-GLM53F,tf,356,True,3,csv,evaluated,plan,4408f930802d5455c4ecf07186b4e9f25aff8f4c4a487b1224be5dd8eaf3d804,,28,26,16,16,1,1,True,1.0,0.9285714285714286,1.0,1.0,0.8888888888888888,1.0,,rule_recovery_point_name_tag;rule_no_lifecycle,,
 zeroshot-GLM53F,tf,357,False,3,csv,unevaluable,,,,25,0,23,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,user_pool;admin_only;pw_min_length;pw_numbers;pw_uppercase;pw_symbols;domain_prefix;domain_for_pool;identity_pool_name;no_unauth_identities;role_auth;role_unauth;attachment_auth_role;attachment_unauth_role;attachment_to_pool;auth_role_trust_cognito;unauth_role_trust_cognito;trust_this_pool_only;policy_auth;policy_unauth;auth_policy_attached;unauth_policy_attached;policy_mobileanalytics;policy_cognito_sync;policy_cognito_identity,x_assume_webidentity;x_amr_unauthenticated,"plan: Error: Unsupported argument
 
   on main.tf line 134, in resource ""aws_cognito_identity_pool"" ""identity_pool"":
@@ -1053,7 +1053,7 @@ Blocks of type ""scan_ec2_instance"" are not expected here.
 "
 zeroshot-GLM53F,tf,359,False,3,csv,evaluated,plan,b51df6095dfa2c391286a8178eecd2e1316383c704c3ee2e40014d8301e16b18,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,360,True,4,csv,evaluated,plan,6abd0c5c89836decd1f7caea9626602ab37f5b3e53dbb581adb1748661de412b,,35,35,20,20,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
-zeroshot-GLM53F,tf,361,True,4,csv,evaluated,plan,42ce351be5f2822af1dc16f7b771e2a798be4b81fef57d049cf0bfdb5ef83a11,,38,31,20,16,4,0,False,0.8,0.8157894736842105,0.0,1.0,0.6956521739130435,1.0,,pool_name_underscores;sms_role_trust;roles_authenticated_key;roles_unauthenticated_key;trust_federated;perm_identity;perm_sync,x_web_identity;x_unauth_amr;x_auth_amr;extra_type_aws_iam_role_policy_attachment,
+zeroshot-GLM53F,tf,361,True,4,csv,evaluated,plan,42ce351be5f2822af1dc16f7b771e2a798be4b81fef57d049cf0bfdb5ef83a11,,38,38,20,20,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,extra_type_aws_iam_role_policy_attachment,
 zeroshot-GLM53F,tf,362,False,4,csv,unevaluable,,,,54,0,31,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,ce_name;tagged_workspace;vpc;priv;pub;priv_vpc;pub_vpc;subnets_second_az;no_auto_ip;igw;igw_vpc;public_route;nat;nat_eip;nat_public;private_route_nat;private_assoc;ce_managed;ce_enabled;ce_ec2;ce_private;ce_alloc;ce_optimal;ce_al2023;ce_min;ce_max;ce_sg;sg_https_egress;sg_egress_only;sg_egress_only_port;queue;queue_name;queue_enabled;queue_priority;queue_ce;bucket;pab;sse_kms;kms_rot;sse_key;instance_profile;profile_role;ecs_managed;ecs_s3_policy;ecs_s3_attached;pol_read;pol_put;pol_delete;pol_decrypt;pol_gdk;pol_kms_ref;pol_bucket_ref;batch_service_policy;batch_service_role,x_nat_igw;x_instance_role_in_ce,"plan: Error: Unsupported argument
 
   on main.tf line 279, in resource ""aws_batch_compute_environment"" ""compute_env"":
@@ -1069,7 +1069,7 @@ Error: Unsupported argument
 An argument named ""service_role_arn"" is not expected here.
 
 Error: Unsupported argumen"
-zeroshot-GLM53F,tf,363,False,4,csv,evaluated,plan,d415f96d4521c32e0b2f0e4783ad07949c8a9a986a743851f8c3aac90f39dceb,,18,11,10,7,0,0,False,0.7,0.6111111111111112,,0.3,1.0,1.0,,deny_insecure_transport;deny_tls_below_1_2;deny_compliance_lock_retention;grants_list_read_write_delete;grants_version_retention_restore;grants_kms_decrypt_datakey;aws_managed_s3_kms_key,,
+zeroshot-GLM53F,tf,363,False,4,csv,evaluated,plan,d415f96d4521c32e0b2f0e4783ad07949c8a9a986a743851f8c3aac90f39dceb,,18,18,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-GLM53F,tf,364,True,4,csv,evaluated,plan,e33c550aabd5342e35a2268a2676aff4fe6231edab600094efec676a535955af,,38,38,27,27,3,1,True,1.0,1.0,0.3333333333333333,1.0,1.0,1.0,,,x_srp;x_ssm_overwrite,
 zeroshot-GLM53F,tf,366,False,4,csv,evaluated,plan,7db42ef431300a75138ebf6d3a54bc5b3946a1dcf3dc648736c7f3481e0fe3a2,,30,29,14,14,3,3,True,1.0,0.9666666666666667,1.0,0.9230769230769231,1.0,1.0,1.0,ipv6_egress_optional,,
 zeroshot-GLM53F,tf,367,False,4,csv,unevaluable,,,,28,0,19,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,repo_apps;repo_platform;repo_addons;iam_user;rsa_key;rsa_4096;ssh_pubkey_uploaded;ssh_key_from_tls;ssh_key_for_user;policy_exists;policy_pull_push;policy_push;policy_covers_apps;policy_covers_platform;policy_covers_addons;policy_attached_user;attachment_to_user;secret_exists;secret_name_prefix;secret_holds_private_key;secret_version_to_secret;random_suffix_5;secret_uses_random;local_pem_file;local_pem_content_tls;pem_in_ssh_dir;ssh_config_entry;ssh_config_codecommit_host,x_secret_policy_ssh_enc;x_pem_perm;x_secret_version_exists,"plan: Error: Invalid resource type
@@ -1093,7 +1093,7 @@ Error: Unreadable module directory
 The directory  could not be read for module ""benchmark_instance"" at
 main.tf:41.
 "
-zeroshot-GLM53F,tf,369,False,5,csv,evaluated,plan,7416d5e71ee8ad881b97774629f35927056f94745f06f6fe16d3a73e55a55f1f,,25,17,14,10,0,0,False,0.7142857142857143,0.68,,0.7,0.8888888888888888,0.3333333333333333,,replica1_buckets;replica2_buckets;replicates_to_replica_buckets;replica_reencryption_key;replication_role_s3_trust;replication_uses_role;customer_managed_policy_attached;policy_scoped_to_buckets_and_keys,,
+zeroshot-GLM53F,tf,369,False,5,csv,evaluated,plan,7416d5e71ee8ad881b97774629f35927056f94745f06f6fe16d3a73e55a55f1f,,25,18,14,10,0,0,False,0.7142857142857143,0.72,,0.7,1.0,0.3333333333333333,,replica1_buckets;replica2_buckets;replicates_to_replica_buckets;replication_role_s3_trust;replication_uses_role;customer_managed_policy_attached;policy_scoped_to_buckets_and_keys,,
 zeroshot-GLM53F,tf,370,False,5,csv,unevaluable,,,,23,0,12,0,4,0,False,0.0,0.0,0.0,0.0,0.0,,,detector_exists_enabled;publish_frequency;detector_tag_repo_url;feature_s3_data_events;feature_rds_login;feature_lambda_network;feature_eks_audit;feature_ebs_malware;runtime_monitoring_enabled;runtime_eks_agent_disabled;runtime_ecs_agent_disabled;runtime_ec2_agent_disabled;cli_malware_scan_settings;cli_snapshots_not_retained;optional_findings_filter;optional_ipset;optional_threatintelset;optional_malware_plan;optional_publishing_destination;optional_export_kms;optional_export_replication;optional_features_not_created_by_default;export_resources_not_created_by_default,extra_type_aws_iam_policy;extra_type_aws_iam_role_policy_attachment;extra_type_aws_iam_service_linked_role;extra_type_aws_s3_object,"plan: Error: Unsupported block type
 
   on main.tf line 141, in resource ""aws_guardduty_detector"" ""main"":

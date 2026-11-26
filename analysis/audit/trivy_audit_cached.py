@@ -39,7 +39,7 @@ for i, r in enumerate(runs.itertuples()):
         else: row = {"run_id": rid, "trivy_passed": False, "error": "no template / not scanned"}
     row["row_index"] = i
     out.append(row)
-canon = list(pd.read_csv("result/iacgod/Trivy_DSV4F_TFRealAWS.csv", nrows=0).columns)
+canon = list(pd.read_csv("result/final/Trivy_TF_RealAWS_DSV4F.csv", nrows=0).columns)
 df = pd.DataFrame(out)
 for c in canon:
     if c not in df.columns: df[c] = None

@@ -494,29 +494,65 @@ def _hcl_locals(files: dict[str, str]) -> dict[str, list[str]]:
     return out
 
 
-_LOCAL_LITERAL = re.compile(r'^[ \t]*([A-Za-z_][\w-]*)[ \t]*=[ \t]*"((?:[^"\\$]|\\.|\$(?!\{))*)"[ \t]*(?:#.*|//.*)?$', re.M)
+_REF_VALUE = re.compile(r'^\$\{[\w.\[\]*-]+\}$')
 
 
-def _hcl_local_literals(files: dict[str, str]) -> dict[str, str]:
-    out = {}
+def _hcl_local_values(files: dict[str, str]) -> dict:
+    raw = {}
     for t in files.values():
-        for m in re.finditer(r'\blocals\s*\{', t):
-            i, depth = m.end(), 1
-            while i < len(t) and depth:
-                depth += {'{': 1, '}': -1}.get(t[i], 0)
-                i += 1
-            for am in _LOCAL_LITERAL.finditer(t[m.end():i - 1]):
-                out[am.group(1)] = am.group(2)
-    return out
+        try:
+            d = _hcl_loads(t)
+        except Exception:
+            continue
+        for blk in d.get('locals', []):
+            for k, v in _hcl_unwrap(blk).items():
+                raw[k] = v
+    vals = {}
+    for k, v in raw.items():
+        if isinstance(v, bool) or isinstance(v, (int, float)):
+            vals[k] = v
+        elif isinstance(v, str):
+            whole_expr = v.startswith('${') and v.endswith('}') and v.count('${') == 1
+            if not whole_expr or _REF_VALUE.match(v):
+                vals[k] = v
+    for _ in range(6):
+        changed = False
+        for k, v in list(vals.items()):
+            if isinstance(v, str) and 'local.' in v:
+                nv = _subst_locals(v, {x: y for x, y in vals.items() if x != k})
+                if nv != v:
+                    vals[k], changed = nv, True
+        if not changed:
+            break
+    return {k: v for k, v in vals.items() if not (isinstance(v, str) and v.count('${') > 1)}
 
 
-def _subst_local_literals(v, lits: dict[str, str]):
+_LOCAL_REF = re.compile(r'\$\{local\.([\w-]+)\}|(?<![\w.$])local\.([\w-]+)\b')
+
+
+def _subst_locals(v, vals: dict):
     if isinstance(v, str):
-        return re.sub(r'\$\{local\.([\w-]+)\}', lambda m: lits.get(m.group(1), m.group(0)), v) if '${local.' in v else v
+        if 'local.' not in v:
+            return v
+        m = re.fullmatch(r'\$\{local\.([\w-]+)\}', v.strip())
+        if m and m.group(1) in vals:
+            return vals[m.group(1)]
+
+        def one(mm):
+            name = mm.group(1) or mm.group(2)
+            if name not in vals:
+                return mm.group(0)
+            x = vals[name]
+            if isinstance(x, bool):
+                return 'true' if x else 'false'
+            if mm.group(1) is None and isinstance(x, str):
+                return repr(x)
+            return str(x)
+        return _LOCAL_REF.sub(one, v)
     if isinstance(v, list):
-        return [_subst_local_literals(x, lits) for x in v]
+        return [_subst_locals(x, vals) for x in v]
     if isinstance(v, dict):
-        return {k: _subst_local_literals(x, lits) for k, x in v.items()}
+        return {k: _subst_locals(x, vals) for k, x in v.items()}
     return v
 
 
@@ -530,7 +566,7 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
         bodies = {}
     out = []
     locals_ = _hcl_locals(files)
-    local_lits = _hcl_local_literals(files)
+    local_vals = _hcl_local_values(files)
     for t in files.values():
         for m in re.finditer(r'^\s*(resource|data)\s+"([^"]+)"\s+"([^"]+)"\s*\{', t, re.M):
             i, depth = m.end(), 1
@@ -539,7 +575,7 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
                 i += 1
             gate = re.search(r'^\s*(count|for_each)\s*=\s*(.+)$', t[m.end():i], re.M)
             rtype = m.group(2) if m.group(1) == 'resource' else f'data.{m.group(2)}'
-            body = _subst_local_literals(bodies.get((rtype, m.group(3)), {}), local_lits)
+            body = _subst_locals(bodies.get((rtype, m.group(3)), {}), local_vals)
             cfgaddr = f'{rtype}.{m.group(3)}'
             refs = _static_refs(body, locals_) if body else set(
                 '.'.join(x.split('.')[:3 if x.startswith('data.') else 2])
@@ -547,6 +583,98 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
             out.append(declared(rtype, m.group(3), bool(gate), gate.group(2).strip()[:200] if gate else None,
                                 body, cfg=cfgaddr, refs=refs - {cfgaddr}))
     return out
+
+
+_NO_FILL = {'count', 'for_each', 'depends_on', 'provider', 'lifecycle', 'dynamic', 'timeouts', 'tags', 'tags_all'}
+
+
+def _is_text_template(v) -> bool:
+    if not (isinstance(v, str) and '${' in v):
+        return False
+    literal = re.sub(r'\$\{[^{}]*\}', '', v)
+    return bool(literal.strip()) and '?' not in v and '(' not in v
+
+
+def tf_fill_unknown(inp: dict) -> dict:
+    decl = {r['cfg']: (r.get('values') or {}).get('properties') for r in inp['resources'] if r['type'] == '__declared__'}
+    for r in inp['resources']:
+        if r['type'].startswith(('__', 'data.')):
+            continue
+        props = decl.get(r.get('cfg'))
+        if not isinstance(props, dict):
+            continue
+        vals = r.setdefault('values', {})
+        for k, v in props.items():
+            if k not in vals and k not in _NO_FILL and _is_text_template(v):
+                vals[k] = v
+    return inp
+
+
+_SG_RULE_DIRECTION = {'aws_vpc_security_group_ingress_rule': 'ingress', 'aws_vpc_security_group_egress_rule': 'egress'}
+
+
+def _inline_sg_rule(v: dict, vpc_style: bool) -> dict:
+    if vpc_style:
+        c4 = [v['cidr_ipv4']] if v.get('cidr_ipv4') else []
+        c6 = [v['cidr_ipv6']] if v.get('cidr_ipv6') else []
+        pl = [v['prefix_list_id']] if v.get('prefix_list_id') else []
+        ref = [v['referenced_security_group_id']] if v.get('referenced_security_group_id') else []
+        proto, self_ = v.get('ip_protocol'), False
+    else:
+        c4, c6, pl = list(v.get('cidr_blocks') or []), list(v.get('ipv6_cidr_blocks') or []), list(v.get('prefix_list_ids') or [])
+        ref = [v['source_security_group_id']] if v.get('source_security_group_id') else []
+        proto, self_ = v.get('protocol'), bool(v.get('self'))
+    fp, tp = v.get('from_port'), v.get('to_port')
+    if str(proto) == '-1':
+        fp, tp = 0 if fp is None else fp, 0 if tp is None else tp
+    return {'cidr_blocks': c4, 'description': v.get('description') or '', 'from_port': fp, 'ipv6_cidr_blocks': c6,
+            'prefix_list_ids': pl, 'protocol': proto, 'security_groups': ref, 'self': self_, 'to_port': tp}
+
+
+def tf_sg_rule_equivalence(inp: dict) -> dict:
+    decl = {r['cfg']: (r.get('values') or {}).get('properties') or {} for r in inp['resources'] if r['type'] == '__declared__'}
+    found: dict[tuple[str, str], list] = {}
+    for r in inp['resources']:
+        t = r['type']
+        if t not in _SG_RULE_DIRECTION and t != 'aws_security_group_rule':
+            continue
+        direction = _SG_RULE_DIRECTION.get(t) or (r.get('values') or {}).get('type')
+        if direction not in ('ingress', 'egress'):
+            continue
+        sgid = decl.get(r.get('cfg'), {}).get('security_group_id') or (r.get('values') or {}).get('security_group_id')
+        m = re.search(r'aws_security_group\.([\w-]+)\.id', str(sgid or ''))
+        if not m:
+            continue
+        found.setdefault((f'aws_security_group.{m.group(1)}', direction), []).append(
+            _inline_sg_rule(r.get('values') or {}, t in _SG_RULE_DIRECTION))
+    for r in inp['resources']:
+        if r['type'] != 'aws_security_group':
+            continue
+        vals = r.setdefault('values', {})
+        for direction in ('ingress', 'egress'):
+            rules = found.get((r.get('cfg'), direction))
+            if rules and not vals.get(direction):
+                vals[direction] = rules
+    return inp
+
+
+def tf_declared_refs(inp: dict) -> dict:
+    decl = {r['cfg']: set(r.get('refs') or []) for r in inp['resources'] if r['type'] == '__declared__'}
+    for r in inp['resources']:
+        if r['type'].startswith(('__', 'data.')) or r.get('cfg') not in decl:
+            continue
+        extra = decl[r['cfg']] - {r['cfg']} - set(r.get('refs') or [])
+        if extra:
+            r['refs'] = sorted(set(r.get('refs') or []) | extra)
+    return inp
+
+
+def tf_postprocess(inp: dict) -> dict:
+    if inp.get('meta', {}).get('mode') == 'plan':
+        tf_declared_refs(inp)
+        tf_fill_unknown(inp)
+        tf_sg_rule_equivalence(inp)
+    return inp
 
 
 def _collect_refs(expr) -> list[str]:
@@ -666,7 +794,7 @@ def normalize_tf_plan(plan: dict, files: dict[str, str]) -> dict:
                           'values': {'name': name, 'value': (planned_out.get(name) or {}).get('value'),
                                      'description': o.get('description')},
                           'refs': sorted(refs)})
-    return {'meta': {'lang': 'tf', 'mode': 'plan', 'warnings': []}, 'resources': resources + tf_declared(files)}
+    return tf_postprocess({'meta': {'lang': 'tf', 'mode': 'plan', 'warnings': []}, 'resources': resources + tf_declared(files)})
 
 
 def _hcl_unwrap(d: dict) -> dict:
@@ -828,6 +956,8 @@ def _hcl8_to_04(d: dict) -> dict:
         elif kind in ('variable', 'output', 'provider'):
             out[kind] = [{_hcl8_dq(nm): _hcl8_body(b) for nm, b in blk.items() if isinstance(b, dict)}
                          for blk in blocks]
+        elif kind == 'locals':
+            out[kind] = [{k: _hcl8_dq(v) for k, v in blk.items() if not str(k).startswith('__')} for blk in blocks]
         else:
             out[kind] = blocks
     return out
@@ -1002,7 +1132,8 @@ def compile_spec(spec: dict) -> dict:
 def generate_policy(lang: str, row: int) -> Path:
     spec = json.loads(spec_path(lang, row).read_text())
     compiled = compile_spec(spec)
-    body = (f'package {package_name(lang, row)}\n\nimport rego.v1\n\nimport data.intent.lib\n\n'
+    body = (f'# GENERATED from specs/{tag(lang, row)}.json by intent_checks/build.py -- do not edit.\n'
+            f'package {package_name(lang, row)}\n\nimport rego.v1\n\nimport data.intent.lib\n\n'
             f'spec := {json.dumps(compiled, indent=1, ensure_ascii=True)}\n\n'
             f'results := lib.evaluate(spec)\n\ntargets := lib.targets(spec)\n')
     p = policy_path(lang, row)
@@ -1415,7 +1546,7 @@ def strip_fences(text: str) -> str:
 def refresh_tf_declared(inp: dict, template: str) -> dict:
     inp['resources'] = [r for r in inp['resources'] if r.get('type') != '__declared__'] + \
         tf_declared({'main.tf': strip_fences(str(template)).strip()})
-    return inp
+    return tf_postprocess(inp)
 
 
 def normalize_candidate(lang: str, template: str) -> dict:

@@ -59,7 +59,7 @@ EXPERIMENTS = [
          organizer="TFEvalRealAWS_DeepseekV4Flash_sec_runs"),
     dict(name="TF_RealAWS_GLM53F", dirs=["terraform_20260925_102452_GLM53F", "terraform_20260927_143840", "terraform_20260928_120051"],
          dataset=TF_REAL, organizer="TFEvalRealAWS_GLM53Flash_sec_runs"),
-    dict(name="TF_RealAWS_Gemini38F", dirs=["terraform_20260929_151853_Gemini38F"], dataset=TF_REAL,
+    dict(name="TF_RealAWS_Gemini38F", dirs=["terraform_20260929_151853_Gemini38F", "terraform_20261007_215643_Gemini38F"], dataset=TF_REAL,
          organizer="TFEvalRealAWS_Gemini38Flash_runs"),
     dict(name="TF_RealAWS_OpenCode_DSV4F", dirs=sorted(os.path.basename(p) for p in glob.glob(os.path.join(BENCH, "baseline_opencode_terraform_2026*"))
                     if not p.endswith("_20261003_201836")),
@@ -85,8 +85,6 @@ EXPERIMENTS = [
          organizer="ZeroShotMAS1_Opus55_CFNEvalRealAWS_runs"),
     dict(name="TF_RealAWS_ZeroShot_Opus55", dirs=["opus_mas1_terraform_20261009_105856"], dataset=TF_REAL,
          organizer="ZeroShotMAS1_Opus55_TFEvalRealAWS_runs"),
-    dict(name="TF_RealAWS_Gemini38F_FirstAttempt", dirs=["firstattempt_gemini38f_terraform_20261007_215643"], dataset=TF_REAL,
-         organizer="FirstAttempt_Gemini38F_TFEvalRealAWS_runs"),
     dict(name="CFN_Ablation_IaCGOD", dirs=["cloudformation_20260921_132308_Ablation_DSV4F", "cloudformation_20260928_223453_Ablation_Normal"],
          dataset=CFN_ABL, organizer="Ablation_IaCGOD_CFN_runs"),
     dict(name="CFN_Ablation_NoDenseRAG", dirs=["cloudformation_20260926_150304_Ablation_NoDenseRAG_DSV4F", "cloudformation_20260928_213100_Ablation_NoDenseRAG"],

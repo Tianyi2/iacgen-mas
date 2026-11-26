@@ -1,0 +1,47 @@
+iteration,failing_stage,error,context_chars,context_has_workflow_example,remediator_plan
+1,yaml,"[key-duplicates] line 63, column 5: duplication of key ""Type"" in mapping",15192,False,"### Root Cause Analysis
+All three errors (YAML key-duplicates + two cfn-lint E0000) point to the same block: `RecipeBucketPolicy` has two `Type:` keys — the first is a typo'd `AWS::AWS::S3::BucketPolicy`, the second the correct `AWS::S3::BucketPolicy`. One fix removes all three errors.
+
+### Fix Obje"
+2,cfn-lint,"[E0000] | line 332 | Unhashable type ""{'Ref': 'LifecycleTagName'}"" (line 332) | Checks for JSON/YAML formatting errors in your template",16372,False,"### Root Cause Analysis
+`ResourceSelection.TagMap` is a YAML/JSON map whose keys must be literal strings. Using `!Ref LifecycleTagName` as a map key produces an unhashable `{'Ref': ...}` object — intrinsic functions are not allowed as map keys.
+
+### Fix Objectives
+1. In `AmiLifecyclePolicy` → `Resou"
+3,cfn-lint,[E3012] | line 172 | Resource: ChefRecipeComponent | {'YAML': {'Fn::Sub': 'name: ${ComponentName}\ndescription: Download and execute Chef recipe from S3\nschemaVersion: 1.0\nphases:\n  - name: build\n    steps:\n      - name: DownloadChefRecipe\n        action: aws:downloadUrlSource\n        inputs:,7380,False,"### Root Cause Analysis
+Errors cluster into: (a) `Data` must be a plain string, not a `YAML:` map; (b) `AWS::ImageBuilder::Workflow` only accepts Name/Version/Type/Data/Uri — inline `Steps`/`SchemaVersion` are invalid, so the workflow document must go into `Data` and `Type: BUILD` must be set; (c) `"
+4,cfn-lint,"[W1020] | line 269 | Resource: CustomBuildWorkflow | 'Fn::Sub' isn't needed because there are no variables | Checks sub strings to see if a variable is defined.; [E3030] | line 325 | Resource: AmiLifecyclePolicy | 'AMI' is not one of ['AMI_IMAGE', 'CONTAINER_IMAGE'] | Check if properties have a vali",2071,False,"### Root Cause Analysis
+Remaining errors are all in two spots: (a) `CustomBuildWorkflow.Data` uses `!Sub` with no variables (warning only), and (b) `AmiLifecyclePolicy` uses wrong enum value and pluralized property names — the schema requires singular `Action` and `Filter` inside each `PolicyDetail`"
+5,trivy,[AWS-0031] HIGH: ECR images tags shouldn't be mutable. — Repository tags are mutable.; [AWS-0095] HIGH: Unencrypted SNS topic. — Topic does not have encryption enabled.; [AWS-0132] HIGH: S3 encryption should use Customer Managed Keys — Bucket does not encrypt data with a customer managed key.,4050,False,"### Root Cause Analysis
+Three security findings, all fixable with property additions plus one new resource (a customer-managed KMS key, since the account is greenfield and no external key exists).
+
+### Fix Objectives
+1. **ScanRepository**: Add `ImageTagMutability: IMMUTABLE` to prevent tag mutation."
+6,cfn-lint,"[E3004] | line 38 | Resource: RecipeBucketKey | Circular Dependencies for resource RecipeBucketKey. Circular dependency with [ImageBuilderInstanceRole] | Check that Resources are not circularly dependent by DependsOn, Ref, Sub, or GetAtt; [E3004] | line 134 | Resource: ImageBuilderInstanceRole | Cir",2311,False,"### Root Cause Analysis
+`RecipeBucketKey`'s key policy references `ImageBuilderInstanceRole.Arn` while the role's inline policy references `RecipeBucketKey.Arn` — a Ref/GetAtt cycle. The role-ARN statement in the key policy is unnecessary: the key policy already grants the account root `kms:*`, whic"
+7,deploy,Stack entered terminal status: DELETE_COMPLETE,17654,False,"### Root Cause Analysis
+The stack failed at create time because the dynamic reference `{{resolve:ssm:/aws/service/ecs/optimized-ami/amazon-linux-2/latest/image_id}}` points to an SSM public parameter path that does not exist. The correct public path for the Amazon Linux 2 ECS-optimized AMI is `.../r"
+8,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data must contain ['name'] properties (Service: Imagebuilder, Status Code: 400, Request ID: eb3fbceb-a7a1-41ad-9905-6f528c90ecbb) (SDK Attempt Count: 1)"" (RequestToken: 215a40a0-314d-8fb0-74a8",3820,False,"### Root Cause Analysis
+The Image Builder workflow document schema requires a top-level `name` property; the current `Data` YAML starts with `schemaVersion` and only has `description`/`steps`, so the service rejects it (""data must contain ['name'] properties""). The other failures are just cascade ca"
+9,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data.steps[0].action must be one of ['LaunchInstance', 'TerminateInstance', 'CollectImageMetadata', 'CollectImageScanFindings', 'ExecuteComponents', 'SanitizeInstance', 'RunSysPrep', 'RunComma",3747,False,"### Root Cause Analysis
+Workflow documents (unlike components) only accept workflow-level step actions — `ExecuteBashScript` is not in the allowed list. The valid actions include `RunCommand` (arbitrary shell commands) and `CollectImageMetadata` (native metadata collection step). The other failures "
+10,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data.steps[0].inputs must be valid exactly by one definition (0 matches found): [{""required"": [""instanceId""]}, {""required"": [""instanceId.$""]}] (Service: Imagebuilder, Status Code: 400, Request",5088,False,"### Root Cause Analysis
+The `RunCommand` workflow action's `inputs` schema requires an `instanceId` field (either literal or `instanceId.$` dynamic reference) — a bare `commands` list does not validate. The other failures are cascade cancellations.
+
+### Fix Objectives
+1. **CustomBuildWorkflow.Data —"
+11,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data.steps[0].inputs must be valid exactly by one definition (0 matches found): [{""required"": [""documentName""]}, {""required"": [""documentName.$""]}] (Service: Imagebuilder, Status Code: 400, Req",4053,False,"### Root Cause Analysis
+The `RunCommand` workflow action wraps SSM RunCommand: its `inputs` require a `documentName` (the SSM document to run), not a bare `commands` list. Rather than continue guessing at the RunCommand input schema, the SSM-agent update can be moved into the component (where `aws:e"
+12,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data.steps[0] must contain ['inputs'] properties (Service: Imagebuilder, Status Code: 400, Request ID: 42896a23-a720-4a6c-b516-0e79c4c34d69) (SDK Attempt Count: 1)"" (RequestToken: dbbba693-6e8",5572,False,"### Root Cause Analysis
+The workflow schema requires every step to have an `inputs` property — the `CollectImageMetadata` step omitted it. The other failures are cascade cancellations.
+
+### Fix Objectives
+1. **CustomBuildWorkflow.Data — CollectMetadata step**: Add an `inputs` block to the step. Sinc"
+13,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data.steps[0].inputs must be valid exactly by one definition (0 matches found): [{""required"": [""instanceId""]}, {""required"": [""instanceId.$""]}] (Service: Imagebuilder, Status Code: 400, Request",5880,False,"### Root Cause Analysis
+`CollectImageMetadata` also requires an `instanceId` input (literal or `instanceId.$` dynamic form) — an empty `inputs: {}` does not match its schema. The other failures are cascade cancellations.
+
+### Fix Objectives
+1. **CustomBuildWorkflow.Data — CollectMetadata step inputs"
+14,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. Invalid JsonPath expression for instanceId.$ = $.executionMetadata.instanceId. Undefined variable executionMetadata at $ (Service: Imagebuilder, Status Code: 400, Request ID: 697b9bab-53ee-4493-9b7b-b688ef97a0d",3767,False,"### Root Cause Analysis
+The JsonPath variable `executionMetadata` does not exist in the workflow execution context. The `instanceId` must come from a declared workflow parameter, referenced as `$.instanceId`, and be supplied by the pipeline's `Workflows` entry via `WorkflowParameters`. The other fai"
+15,deploy,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. Invalid JsonPath expression for instanceId.$ = $.instanceId. Undefined variable instanceId at $ (Service: Imagebuilder, Status Code: 400, Request ID: bb2cd20a-bcf6-4d38-ab45-745e14f64135) (SDK Attempt Count: 1)",0,False,

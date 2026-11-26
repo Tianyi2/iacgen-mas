@@ -4,8 +4,8 @@ CFN,context size: medium (tokens 305-673),1254,73.13,0.25
 CFN,context size: large (tokens 675-8590),1253,75.82,0.42
 CFN,context covers a failing resource type: False,402,75.62,0.15
 CFN,context covers a failing resource type: True,2304,71.7,0.31
-TF,context size: small (tokens 9-842),1173,75.36,0.3
-TF,context size: medium (tokens 843-2387),1166,67.92,0.31
-TF,context size: large (tokens 2389-14716),1169,65.87,0.3
-TF,context covers a failing resource type: False,438,84.02,0.14
+TF,context size: small (tokens 9-834),1121,75.65,0.31
+TF,context size: medium (tokens 836-2444),1118,68.43,0.32
+TF,context size: large (tokens 2447-14716),1120,65.89,0.31
+TF,context covers a failing resource type: False,437,84.21,0.14
 TF,context covers a failing resource type: True,584,73.29,0.49

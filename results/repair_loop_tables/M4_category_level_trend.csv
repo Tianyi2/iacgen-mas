@@ -22,8 +22,8 @@ TF,Invalid property or argument,0.97,3.29
 TF,Invalid reference or dependency,0.9,6.6
 TF,Invalid value or type,0.9,11.67
 TF,Logging and monitoring,0.71,
-TF,Malformed template,0.9,6.25
-TF,Missing provider configuration,-0.5,0.97
+TF,Malformed template,0.97,8.33
+TF,Missing provider configuration,0.4,1.36
 TF,Missing required property,1.0,7.0
 TF,Missing value,0.79,7.0
 TF,Network exposure,0.5,1.93

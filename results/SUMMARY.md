@@ -23,7 +23,6 @@
 | TF_RealAWS_OneShot_GLM53F               |        250 |     249 |           74 |          175 |         1 |         0 | False       |                    0.296  |
 | CFN_RealAWS_ZeroShot_Opus55             |        250 |     247 |          159 |           88 |         3 |         0 | False       |                    0.636  |
 | TF_RealAWS_ZeroShot_Opus55              |        250 |     249 |          178 |           71 |         1 |         0 | False       |                    0.712  |
-| TF_RealAWS_Gemini38F_FirstAttempt       |        250 |      69 |           47 |           22 |         0 |       181 | False       |                    0.188  |
 | CFN_Ablation_IaCGOD                     |         50 |      50 |           49 |            1 |         0 |         0 | True        |                    0.98   |
 | CFN_Ablation_NoDenseRAG                 |         50 |      50 |           49 |            1 |         0 |         0 | True        |                    0.98   |
 | CFN_Ablation_OpenCodeRetriever          |         50 |      47 |           45 |            2 |         3 |         0 | False       |                    0.9    |
