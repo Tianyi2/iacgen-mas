@@ -1,5 +1,5 @@
 lang,model,planner_token_share,engineer_token_share,retriever_token_share,remediator_token_share,planner_calls_per_run,engineer_calls_per_run,retriever_calls_per_run,remediator_calls_per_run,runs
-CloudFormation,Claude-Opus-5.5,20.1,69.3,1.1,9.5,1.0,1.77,0.48,0.77,250.0
+CloudFormation,Claude-Opus-5.5,21.7,68.8,0.8,8.7,1.0,1.66,0.38,0.66,250.0
 CloudFormation,DeepSeek-V4-Flash,2.9,39.9,12.3,45.0,1.0,3.84,2.46,2.84,250.0
 CloudFormation,GLM-5.3-Flash,2.5,41.9,10.1,45.4,1.0,4.25,2.97,3.25,250.0
 CloudFormation,Gemini-3.8-Flash,4.2,42.9,9.7,43.2,1.0,2.1,0.85,1.1,250.0

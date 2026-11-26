@@ -1,5 +1,5 @@
 model,arm,templates,policy_pass_pct,clean_pct,with_critical_or_high_pct,medium_pass_pct,low_pass_pct,extra_mean,missing_mean,recall_pct,precision_pct
-Claude-Opus-5.5,IaCGen-MAS,250,95.83,42.4,0.4,97.52,81.82,3.51,1.04,89.95,79.34
+Claude-Opus-5.5,IaCGen-MAS,250,95.86,42.4,0.4,97.55,81.98,3.5,1.04,89.95,79.35
 Claude-Opus-5.5,Without Retriever,250,96.0,42.8,0.8,97.91,82.59,3.62,1.07,89.85,78.44
 DeepSeek-V4-Flash,IaCGen-MAS,250,95.4,40.8,0.8,95.79,81.89,2.42,1.42,86.02,81.34
 DeepSeek-V4-Flash,Without Retriever,250,94.8,37.2,1.6,95.99,78.34,2.92,1.35,86.51,79.48

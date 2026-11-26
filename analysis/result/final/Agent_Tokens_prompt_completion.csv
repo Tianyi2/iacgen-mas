@@ -1,8 +1,8 @@
 lang,model,agent,prompt_tokens,completion_tokens,completion_share
-CloudFormation,Claude-Opus-5.5,engineer,888,3294223,100.0
-CloudFormation,Claude-Opus-5.5,planner,500,954009,99.9
-CloudFormation,Claude-Opus-5.5,remediator,384,450714,99.9
-CloudFormation,Claude-Opus-5.5,retriever,240,54240,99.6
+CloudFormation,Claude-Opus-5.5,engineer,834,3027450,100.0
+CloudFormation,Claude-Opus-5.5,planner,500,954799,99.9
+CloudFormation,Claude-Opus-5.5,remediator,330,380713,99.9
+CloudFormation,Claude-Opus-5.5,retriever,188,36882,99.5
 CloudFormation,DeepSeek-V4-Flash,engineer,12023565,3042544,20.2
 CloudFormation,DeepSeek-V4-Flash,planner,552681,533217,49.1
 CloudFormation,DeepSeek-V4-Flash,remediator,15475104,1518211,8.9

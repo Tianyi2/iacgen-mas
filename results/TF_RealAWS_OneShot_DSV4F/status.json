@@ -4,13 +4,13 @@
  "expected": 250,
  "rows_with_attempt": 250,
  "valid": 246,
- "valid_pass": 111,
- "valid_fail": 135,
+ "valid_pass": 113,
+ "valid_fail": 133,
  "invalid": 4,
  "missing": 0,
  "fulfilled": false,
- "pass_rate_over_valid": 0.4512,
- "pass_rate_over_expected": 0.444,
+ "pass_rate_over_valid": 0.4593,
+ "pass_rate_over_expected": 0.452,
  "invalid_rows": {
   "54": "deploy_error_message: Failed to install provider",
   "84": "latest_error_terraform-validate: Failed to install provider",
@@ -24,7 +24,7 @@
   332,
   344
  ],
- "attempts": 250,
+ "attempts": 252,
  "extra_rows_outside_dataset": 0,
  "organizer": "OneShot_DSV4F_TFEvalRealAWS_runs"
 }

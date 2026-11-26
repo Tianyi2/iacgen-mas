@@ -81,7 +81,7 @@ zeroshot-DSV4F,tf,62,True,2,csv,evaluated,plan,2786229b49597496025cb8a1361a5d77f
 zeroshot-DSV4F,tf,63,True,2,csv,evaluated,plan,5a0c4476adfa46efa065f1d86c51b57c154d57b58d131d89db6e3b34b87a16e5,,7,7,4,4,4,2,True,1.0,1.0,0.5,1.0,1.0,1.0,,,tgw_default_assoc;tgw_default_prop,
 zeroshot-DSV4F,tf,66,True,2,csv,evaluated,plan,ab6a2f81317056151ea1522322b3c6ae3cfd63d52af711e5f50483d17b5a302d,,12,12,9,9,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,67,True,2,csv,evaluated,plan,f89f5bccdf2b00ea86d3bfb1ace13edb669bd4bad8f84b30db26d8f81428281c,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,,,,,
-zeroshot-DSV4F,tf,72,False,2,csv,evaluated,plan,648532961c0f7c5df682fa9372a4d1be73722ab7aff9f02920187e40b853597b,,22,22,15,15,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,72,True,2,csv,evaluated,plan,3963cbc572b1f29a653f318d8475a21645d55bfc1a2fd01b510153961d1585e2,,22,22,15,15,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,74,False,2,csv,evaluated,plan,802baa1cbb308e6e7fd93d561f024bf3abe79cd16b600c0db474b8e7a2b7bec8,,18,18,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,75,False,2,csv,evaluated,plan,af34516ebefb3d661f80be2a67b3d1b2e3af032508f34950a44e4a2444024730,,9,9,6,6,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,76,False,2,csv,evaluated,plan,546791c0433b939e4e2cbaf602019ac671248acb4e86643313dd50e406e69d99,,16,16,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
@@ -258,7 +258,7 @@ zeroshot-DSV4F,tf,147,False,4,csv,evaluated,plan,12ca75e13835467301ae6e7bb807907
 zeroshot-DSV4F,tf,148,True,4,csv,evaluated,plan,0d33072a3c080fdc9ae6a9beb653913bd70e72da4b3c23f59e30af0827dad805,,41,41,30,30,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,149,True,4,csv,evaluated,plan,1fb2647da51475bec51e7dcbb9e60e480f65c3e9039297bbb6420c5e29d3496b,,39,39,22,22,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
 zeroshot-DSV4F,tf,150,False,4,csv,evaluated,plan,dc8bfdefb273641f30a00af0ed6edb1d5eb9a58a95940d8fd4b74c96c47efb3a,,23,21,11,11,0,0,True,1.0,0.9130434782608695,,0.9090909090909091,,1.0,,agent_role_trust_conditions;failback_role_trust_conditions,,
-zeroshot-DSV4F,tf,152,False,4,csv,evaluated,plan,7d09f544782d7de8637316b5be77fc1cfc22d95d6e949ed57e10a23bda29c30e,,28,28,21,21,8,4,True,1.0,1.0,0.5,1.0,1.0,1.0,,,extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_nat_gateway;extra_type_aws_route,
+zeroshot-DSV4F,tf,152,True,4,csv,evaluated,plan,579de97fd9a5a25cf6ca9b83dbcf65e45182c58a82acd5f700e3271c83eb4fcb,,28,28,21,21,8,4,True,1.0,1.0,0.5,1.0,1.0,1.0,,,extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_nat_gateway;extra_type_aws_route,
 zeroshot-DSV4F,tf,154,False,4,csv,evaluated,plan,7f712c12c4cb648d8c0e29051b6e7060722d13584abc75953016501d1929c476,,31,31,24,24,5,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_svc_register;x_svc_sg;x_exec_ecr;x_cd_taskset;x_cd_lambda,
 zeroshot-DSV4F,tf,155,False,4,csv,unevaluable,,,,24,0,14,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,ext_vpc_cidr;ext_vpc_dns;ext_vpc_tags;ext_default_sg_no_rules;ext_subnets;ext_subnet_names;subnets_first_four_azs;igw_external_gw;route_to_igw;rtb_main_association;rtb_subnet_associations;ext_nacl_icmp_egress;ext_nacl_all_egress;ext_nacl_all_ingress;int_vpc_cidr_tenancy;int_vpc_tags;int_default_sg_no_rules;int_subnets;int_subnet_names;int_nacl_icmp_egress;int_nacl_all_egress;int_nacl_icmp_ingress;int_nacl_no_all_ingress;int_subnets_bound_to_nacl,,"plan: Error: Missing required argument
 

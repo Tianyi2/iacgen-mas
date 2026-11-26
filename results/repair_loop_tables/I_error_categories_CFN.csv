@@ -1,20 +1,20 @@
 stage,category,DeepSeek-V4-Flash blocked,DeepSeek-V4-Flash unresolved,GLM-5.3-Flash blocked,GLM-5.3-Flash unresolved,Gemini-3.8-Flash blocked,Gemini-3.8-Flash unresolved,Claude-Opus-5.5 blocked,Claude-Opus-5.5 unresolved,% of failing iterations,episodes,resolved %,resolved in 1 turn %,example identifier,example message
-Syntax,Malformed template,26,0,41,1,13,0,21,0,5.6,101,99.0,91.1,E0000,Parsing error found when parsing the template: mapping values are not allowed in this context
-Syntax,YAML formatting (yamllint),30,0,8,0,1,0,0,0,2.5,39,100.0,79.5,yaml-syntax/comments-indentation,"[comments-indentation] line 342, column 15: comment not indented like content"
-Schema,Invalid property or argument,81,0,86,0,17,0,1,0,11.1,185,100.0,88.6,E3002,Resource properties are invalid: Additional properties are not allowed ('Policy' was unexpected)
-Schema,Missing required property,34,0,36,0,6,0,0,0,4.4,76,100.0,93.4,E3003,Required Resource properties are missing: 'RuleName' is a required property
-Schema,Invalid value or type,56,0,76,0,27,0,12,0,10.2,171,100.0,91.2,E6101,"Validate that outputs values are a string: 'Arn' is not one of ['ARN', 'SubscribedAt'] in ['us-east-1']"
-Schema,Invalid reference or dependency,62,0,71,2,14,0,3,0,11.2,150,98.7,87.3,E3004,Resource dependencies are not circular: Circular Dependencies for resource SNSTopic. Circular dependency with [SNSTopic]
-Security,Encryption missing or weak,36,1,32,2,29,0,35,0,8.1,132,98.5,73.5,AWS-0132,S3 encryption should use Customer Managed Keys
-Security,Network exposure,32,0,30,1,29,0,29,1,7.0,120,98.3,92.5,AWS-0164,Instances in a subnet should not receive a public IP address by default.
-Security,Access control and public access,25,0,8,1,9,0,4,0,2.4,46,97.8,82.6,AWS-0345,Disallow unrestricted S3 IAM Policies
+Syntax,Malformed template,26,0,41,1,13,0,20,0,5.6,100,99.0,91.0,E0000,Parsing error found when parsing the template: mapping values are not allowed in this context
+Syntax,YAML formatting (yamllint),30,0,8,0,1,0,0,0,2.6,39,100.0,79.5,yaml-syntax/comments-indentation,"[comments-indentation] line 342, column 15: comment not indented like content"
+Schema,Invalid property or argument,81,0,86,0,17,0,1,0,11.3,185,100.0,88.6,E3002,Resource properties are invalid: Additional properties are not allowed ('Policy' was unexpected)
+Schema,Missing required property,34,0,36,0,6,0,0,0,4.5,76,100.0,93.4,E3003,Required Resource properties are missing: 'RuleName' is a required property
+Schema,Invalid value or type,56,0,76,0,27,0,12,0,10.4,171,100.0,91.2,E6101,"Validate that outputs values are a string: 'Arn' is not one of ['ARN', 'SubscribedAt'] in ['us-east-1']"
+Schema,Invalid reference or dependency,62,0,71,2,14,0,2,0,11.3,149,98.7,87.2,E3004,Resource dependencies are not circular: Circular Dependencies for resource SNSTopic. Circular dependency with [SNSTopic]
+Security,Encryption missing or weak,36,1,32,2,29,0,35,0,8.3,132,98.5,73.5,AWS-0132,S3 encryption should use Customer Managed Keys
+Security,Network exposure,32,0,30,1,29,0,28,1,7.0,119,98.3,92.4,AWS-0164,Instances in a subnet should not receive a public IP address by default.
+Security,Access control and public access,25,0,8,1,9,0,4,0,2.5,46,97.8,82.6,AWS-0345,Disallow unrestricted S3 IAM Policies
 Security,Logging and monitoring,1,0,1,0,0,0,0,0,0.1,2,100.0,50.0,AWS-0030,ECR repository has image scans disabled.
-Deployment,Missing value,29,0,21,1,20,0,2,1,5.3,72,98.6,76.4,parameter,Required parameter has no Default value
-Deployment,IAM and permission errors,23,0,27,1,11,0,3,0,6.4,64,100.0,59.4,AWS::StepFunctions::StateMachine,"Resource handler returned message: ""The state machine IAM Role is not authorized to access the Log Destination """
+Deployment,Missing value,29,0,21,1,20,0,2,1,5.4,72,98.6,76.4,parameter,Required parameter has no Default value
+Deployment,IAM and permission errors,23,0,27,1,11,0,3,0,6.5,64,100.0,59.4,AWS::StepFunctions::StateMachine,"Resource handler returned message: ""The state machine IAM Role is not authorized to access the Log Destination """
 Deployment,Referenced resource or service not available,32,0,21,0,11,1,5,0,5.8,69,100.0,72.5,AWS::IAM::Role,"Resource handler returned message: ""Policy <arn> does not exist or is not attachable. """
-Deployment,Resource configuration rejected by the provider,60,0,66,3,22,1,13,1,17.5,161,98.1,57.1,AWS::ImageBuilder::Workflow,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data.steps[0].action must be one"
-Deployment,Template creates no resources,4,0,3,0,3,0,1,0,0.6,11,100.0,72.7,unknown-resource,stack reached CREATE_COMPLETE but created 0 resources — template's resources are likely gated off by a false Condition; not counted as a dep
-Deployment,No actionable message,27,2,38,4,15,0,14,0,14.1,94,95.7,53.2,stack-level,"Validation failed with 1 error(s). Call DescribeEvents to retrieve the full list of issues with resource and property details, resolve each "
-Environment,Name collision with leftover resource,14,0,12,1,4,0,7,0,3.7,37,97.3,81.1,AWS::Detective::Graph,"Resource handler returned message: ""Only 1 graph is allowed per account"""
-Environment,Quota or service limit,1,0,1,0,1,0,1,1,1.0,4,75.0,50.0,unknown-resource,VPC_QUOTA_EXHAUSTED: 5/5 VPCs in use in us-east-1 — free VPC quota before deploying
-Environment,Transient provider failure or account state,1,0,0,0,2,0,1,0,0.3,4,100.0,75.0,Custom::EBDeploymentPreflight,"Received response status [FAILED] from custom resource. Message returned: Preflight failed: Default EBS KMS key <arn> is PendingDeletion, so"
+Deployment,Resource configuration rejected by the provider,60,0,66,3,22,1,12,0,17.6,160,98.1,56.9,AWS::ImageBuilder::Workflow,"Resource handler returned message: ""The value supplied for parameter 'data' is not valid. YAML parse error: data.steps[0].action must be one"
+Deployment,Template creates no resources,4,0,3,0,3,0,1,0,0.7,11,100.0,72.7,unknown-resource,stack reached CREATE_COMPLETE but created 0 resources — template's resources are likely gated off by a false Condition; not counted as a dep
+Deployment,No actionable message,27,2,38,4,15,0,13,0,14.0,93,95.7,53.8,stack-level,"Validation failed with 1 error(s). Call DescribeEvents to retrieve the full list of issues with resource and property details, resolve each "
+Environment,Name collision with leftover resource,14,0,12,1,4,0,6,0,3.7,36,97.2,80.6,AWS::Detective::Graph,"Resource handler returned message: ""Only 1 graph is allowed per account"""
+Environment,Quota or service limit,1,0,1,0,1,0,0,0,0.3,3,100.0,66.7,AWS::SageMaker::NotebookInstance,"Resource handler returned message: ""The account-level service limit 'ml.p3.2xlarge for notebook instance usage' is 0 Instances, with current"
+Environment,Transient provider failure or account state,1,0,0,0,2,0,0,0,0.2,3,100.0,100.0,AWS::Route53::RecordSet,Internal Failure

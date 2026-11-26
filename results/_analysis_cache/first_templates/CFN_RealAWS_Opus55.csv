@@ -67,26 +67,30 @@ Outputs:
   AlwaysINSUFFICIENTAlarmArn:
     Description: ARN of the AlwaysINSUFFICIENTAlarm alarm
     Value: !GetAtt AlwaysINSUFFICIENTAlarm.Arn"
-1,20261009_202955_b4fe9397,cfn_templates/Vaarun-C__DiagramsToCode/Classes_unlisted/json/Arch_Amazon-Detective_64.json,"AWSTemplateFormatVersion: '2010-09-09'
+1,20261126_140738_6e12e945,cfn_templates/Vaarun-C__DiagramsToCode/Classes_unlisted/json/Arch_Amazon-Detective_64.json,"AWSTemplateFormatVersion: '2010-09-09'
 Description: Creates an Amazon Detective behavior graph for security monitoring.
 
-# Deployment prerequisites (informational only):
-# - Amazon Detective needs Amazon GuardDuty to have been enabled in this account
-#   and region for at least 48 hours before it ingests findings data. The graph
-#   resource itself deploys without GuardDuty. This template does not create a
-#   GuardDuty detector.
-# - An account can have only one Detective behavior graph per region. Deployment
-#   fails if Detective is already enabled in the target region. This is not
-#   expected in a greenfield account.
-# - Detective uses its service-linked role (AWSServiceRoleForDetective), which is
-#   created automatically when the graph is enabled. No IAM resources are needed.
-# - Detective data is encrypted at rest by the AWS-managed service. There is no
-#   customer-configurable encryption property.
+# Operational notes:
+# - Amazon Detective allows only one behavior graph per account per Region.
+#   If a graph already exists, this deployment fails with a conflict. That is
+#   acceptable here because the target account is greenfield.
+# - Prerequisite: AWS documents that Amazon GuardDuty should be enabled before
+#   Detective (historically for about 48 hours) so Detective has source findings.
+#   No AWS::GuardDuty::Detector is created here: the request covers only the
+#   Detective graph, and a detector created at the same time would not meet the
+#   waiting period. Check GuardDuty status if graph creation is rejected or
+#   findings are missing.
+# - No IAM resources are needed. CloudFormation calls Detective CreateGraph with
+#   the deploying principal's permissions, and Detective creates its
+#   service-linked role automatically.
+# - Deleting this stack disables Amazon Detective in this account and Region.
 
 Resources:
   DetectiveGraph:
     Type: AWS::Detective::Graph
     Properties:
+      # Standalone greenfield account, not an Organizations delegated
+      # administrator, so there are no member accounts to auto-enable.
       AutoEnableMembers: false
       Tags:
         - Key: Name
@@ -48556,183 +48560,211 @@ Outputs:
   BootstrapVersion:
     Description: Version of the CDK bootstrap resources in this environment.
     Value: !GetAtt CdkBootstrapVersion.Value"
-174,20261008_202003_4a72b6bb,cfn_templates_greenfield/aws-ia__cfn-mp-ql-rules/test/fixtures/templates/stackhelper/quickstart-codepipeline-bluegreen-deployment/templates/elasticbeanstalk-sample.template,"AWSTemplateFormatVersion: '2010-09-09'
+174,20261126_140858_f3b43f36,cfn_templates_greenfield/aws-ia__cfn-mp-ql-rules/test/fixtures/templates/stackhelper/quickstart-codepipeline-bluegreen-deployment/templates/elasticbeanstalk-sample.template,"AWSTemplateFormatVersion: '2010-09-09'
 Description: >-
-  Provisions an Elastic Beanstalk blue/green deployment with an optional temporary
-  green environment and a CNAME-swap traffic router. The networking (VPC, public
-  subnets, internet gateway, routing) and IAM roles are created in this template.
-  The DeploymentPhase parameter drives the lifecycle in this order:
-  blue-only -> green-deployed -> traffic-on-green -> traffic-on-blue -> blue-only.
-  The last step terminates the green environment.
+  Provisions an Elastic Beanstalk Blue-Green deployment stack: a blue environment
+  (new or existing) plus an optional temporary green environment, with a custom
+  resource that swaps the production CNAME between blue and green. Set
+  CreateGreenEnvironment=true to launch green, RouteTrafficToGreen=true to move
+  traffic, then RouteTrafficToGreen=false and CreateGreenEnvironment=false to
+  return traffic to blue and terminate green.
 
-# -----------------------------------------------------------------------------
-# Operational notes
-# - UseExistingResources = ""true"" works only when the application named by
-#   ApplicationName and the environment named by BlueEnvironmentName already
-#   exist in this account and region. For an automated greenfield deployment,
-#   keep the default ""false"" so that this template creates every dependency.
-# - The AWS-owned public bucket ""elasticbeanstalk-samples-<region>"" is the only
-#   external reference. It is managed by AWS and exists in commercial regions.
-#   It is not an account-specific resource. If it is not available in the target
-#   region, override SourceBundleBucket with a bucket created by a separate stack.
-#   Any such bucket must use DeletionPolicy/UpdateReplacePolicy Retain, a
-#   PublicAccessBlockConfiguration, default encryption, and a separate
-#   AWS::S3::BucketPolicy. It must never use AccessControl.
-# - The template contains no hardcoded VPC, subnet, security group, AMI, key
-#   pair, account, or region identifiers. Elastic Beanstalk creates its own
-#   security groups and resolves the AMI from the solution stack.
-# - The template contains no secrets. The sample application needs none.
-# - Deploying it requires CAPABILITY_IAM.
-# -----------------------------------------------------------------------------
+Metadata:
+  AWS::CloudFormation::Interface:
+    ParameterGroups:
+      - Label:
+          default: Application
+        Parameters:
+          - ApplicationName
+          - ExistingApplicationName
+          - SourceBundleBucket
+          - SourceBundleKey
+      - Label:
+          default: Blue Environment
+        Parameters:
+          - BlueEnvironmentName
+          - ExistingBlueEnvironmentName
+          - InstanceType
+      - Label:
+          default: Blue-Green Controls
+        Parameters:
+          - CreateGreenEnvironment
+          - RouteTrafficToGreen
 
 Parameters:
   ApplicationName:
     Type: String
-    Default: BlueGreenSampleApp
-    AllowedPattern: '^[a-zA-Z0-9][a-zA-Z0-9-]{0,99}$'
-    ConstraintDescription: 1-100 characters, alphanumeric or hyphens, starting with an alphanumeric character.
-    Description: >-
-      Name of the Elastic Beanstalk application. This template creates it when
-      UseExistingResources is ""false"". Otherwise it names an existing application.
+    Default: bluegreen-sample-app
+    AllowedPattern: '^[a-zA-Z0-9-]{1,100}$'
+    Description: Name of the Elastic Beanstalk application to create when ExistingApplicationName is empty.
+
+  ExistingApplicationName:
+    Type: String
+    Default: ''
+    Description: Optional name of an existing Elastic Beanstalk application to reuse. Leave empty to create a new application.
 
   BlueEnvironmentName:
     Type: String
-    Default: BlueGreenSample-Blue
-    AllowedPattern: '^[a-zA-Z0-9][a-zA-Z0-9-]{2,38}[a-zA-Z0-9]$'
-    ConstraintDescription: >-
-      4-40 characters, alphanumeric or hyphens, and it must not start or end with a
-      hyphen. Keep it at 34 characters or fewer so that the derived green name
-      (""<name>-green"") stays within the 40-character Elastic Beanstalk limit.
-    Description: >-
-      Name of the blue (production) environment. This template creates it when
-      UseExistingResources is ""false"". Otherwise it names an existing environment.
+    Default: bluegreen-sample-blue
+    AllowedPattern: '^[a-zA-Z0-9-]{4,40}$'
+    Description: Name of the blue environment to create when ExistingBlueEnvironmentName is empty.
 
-  UseExistingResources:
+  ExistingBlueEnvironmentName:
+    Type: String
+    Default: ''
+    Description: Optional name of an existing blue environment (in the same application) to reuse. Leave empty to create a new one.
+
+  CreateGreenEnvironment:
     Type: String
     AllowedValues:
-      - 'false'
       - 'true'
+      - 'false'
     Default: 'false'
-    Description: >-
-      ""false"" creates the application and the blue environment in this stack, which
-      is required for greenfield accounts. ""true"" references existing ones by name.
+    Description: Set to true to launch a temporary green environment. Set back to false after traffic returns to blue to terminate it.
 
-  DeploymentPhase:
+  RouteTrafficToGreen:
     Type: String
     AllowedValues:
-      - blue-only
-      - green-deployed
-      - traffic-on-green
-      - traffic-on-blue
-    Default: blue-only
-    Description: >-
-      Blue/green lifecycle phase. Move through the phases in this order:
-      green-deployed (create green), traffic-on-green (swap CNAMEs to green),
-      traffic-on-blue (swap back), blue-only (terminate green).
+      - 'true'
+      - 'false'
+    Default: 'false'
+    Description: When true (and green exists), the production CNAME points to green. When false, it is kept on or returned to blue.
 
   SourceBundleBucket:
     Type: String
     Default: elasticbeanstalk-samples
     Description: >-
-      S3 bucket that holds the application source bundle. When the default value is
-      used, ""-<region>"" is appended automatically.
+      S3 bucket holding the application source bundle. When left at the default
+      AWS-owned sample bucket, the current region is appended
+      (elasticbeanstalk-samples-<region>). Verify the sample key exists in the
+      target region before deploying.
 
-  # Verify before deployment that this key exists in the AWS-owned samples bucket
-  # for the target region (elasticbeanstalk-samples-<region>). The object key is
-  # not guaranteed and can differ between regions or change over time.
   SourceBundleKey:
     Type: String
-    Default: python-sample.zip
-    Description: S3 object key of the application source bundle. It must match the solution stack platform.
+    Default: nodejs-sample.zip
+    Description: S3 key of the application source bundle.
 
-  # Check the exact version string against
-  # `aws elasticbeanstalk list-available-solution-stacks` before deployment.
-  # AWS retires solution stack names regularly. Use only Amazon Linux 2023 stacks;
-  # never use deprecated Amazon Linux 1 or Amazon Linux 2 stacks.
-  SolutionStackName:
+  InstanceType:
     Type: String
-    Default: 64bit Amazon Linux 2023 v4.7.3 running Python 3.12
-    Description: Elastic Beanstalk solution stack (Amazon Linux 2023). It must match the sample bundle runtime.
+    Default: t3.small
+    AllowedValues:
+      - t3.micro
+      - t3.small
+      - t3.medium
+      - t3.large
+    Description: EC2 instance type for the Elastic Beanstalk environments.
+
+Mappings:
+  # The exact solution stack string MUST be verified before deployment with:
+  #   aws elasticbeanstalk list-available-solution-stacks --query ""SolutionStacks[?contains(@, 'Node.js 22')]""
+  # Solution stack names are version-pinned and retired over time; update this value to the latest listed.
+  SolutionStacks:
+    NodeJS:
+      Name: 64bit Amazon Linux 2023 v6.6.4 running Node.js 22
+
+  Network:
+    Vpc:
+      Cidr: 10.0.0.0/16
+    PublicSubnet1:
+      Cidr: 10.0.0.0/24
+    PublicSubnet2:
+      Cidr: 10.0.1.0/24
+    PrivateSubnet1:
+      Cidr: 10.0.10.0/24
+    PrivateSubnet2:
+      Cidr: 10.0.11.0/24
 
 Conditions:
-  CreateNewResources: !Equals [!Ref UseExistingResources, 'false']
-  UseDefaultBucket: !Equals [!Ref SourceBundleBucket, 'elasticbeanstalk-samples']
-  CreateGreenEnvironment: !Or
-    - !Equals [!Ref DeploymentPhase, 'green-deployed']
-    - !Equals [!Ref DeploymentPhase, 'traffic-on-green']
-    - !Equals [!Ref DeploymentPhase, 'traffic-on-blue']
-  SwapToGreen: !Equals [!Ref DeploymentPhase, 'traffic-on-green']
+  CreateNewApplication: !Equals [!Ref ExistingApplicationName, '']
+  CreateNewBlueEnvironment: !Equals [!Ref ExistingBlueEnvironmentName, '']
+  CreateGreen: !Equals [!Ref CreateGreenEnvironment, 'true']
+  RouteToGreen: !And
+    - !Condition CreateGreen
+    - !Equals [!Ref RouteTrafficToGreen, 'true']
+  UseDefaultBucket: !Equals [!Ref SourceBundleBucket, elasticbeanstalk-samples]
 
 Resources:
   # ---------------------------------------------------------------------------
   # Networking
   # ---------------------------------------------------------------------------
-  VPC:
+  Vpc:
     Type: AWS::EC2::VPC
     Properties:
-      CidrBlock: 10.0.0.0/16
+      CidrBlock: !FindInMap [Network, Vpc, Cidr]
       EnableDnsSupport: true
       EnableDnsHostnames: true
       Tags:
         - Key: Name
-          Value: !Sub '${ApplicationName}-vpc'
-        - Key: Application
-          Value: !Ref ApplicationName
-
-  PublicSubnet1:
-    Type: AWS::EC2::Subnet
-    Properties:
-      VpcId: !Ref VPC
-      CidrBlock: 10.0.0.0/24
-      AvailabilityZone: !Select [0, !GetAZs !Ref 'AWS::Region']
-      MapPublicIpOnLaunch: true
-      Tags:
-        - Key: Name
-          Value: !Sub '${ApplicationName}-public-1'
-        - Key: Application
-          Value: !Ref ApplicationName
-
-  PublicSubnet2:
-    Type: AWS::EC2::Subnet
-    Properties:
-      VpcId: !Ref VPC
-      CidrBlock: 10.0.1.0/24
-      AvailabilityZone: !Select [1, !GetAZs !Ref 'AWS::Region']
-      MapPublicIpOnLaunch: true
-      Tags:
-        - Key: Name
-          Value: !Sub '${ApplicationName}-public-2'
-        - Key: Application
-          Value: !Ref ApplicationName
+          Value: !Sub '${AWS::StackName}-vpc'
 
   InternetGateway:
     Type: AWS::EC2::InternetGateway
     Properties:
       Tags:
         - Key: Name
-          Value: !Sub '${ApplicationName}-igw'
-        - Key: Application
-          Value: !Ref ApplicationName
+          Value: !Sub '${AWS::StackName}-igw'
 
-  VPCGatewayAttachment:
+  InternetGatewayAttachment:
     Type: AWS::EC2::VPCGatewayAttachment
     Properties:
-      VpcId: !Ref VPC
+      VpcId: !Ref Vpc
       InternetGatewayId: !Ref InternetGateway
+
+  PublicSubnet1:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: !FindInMap [Network, PublicSubnet1, Cidr]
+      AvailabilityZone: !Select [0, !GetAZs '']
+      MapPublicIpOnLaunch: false
+      Tags:
+        - Key: Name
+          Value: !Sub '${AWS::StackName}-public-1'
+
+  PublicSubnet2:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: !FindInMap [Network, PublicSubnet2, Cidr]
+      AvailabilityZone: !Select [1, !GetAZs '']
+      MapPublicIpOnLaunch: false
+      Tags:
+        - Key: Name
+          Value: !Sub '${AWS::StackName}-public-2'
+
+  PrivateSubnet1:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: !FindInMap [Network, PrivateSubnet1, Cidr]
+      AvailabilityZone: !Select [0, !GetAZs '']
+      MapPublicIpOnLaunch: false
+      Tags:
+        - Key: Name
+          Value: !Sub '${AWS::StackName}-private-1'
+
+  PrivateSubnet2:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: !FindInMap [Network, PrivateSubnet2, Cidr]
+      AvailabilityZone: !Select [1, !GetAZs '']
+      MapPublicIpOnLaunch: false
+      Tags:
+        - Key: Name
+          Value: !Sub '${AWS::StackName}-private-2'
 
   PublicRouteTable:
     Type: AWS::EC2::RouteTable
     Properties:
-      VpcId: !Ref VPC
+      VpcId: !Ref Vpc
       Tags:
         - Key: Name
-          Value: !Sub '${ApplicationName}-public-rt'
-        - Key: Application
-          Value: !Ref ApplicationName
+          Value: !Sub '${AWS::StackName}-public-rt'
 
   PublicDefaultRoute:
     Type: AWS::EC2::Route
-    DependsOn: VPCGatewayAttachment
+    DependsOn: InternetGatewayAttachment
     Properties:
       RouteTableId: !Ref PublicRouteTable
       DestinationCidrBlock: 0.0.0.0/0
@@ -48750,13 +48782,119 @@ Resources:
       SubnetId: !Ref PublicSubnet2
       RouteTableId: !Ref PublicRouteTable
 
+  NatGatewayEip:
+    Type: AWS::EC2::EIP
+    DependsOn: InternetGatewayAttachment
+    Properties:
+      Domain: vpc
+      Tags:
+        - Key: Name
+          Value: !Sub '${AWS::StackName}-nat-eip'
+
+  NatGateway:
+    Type: AWS::EC2::NatGateway
+    Properties:
+      AllocationId: !GetAtt NatGatewayEip.AllocationId
+      SubnetId: !Ref PublicSubnet1
+      Tags:
+        - Key: Name
+          Value: !Sub '${AWS::StackName}-nat'
+
+  PrivateRouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref Vpc
+      Tags:
+        - Key: Name
+          Value: !Sub '${AWS::StackName}-private-rt'
+
+  PrivateDefaultRoute:
+    Type: AWS::EC2::Route
+    Properties:
+      RouteTableId: !Ref PrivateRouteTable
+      DestinationCidrBlock: 0.0.0.0/0
+      NatGatewayId: !Ref NatGateway
+
+  PrivateSubnet1RouteTableAssociation:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref PrivateSubnet1
+      RouteTableId: !Ref PrivateRouteTable
+
+  PrivateSubnet2RouteTableAssociation:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref PrivateSubnet2
+      RouteTableId: !Ref PrivateRouteTable
+
+  VpcFlowLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub '/vpc/${AWS::StackName}/flow-logs'
+      RetentionInDays: 14
+
+  VpcFlowLogRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: vpc-flow-logs.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+      Policies:
+        - PolicyName: vpc-flow-logs-delivery
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                  - logs:DescribeLogStreams
+                Resource: !GetAtt VpcFlowLogGroup.Arn
+
+  VpcFlowLog:
+    Type: AWS::EC2::FlowLog
+    Properties:
+      ResourceId: !Ref Vpc
+      ResourceType: VPC
+      TrafficType: ALL
+      LogDestinationType: cloud-watch-logs
+      LogGroupName: !Ref VpcFlowLogGroup
+      DeliverLogsPermissionArn: !GetAtt VpcFlowLogRole.Arn
+
   # ---------------------------------------------------------------------------
   # IAM for Elastic Beanstalk
   # ---------------------------------------------------------------------------
-  EBServiceRole:
+  EbInstanceRole:
     Type: AWS::IAM::Role
     Properties:
-      Description: Elastic Beanstalk service role for enhanced health and managed platform updates.
+      Description: EC2 instance role for Elastic Beanstalk blue/green environments.
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub 'arn:${AWS::Partition}:iam::aws:policy/AWSElasticBeanstalkWebTier'
+
+  EbInstanceProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles:
+        - !Ref EbInstanceRole
+
+  EbServiceRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: Service role for Elastic Beanstalk enhanced health and managed platform updates.
       AssumeRolePolicyDocument:
         Version: '2012-10-17'
         Statement:
@@ -48770,56 +48908,22 @@ Resources:
       ManagedPolicyArns:
         - !Sub 'arn:${AWS::Partition}:iam::aws:policy/service-role/AWSElasticBeanstalkEnhancedHealth'
         - !Sub 'arn:${AWS::Partition}:iam::aws:policy/AWSElasticBeanstalkManagedUpdatesCustomerRolePolicy'
-      Tags:
-        - Key: Application
-          Value: !Ref ApplicationName
-
-  EBInstanceRole:
-    Type: AWS::IAM::Role
-    Properties:
-      Description: EC2 instance role for Elastic Beanstalk web tier instances.
-      AssumeRolePolicyDocument:
-        Version: '2012-10-17'
-        Statement:
-          - Effect: Allow
-            Principal:
-              Service: ec2.amazonaws.com
-            Action: sts:AssumeRole
-      ManagedPolicyArns:
-        - !Sub 'arn:${AWS::Partition}:iam::aws:policy/AWSElasticBeanstalkWebTier'
-      Tags:
-        - Key: Application
-          Value: !Ref ApplicationName
-
-  EBInstanceProfile:
-    Type: AWS::IAM::InstanceProfile
-    Properties:
-      Roles:
-        - !Ref EBInstanceRole
 
   # ---------------------------------------------------------------------------
-  # Elastic Beanstalk application and version
+  # Elastic Beanstalk application, version, and shared configuration
   # ---------------------------------------------------------------------------
   Application:
     Type: AWS::ElasticBeanstalk::Application
-    Condition: CreateNewResources
+    Condition: CreateNewApplication
     Properties:
       ApplicationName: !Ref ApplicationName
-      Description: Blue/green sample application.
+      Description: Elastic Beanstalk application for Blue-Green deployments.
 
-  # This resource has no explicit DependsOn. The application is referenced by
-  # name through a conditional !If:
-  # - When CreateNewResources is true, !Ref Application resolves to the same
-  #   ApplicationName value and adds an implicit dependency on the Application
-  #   resource.
-  # - When it is false, the plain parameter value refers to the existing
-  #   application.
-  # Validate this creation ordering during the first deployment.
   ApplicationVersion:
     Type: AWS::ElasticBeanstalk::ApplicationVersion
     Properties:
-      ApplicationName: !If [CreateNewResources, !Ref Application, !Ref ApplicationName]
-      Description: Sample application bundle.
+      ApplicationName: !If [CreateNewApplication, !Ref Application, !Ref ExistingApplicationName]
+      Description: Sample application version deployed to blue and green environments.
       SourceBundle:
         S3Bucket: !If
           - UseDefaultBucket
@@ -48827,173 +48931,118 @@ Resources:
           - !Ref SourceBundleBucket
         S3Key: !Ref SourceBundleKey
 
+  ConfigurationTemplate:
+    Type: AWS::ElasticBeanstalk::ConfigurationTemplate
+    Properties:
+      ApplicationName: !If [CreateNewApplication, !Ref Application, !Ref ExistingApplicationName]
+      Description: Shared configuration for blue and green environments.
+      SolutionStackName: !FindInMap [SolutionStacks, NodeJS, Name]
+      OptionSettings:
+        - Namespace: aws:elasticbeanstalk:environment
+          OptionName: EnvironmentType
+          Value: LoadBalanced
+        - Namespace: aws:elasticbeanstalk:environment
+          OptionName: LoadBalancerType
+          Value: application
+        - Namespace: aws:elasticbeanstalk:environment
+          OptionName: ServiceRole
+          Value: !GetAtt EbServiceRole.Arn
+        - Namespace: aws:autoscaling:launchconfiguration
+          OptionName: IamInstanceProfile
+          Value: !GetAtt EbInstanceProfile.Arn
+        - Namespace: aws:autoscaling:launchconfiguration
+          OptionName: DisableIMDSv1
+          Value: 'true'
+        - Namespace: aws:autoscaling:launchconfiguration
+          OptionName: RootVolumeType
+          Value: gp3
+        - Namespace: aws:ec2:instances
+          OptionName: InstanceTypes
+          Value: !Ref InstanceType
+        - Namespace: aws:autoscaling:asg
+          OptionName: MinSize
+          Value: '2'
+        - Namespace: aws:autoscaling:asg
+          OptionName: MaxSize
+          Value: '4'
+        - Namespace: aws:ec2:vpc
+          OptionName: VPCId
+          Value: !Ref Vpc
+        - Namespace: aws:ec2:vpc
+          OptionName: Subnets
+          Value: !Join [',', [!Ref PrivateSubnet1, !Ref PrivateSubnet2]]
+        - Namespace: aws:ec2:vpc
+          OptionName: ELBSubnets
+          Value: !Join [',', [!Ref PublicSubnet1, !Ref PublicSubnet2]]
+        - Namespace: aws:ec2:vpc
+          OptionName: ELBScheme
+          Value: public
+        - Namespace: aws:ec2:vpc
+          OptionName: AssociatePublicIpAddress
+          Value: 'false'
+        - Namespace: aws:elasticbeanstalk:healthreporting:system
+          OptionName: SystemType
+          Value: enhanced
+        - Namespace: aws:elasticbeanstalk:command
+          OptionName: DeploymentPolicy
+          Value: RollingWithAdditionalBatch
+        - Namespace: aws:elasticbeanstalk:cloudwatch:logs
+          OptionName: StreamLogs
+          Value: 'true'
+        - Namespace: aws:elasticbeanstalk:cloudwatch:logs
+          OptionName: RetentionInDays
+          Value: '14'
+        - Namespace: aws:elasticbeanstalk:cloudwatch:logs
+          OptionName: DeleteOnTerminate
+          Value: 'false'
+        - Namespace: aws:elasticbeanstalk:managedactions
+          OptionName: ManagedActionsEnabled
+          Value: 'true'
+        - Namespace: aws:elasticbeanstalk:managedactions
+          OptionName: PreferredStartTime
+          Value: 'Sun:02:00'
+        - Namespace: aws:elasticbeanstalk:managedactions:platformupdate
+          OptionName: UpdateLevel
+          Value: minor
+
   # ---------------------------------------------------------------------------
-  # Blue environment (production)
+  # Blue and Green environments
   # ---------------------------------------------------------------------------
   BlueEnvironment:
     Type: AWS::ElasticBeanstalk::Environment
-    Condition: CreateNewResources
-    DependsOn:
-      - PublicDefaultRoute
-      - PublicSubnet1RouteTableAssociation
-      - PublicSubnet2RouteTableAssociation
+    Condition: CreateNewBlueEnvironment
     Properties:
-      ApplicationName: !Ref Application
+      ApplicationName: !If [CreateNewApplication, !Ref Application, !Ref ExistingApplicationName]
       EnvironmentName: !Ref BlueEnvironmentName
       Description: Blue (production) environment.
-      SolutionStackName: !Ref SolutionStackName
+      TemplateName: !Ref ConfigurationTemplate
       VersionLabel: !Ref ApplicationVersion
-      Tier:
-        Name: WebServer
-        Type: Standard
-      OptionSettings:
-        - Namespace: aws:ec2:vpc
-          OptionName: VPCId
-          Value: !Ref VPC
-        - Namespace: aws:ec2:vpc
-          OptionName: Subnets
-          Value: !Join [',', [!Ref PublicSubnet1, !Ref PublicSubnet2]]
-        - Namespace: aws:ec2:vpc
-          OptionName: ELBSubnets
-          Value: !Join [',', [!Ref PublicSubnet1, !Ref PublicSubnet2]]
-        - Namespace: aws:ec2:vpc
-          OptionName: ELBScheme
-          Value: public
-        - Namespace: aws:ec2:vpc
-          OptionName: AssociatePublicIpAddress
-          Value: 'true'
-        - Namespace: aws:elasticbeanstalk:environment
-          OptionName: EnvironmentType
-          Value: LoadBalanced
-        - Namespace: aws:elasticbeanstalk:environment
-          OptionName: LoadBalancerType
-          Value: application
-        - Namespace: aws:elasticbeanstalk:environment
-          OptionName: ServiceRole
-          Value: !GetAtt EBServiceRole.Arn
-        - Namespace: aws:autoscaling:launchconfiguration
-          OptionName: IamInstanceProfile
-          Value: !Ref EBInstanceProfile
-        - Namespace: aws:autoscaling:launchconfiguration
-          OptionName: DisableIMDSv1
-          Value: 'true'
-        - Namespace: aws:autoscaling:launchconfiguration
-          OptionName: RootVolumeType
-          Value: gp3
-        - Namespace: aws:ec2:instances
-          OptionName: InstanceTypes
-          Value: t3.micro
-        - Namespace: aws:autoscaling:asg
-          OptionName: MinSize
-          Value: '1'
-        - Namespace: aws:autoscaling:asg
-          OptionName: MaxSize
-          Value: '2'
-        - Namespace: aws:elasticbeanstalk:healthreporting:system
-          OptionName: SystemType
-          Value: enhanced
-        - Namespace: aws:elasticbeanstalk:managedactions
-          OptionName: ManagedActionsEnabled
-          Value: 'true'
-        - Namespace: aws:elasticbeanstalk:managedactions
-          OptionName: PreferredStartTime
-          Value: 'Sun:02:00'
-        - Namespace: aws:elasticbeanstalk:managedactions:platformupdate
-          OptionName: UpdateLevel
-          Value: minor
       Tags:
-        - Key: Application
-          Value: !Ref ApplicationName
         - Key: DeploymentColor
           Value: blue
 
-  # ---------------------------------------------------------------------------
-  # Green environment (temporary)
-  # ---------------------------------------------------------------------------
   GreenEnvironment:
     Type: AWS::ElasticBeanstalk::Environment
-    Condition: CreateGreenEnvironment
-    DependsOn:
-      - PublicDefaultRoute
-      - PublicSubnet1RouteTableAssociation
-      - PublicSubnet2RouteTableAssociation
+    Condition: CreateGreen
     Properties:
-      ApplicationName: !If [CreateNewResources, !Ref Application, !Ref ApplicationName]
-      EnvironmentName: !Sub '${BlueEnvironmentName}-green'
-      Description: Temporary green environment for blue/green deployment.
-      SolutionStackName: !Ref SolutionStackName
+      # EnvironmentName is intentionally omitted so CloudFormation generates a
+      # unique name within the 40-character limit; it is resolved via !Ref.
+      ApplicationName: !If [CreateNewApplication, !Ref Application, !Ref ExistingApplicationName]
+      Description: Temporary green environment used during Blue-Green updates.
+      TemplateName: !Ref ConfigurationTemplate
       VersionLabel: !Ref ApplicationVersion
-      Tier:
-        Name: WebServer
-        Type: Standard
-      OptionSettings:
-        - Namespace: aws:ec2:vpc
-          OptionName: VPCId
-          Value: !Ref VPC
-        - Namespace: aws:ec2:vpc
-          OptionName: Subnets
-          Value: !Join [',', [!Ref PublicSubnet1, !Ref PublicSubnet2]]
-        - Namespace: aws:ec2:vpc
-          OptionName: ELBSubnets
-          Value: !Join [',', [!Ref PublicSubnet1, !Ref PublicSubnet2]]
-        - Namespace: aws:ec2:vpc
-          OptionName: ELBScheme
-          Value: public
-        - Namespace: aws:ec2:vpc
-          OptionName: AssociatePublicIpAddress
-          Value: 'true'
-        - Namespace: aws:elasticbeanstalk:environment
-          OptionName: EnvironmentType
-          Value: LoadBalanced
-        - Namespace: aws:elasticbeanstalk:environment
-          OptionName: LoadBalancerType
-          Value: application
-        - Namespace: aws:elasticbeanstalk:environment
-          OptionName: ServiceRole
-          Value: !GetAtt EBServiceRole.Arn
-        - Namespace: aws:autoscaling:launchconfiguration
-          OptionName: IamInstanceProfile
-          Value: !Ref EBInstanceProfile
-        - Namespace: aws:autoscaling:launchconfiguration
-          OptionName: DisableIMDSv1
-          Value: 'true'
-        - Namespace: aws:autoscaling:launchconfiguration
-          OptionName: RootVolumeType
-          Value: gp3
-        - Namespace: aws:ec2:instances
-          OptionName: InstanceTypes
-          Value: t3.micro
-        - Namespace: aws:autoscaling:asg
-          OptionName: MinSize
-          Value: '1'
-        - Namespace: aws:autoscaling:asg
-          OptionName: MaxSize
-          Value: '2'
-        - Namespace: aws:elasticbeanstalk:healthreporting:system
-          OptionName: SystemType
-          Value: enhanced
-        - Namespace: aws:elasticbeanstalk:managedactions
-          OptionName: ManagedActionsEnabled
-          Value: 'true'
-        - Namespace: aws:elasticbeanstalk:managedactions
-          OptionName: PreferredStartTime
-          Value: 'Sun:02:00'
-        - Namespace: aws:elasticbeanstalk:managedactions:platformupdate
-          OptionName: UpdateLevel
-          Value: minor
       Tags:
-        - Key: Application
-          Value: !Ref ApplicationName
         - Key: DeploymentColor
           Value: green
 
   # ---------------------------------------------------------------------------
-  # CNAME swap traffic router
+  # CNAME swap custom resource
   # ---------------------------------------------------------------------------
-  CnameSwapFunctionRole:
+  CnameSwapRole:
     Type: AWS::IAM::Role
+    Condition: CreateGreen
     Properties:
-      Description: Execution role for the Elastic Beanstalk CNAME swap custom resource.
+      Description: Execution role for the Elastic Beanstalk CNAME swap Lambda function.
       AssumeRolePolicyDocument:
         Version: '2012-10-17'
         Statement:
@@ -49001,242 +49050,218 @@ Resources:
             Principal:
               Service: lambda.amazonaws.com
             Action: sts:AssumeRole
-      ManagedPolicyArns:
-        - !Sub 'arn:${AWS::Partition}:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole'
       Policies:
-        - PolicyName: EBCnameSwap
+        - PolicyName: elasticbeanstalk-cname-swap
           PolicyDocument:
             Version: '2012-10-17'
             Statement:
-              - Sid: SwapEnvironmentCnames
-                Effect: Allow
-                Action:
-                  - elasticbeanstalk:SwapEnvironmentCNAMEs
-                Resource: !Sub 'arn:${AWS::Partition}:elasticbeanstalk:${AWS::Region}:${AWS::AccountId}:environment/${ApplicationName}/*'
-              - Sid: DescribeEnvironments
-                Effect: Allow
+              - Effect: Allow
                 Action:
                   - elasticbeanstalk:DescribeEnvironments
                 Resource: '*'
-              - Sid: SupportingDescribes
-                Effect: Allow
+              - Effect: Allow
                 Action:
-                  - autoscaling:Describe*
-                  - elasticloadbalancing:Describe*
-                  - ec2:Describe*
-                Resource: '*'
-              - Sid: EBManagedStacks
-                Effect: Allow
-                Action:
-                  - cloudformation:DescribeStacks
-                  - cloudformation:DescribeStackResource
-                  - cloudformation:DescribeStackResources
-                Resource: !Sub 'arn:${AWS::Partition}:cloudformation:${AWS::Region}:${AWS::AccountId}:stack/awseb-*'
-      Tags:
-        - Key: Application
-          Value: !Ref ApplicationName
+                  - elasticbeanstalk:SwapEnvironmentCNAMEs
+                Resource: !Sub
+                  - 'arn:${AWS::Partition}:elasticbeanstalk:${AWS::Region}:${AWS::AccountId}:environment/${AppName}/*'
+                  - AppName: !If [CreateNewApplication, !Ref Application, !Ref ExistingApplicationName]
 
   CnameSwapFunction:
     Type: AWS::Lambda::Function
+    Condition: CreateGreen
     Properties:
-      Description: Swaps Elastic Beanstalk environment CNAMEs between the blue and green environments.
+      Description: Swaps Elastic Beanstalk environment CNAMEs between blue and green.
       Runtime: python3.12
       Handler: index.handler
-      Timeout: 300
+      Role: !GetAtt CnameSwapRole.Arn
+      Timeout: 900
       MemorySize: 128
-      Role: !GetAtt CnameSwapFunctionRole.Arn
       Code:
         ZipFile: |
-          import json
+          import logging
           import time
-          import urllib.request
 
           import boto3
+          import cfnresponse
 
+          logger = logging.getLogger()
+          logger.setLevel(logging.INFO)
           eb = boto3.client(""elasticbeanstalk"")
 
 
-          def send(event, context, status, reason="""", data=None, physical_id=None):
-              body = json.dumps({
-                  ""Status"": status,
-                  ""Reason"": (reason or ""See CloudWatch log stream: "" + context.log_stream_name)[:1000],
-                  ""PhysicalResourceId"": physical_id or event.get(""PhysicalResourceId"") or context.log_stream_name,
-                  ""StackId"": event[""StackId""],
-                  ""RequestId"": event[""RequestId""],
-                  ""LogicalResourceId"": event[""LogicalResourceId""],
-                  ""NoEcho"": False,
-                  ""Data"": data or {},
-              }).encode(""utf-8"")
-              req = urllib.request.Request(
-                  event[""ResponseURL""],
-                  data=body,
-                  method=""PUT"",
-                  headers={""Content-Type"": """", ""Content-Length"": str(len(body))},
-              )
-              urllib.request.urlopen(req, timeout=30)
+          def describe(name):
+              envs = eb.describe_environments(
+                  EnvironmentNames=[name], IncludeDeleted=False
+              )[""Environments""]
+              envs = [e for e in envs if e[""Status""] not in (""Terminating"", ""Terminated"")]
+              return envs[0] if envs else None
 
 
-          def describe(names):
-              envs = eb.describe_environments(EnvironmentNames=names, IncludeDeleted=False)[""Environments""]
-              return {e[""EnvironmentName""]: e for e in envs if e[""Status""] not in (""Terminating"", ""Terminated"")}
-
-
-          def wait_ready(names, context):
+          def wait_ready(name, deadline):
               while True:
-                  envs = describe(names)
-                  missing = [n for n in names if n not in envs]
-                  if missing:
-                      raise RuntimeError(""Environment(s) not found: "" + "", "".join(missing))
-                  if all(envs[n][""Status""] == ""Ready"" for n in names):
-                      return envs
-                  if context.get_remaining_time_in_millis() < 30000:
-                      raise TimeoutError(""Timed out waiting for environments to become Ready"")
-                  time.sleep(10)
+                  env = describe(name)
+                  if env is None:
+                      raise RuntimeError(f""Environment {name} does not exist"")
+                  if env[""Status""] == ""Ready"":
+                      return env
+                  if time.time() > deadline:
+                      raise RuntimeError(f""Timed out waiting for {name} to become Ready"")
+                  time.sleep(15)
 
 
-          def traffic_on_green(blue, green, envs):
-              # Elastic Beanstalk derives each CNAME prefix from the environment name.
-              # After a swap, the blue environment holds the green CNAME and the reverse.
-              # Returns None when the state cannot be inferred, for example when an
-              # existing environment uses a custom CNAME prefix.
-              blue_cname = envs[blue].get(""CNAME"", """").lower()
-              green_cname = envs[green].get(""CNAME"", """").lower()
-              b, g = blue.lower(), green.lower()
-              if green_cname.startswith(g) and blue_cname.startswith(b) and not blue_cname.startswith(g):
-                  return False
-              if blue_cname.startswith(g) and green_cname.startswith(b) and not green_cname.startswith(g):
-                  return True
-              return None
+          def swap(blue, green, deadline):
+              wait_ready(blue, deadline)
+              wait_ready(green, deadline)
+              logger.info(""Swapping CNAMEs between %s and %s"", blue, green)
+              eb.swap_environment_cnames(
+                  SourceEnvironmentName=blue, DestinationEnvironmentName=green
+              )
+              time.sleep(10)
+              wait_ready(blue, deadline)
+              wait_ready(green, deadline)
+
+
+          def swap_back_if_present(blue, green, deadline):
+              if describe(blue) is None or describe(green) is None:
+                  logger.warning(""Skipping swap back; %s or %s no longer exists"", blue, green)
+                  return
+              swap(blue, green, deadline)
 
 
           def handler(event, context):
-              print(json.dumps({k: v for k, v in event.items() if k != ""ResponseURL""}))
-              request_type = event[""RequestType""]
+              logger.info(""Request type: %s"", event[""RequestType""])
+              deadline = time.time() + context.get_remaining_time_in_millis() / 1000.0 - 60
               props = event[""ResourceProperties""]
               blue = props[""BlueEnvironmentName""]
               green = props[""GreenEnvironmentName""]
-              physical_id = ""ebswap-%s-%s"" % (blue, green)
+              want_green = props.get(""RouteToGreen"") == ""true""
+              physical_id = event.get(""PhysicalResourceId"") or f""cname-swap-{blue}""
+              request = event[""RequestType""]
               try:
-                  if request_type == ""Delete"":
-                      # Before the green environment is terminated, always route
-                      # traffic back to blue.
-                      envs = describe([blue, green])
-                      if blue not in envs or green not in envs:
-                          send(event, context, ""SUCCESS"", ""Environments absent; nothing to restore."", physical_id=physical_id)
-                          return
-                      want_green = False
-                      previous = props.get(""TargetPhase"") == ""traffic-on-green""
-                  else:
-                      want_green = props.get(""TargetPhase"") == ""traffic-on-green""
-                      if request_type == ""Update"":
-                          previous = (event.get(""OldResourceProperties"") or {}).get(""TargetPhase"") == ""traffic-on-green""
-                      else:
-                          previous = False
-
-                  envs = wait_ready([blue, green], context)
-                  current = traffic_on_green(blue, green, envs)
-                  if current is None:
-                      print(""Could not infer swap state from CNAMEs; using phase history."")
-                      current = previous
-
-                  if current != want_green:
-                      print(""Swapping CNAMEs between %s and %s"" % (blue, green))
-                      eb.swap_environment_cnames(
-                          SourceEnvironmentName=blue,
-                          DestinationEnvironmentName=green,
-                      )
-                      time.sleep(10)
-                      envs = wait_ready([blue, green], context)
-                  else:
-                      print(""Traffic already on the desired environment; no swap needed."")
-
-                  active = green if want_green else blue
-                  send(event, context, ""SUCCESS"", data={
-                      ""ActiveEnvironment"": active,
-                      ""BlueCNAME"": envs[blue].get(""CNAME"", """"),
-                      ""GreenCNAME"": envs[green].get(""CNAME"", """"),
-                  }, physical_id=physical_id)
+                  if request == ""Create"":
+                      if want_green:
+                          swap(blue, green, deadline)
+                  elif request == ""Update"":
+                      old = event.get(""OldResourceProperties"", {})
+                      had_green = old.get(""RouteToGreen"") == ""true""
+                      old_pair = (old.get(""BlueEnvironmentName""), old.get(""GreenEnvironmentName""))
+                      if old_pair != (blue, green):
+                          if had_green:
+                              swap_back_if_present(old_pair[0], old_pair[1], deadline)
+                          if want_green:
+                              swap(blue, green, deadline)
+                      elif had_green != want_green:
+                          swap(blue, green, deadline)
+                  elif request == ""Delete"":
+                      # Return production traffic to blue before green is terminated.
+                      if want_green:
+                          swap_back_if_present(blue, green, deadline)
+                  active = green if (want_green and request != ""Delete"") else blue
+                  cfnresponse.send(event, context, cfnresponse.SUCCESS,
+                                   {""ActiveEnvironment"": active}, physical_id)
               except Exception as exc:
-                  # A failure is reported (also on Delete) so that the green
-                  # environment is never terminated while it still serves
-                  # production traffic.
-                  print(""Error: %s"" % exc)
-                  send(event, context, ""FAILED"", str(exc), physical_id=physical_id)
-      Tags:
-        - Key: Application
-          Value: !Ref ApplicationName
+                  logger.exception(""CNAME swap failed"")
+                  cfnresponse.send(event, context, cfnresponse.FAILED, {}, physical_id,
+                                   reason=str(exc)[:500])
 
-  CnameSwapFunctionLogGroup:
+  CnameSwapLogGroup:
     Type: AWS::Logs::LogGroup
+    Condition: CreateGreen
     Properties:
       LogGroupName: !Sub '/aws/lambda/${CnameSwapFunction}'
       RetentionInDays: 14
-      Tags:
-        - Key: Application
-          Value: !Ref ApplicationName
+
+  CnameSwapLogPolicy:
+    Type: AWS::IAM::RolePolicy
+    Condition: CreateGreen
+    Properties:
+      RoleName: !Ref CnameSwapRole
+      PolicyName: cname-swap-logging
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Action:
+              - logs:CreateLogStream
+              - logs:PutLogEvents
+            Resource: !GetAtt CnameSwapLogGroup.Arn
 
   CnameSwap:
-    Type: Custom::EBCnameSwap
-    Condition: CreateGreenEnvironment
+    Type: AWS::CloudFormation::CustomResource
+    Condition: CreateGreen
     DependsOn:
-      - GreenEnvironment
-      - CnameSwapFunctionLogGroup
+      - CnameSwapLogGroup
+      - CnameSwapLogPolicy
     Properties:
       ServiceToken: !GetAtt CnameSwapFunction.Arn
-      ServiceTimeout: 360
-      BlueEnvironmentName: !Ref BlueEnvironmentName
-      GreenEnvironmentName: !Sub '${BlueEnvironmentName}-green'
-      TargetPhase: !Ref DeploymentPhase
-      # Ordering only. When the blue environment is created by this stack, this
-      # property makes the swap wait for it (and lets the swap be removed first).
-      # It is omitted when an existing blue environment is referenced.
-      BlueEnvironmentDependency: !If [CreateNewResources, !Ref BlueEnvironment, !Ref 'AWS::NoValue']
+      ServiceTimeout: 900
+      BlueEnvironmentName: !If [CreateNewBlueEnvironment, !Ref BlueEnvironment, !Ref ExistingBlueEnvironmentName]
+      GreenEnvironmentName: !Ref GreenEnvironment
+      RouteToGreen: !If [RouteToGreen, 'true', 'false']
 
 Outputs:
   ApplicationName:
-    Description: Elastic Beanstalk application name.
-    Value: !Ref ApplicationName
+    Description: Effective Elastic Beanstalk application name.
+    Value: !If [CreateNewApplication, !Ref Application, !Ref ExistingApplicationName]
+
+  ApplicationVersionLabel:
+    Description: Application version deployed to the environments.
+    Value: !Ref ApplicationVersion
+
+  SourceBundleLocation:
+    Description: S3 location of the deployed source bundle (verify the key exists in this region).
+    Value: !Sub
+      - 's3://${Bucket}/${SourceBundleKey}'
+      - Bucket: !If
+          - UseDefaultBucket
+          - !Sub '${SourceBundleBucket}-${AWS::Region}'
+          - !Ref SourceBundleBucket
+
+  SolutionStackName:
+    Description: Solution stack used by the shared configuration template.
+    Value: !FindInMap [SolutionStacks, NodeJS, Name]
+
+  ConfigurationTemplateName:
+    Description: Shared configuration template used by blue and green.
+    Value: !Ref ConfigurationTemplate
 
   BlueEnvironmentName:
-    Description: Blue (production) environment name.
-    Value: !Ref BlueEnvironmentName
+    Description: Effective blue environment name.
+    Value: !If [CreateNewBlueEnvironment, !Ref BlueEnvironment, !Ref ExistingBlueEnvironmentName]
 
-  BlueEnvironmentURL:
-    Condition: CreateNewResources
-    Description: Endpoint URL of the blue environment.
+  BlueEnvironmentEndpointURL:
+    Condition: CreateNewBlueEnvironment
+    Description: Load balancer endpoint of the blue environment.
     Value: !GetAtt BlueEnvironment.EndpointURL
 
   GreenEnvironmentName:
-    Condition: CreateGreenEnvironment
-    Description: Temporary green environment name.
+    Condition: CreateGreen
+    Description: Name of the temporary green environment.
     Value: !Ref GreenEnvironment
 
-  GreenEnvironmentURL:
-    Condition: CreateGreenEnvironment
-    Description: Endpoint URL of the green environment.
+  GreenEnvironmentEndpointURL:
+    Condition: CreateGreen
+    Description: Load balancer endpoint of the green environment.
     Value: !GetAtt GreenEnvironment.EndpointURL
 
-  DeploymentPhase:
-    Description: Active blue/green deployment phase.
-    Value: !Ref DeploymentPhase
-
-  ActiveTrafficEnvironment:
-    Description: Environment that currently holds the production CNAME.
+  ActiveEnvironment:
+    Description: Environment currently holding the production CNAME.
     Value: !If
-      - SwapToGreen
-      - !Sub '${BlueEnvironmentName}-green'
-      - !Ref BlueEnvironmentName
+      - RouteToGreen
+      - !GetAtt CnameSwap.ActiveEnvironment
+      - !If [CreateNewBlueEnvironment, !Ref BlueEnvironment, !Ref ExistingBlueEnvironmentName]
 
-  SourceBundleBucketName:
-    Description: Resolved S3 bucket that holds the application source bundle.
-    Value: !If
-      - UseDefaultBucket
-      - !Sub '${SourceBundleBucket}-${AWS::Region}'
-      - !Ref SourceBundleBucket
+  VpcId:
+    Description: VPC hosting the environments.
+    Value: !Ref Vpc
 
-  VPCId:
-    Description: VPC created for the Elastic Beanstalk environments.
-    Value: !Ref VPC"
+  PrivateSubnetIds:
+    Description: Private subnets for environment instances.
+    Value: !Join [',', [!Ref PrivateSubnet1, !Ref PrivateSubnet2]]
+
+  PublicSubnetIds:
+    Description: Public subnets for environment load balancers.
+    Value: !Join [',', [!Ref PublicSubnet1, !Ref PublicSubnet2]]"
 175,20261009_132744_53f22b3e,cfn_templates/aws-samples__aws-service-catalog-reference-architectures/blog_content/securing-third-party-data-and-ml-apps/portfolio.yaml,"AWSTemplateFormatVersion: '2010-09-09'
 Description: >-
   Self-contained AWS Service Catalog environment for a machine learning workshop

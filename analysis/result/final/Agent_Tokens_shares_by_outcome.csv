@@ -1,6 +1,6 @@
 lang,model,passed,planner_token_share,engineer_token_share,retriever_token_share,remediator_token_share,planner_calls_per_run,engineer_calls_per_run,retriever_calls_per_run,remediator_calls_per_run,runs
-CloudFormation,Claude-Opus-5.5,False,2.7,73.1,4.1,20.1,1.0,15.0,10.5,14.0,4.0
-CloudFormation,Claude-Opus-5.5,True,22.4,68.8,0.7,8.1,1.0,1.55,0.32,0.55,246.0
+CloudFormation,Claude-Opus-5.5,False,5.2,67.6,3.2,23.9,1.0,15.0,7.5,14.0,2.0
+CloudFormation,Claude-Opus-5.5,True,22.4,68.8,0.7,8.1,1.0,1.55,0.32,0.55,248.0
 CloudFormation,DeepSeek-V4-Flash,False,0.2,47.3,4.7,47.7,1.0,15.0,10.67,14.0,3.0
 CloudFormation,DeepSeek-V4-Flash,True,3.1,39.1,13.0,44.7,1.0,3.71,2.36,2.71,247.0
 CloudFormation,GLM-5.3-Flash,False,0.5,39.6,10.1,49.8,1.0,15.0,13.2,14.0,15.0

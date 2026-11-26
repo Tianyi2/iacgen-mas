@@ -1,4 +1,4 @@
 other,rows,agent_pass,other_pass,both,only_agent,only_other,neither,p,p_holm
 IaCGen-MAS,250,223,246,223,0,23,4,0.0,0.0
 OpenCode + Validator,250,223,242,218,5,24,3,0.0005,0.0005
-Zero-shot,250,223,111,104,119,7,20,0.0,0.0
+Zero-shot,250,223,113,106,117,7,20,0.0,0.0

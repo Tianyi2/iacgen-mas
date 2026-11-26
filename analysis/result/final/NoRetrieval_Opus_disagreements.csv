@@ -1,9 +1,7 @@
 model,row_number,difficulty,passes_with
-Claude-Opus-5.5,1,1,Without Retriever
 Claude-Opus-5.5,34,1,IaCGen-MAS
 Claude-Opus-5.5,77,3,IaCGen-MAS
 Claude-Opus-5.5,163,5,IaCGen-MAS
-Claude-Opus-5.5,174,5,Without Retriever
 Claude-Opus-5.5,230,3,IaCGen-MAS
 DeepSeek-V4-Flash,20,1,IaCGen-MAS
 DeepSeek-V4-Flash,26,1,IaCGen-MAS
