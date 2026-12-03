@@ -15,8 +15,8 @@ CFN,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,90.0,72.0,70.0,74.0,72.0
 CFN,IaCGen,DeepSeek-V4-Flash,90.0,76.0,72.0,68.0,70.0
 CFN,IaCGen + gate,DeepSeek-V4-Flash,94.0,82.0,70.0,70.0,68.0
 TF,IaCGen-MAS,DeepSeek-V4-Flash,94.0,88.0,92.0,80.0,60.0
-TF,IaCGen-MAS,GLM-5.3-Flash,88.0,86.0,84.0,76.0,66.0
-TF,IaCGen-MAS,Gemini-3.8-Flash,96.0,94.0,96.0,90.0,88.0
+TF,IaCGen-MAS,GLM-5.3-Flash,88.0,86.0,84.0,76.0,64.0
+TF,IaCGen-MAS,Gemini-3.8-Flash,96.0,92.0,96.0,88.0,84.0
 TF,IaCGen-MAS,Claude-Opus-5.5,94.0,96.0,94.0,80.0,80.0
 TF,Zero-shot,DeepSeek-V4-Flash,96.0,86.0,78.0,70.0,60.0
 TF,Zero-shot,GLM-5.3-Flash,88.0,68.0,68.0,50.0,26.0

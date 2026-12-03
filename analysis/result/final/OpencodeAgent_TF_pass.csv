@@ -1,5 +1,5 @@
 system,rows,passed,pass_rate,ci_lo,ci_hi,valid_rows,pass_rate_valid
 IaCGen-MAS,250,246,0.984,0.9596,0.9938,250,0.984
 OpenCode + Validator,250,242,0.968,0.9381,0.9837,246,0.9837
-OpenCode (AWS CLI),250,223,0.892,0.8474,0.9247,249,0.8956
+OpenCode (AWS CLI),250,227,0.908,0.8657,0.9379,249,0.9116
 Zero-shot,250,113,0.452,0.3915,0.514,246,0.4593

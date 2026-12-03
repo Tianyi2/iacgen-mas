@@ -56,7 +56,7 @@ The pipelines read the cloned source repositories and external datasets, which a
 
 | Script | Output |
 |---|---|
-| `finalize_results.py`, `aggregate_benchmark_run_data.py` | Merge raw benchmark runs into `../results/<experiment>/` and label each attempt's validity. `superseded_runs.csv` and `tainted_runs.csv` list the attempts excluded by hand. |
+| `finalize_results.py`, `aggregate_benchmark_run_data.py` | Merge raw benchmark runs into `../results/<experiment>/` and label each attempt's validity. `superseded_runs.csv` and `tainted_runs.csv` list the attempts excluded by hand, and `rescored_escape_runs.csv` the OpenCode (AWS CLI) runs scored from their own report after `../scripts/reaudit_agent_escapes.py` cleared their escape flag. |
 | `coverage_audit.py`, `tf_coverage_audit.py` | `result/final/Coverage_<experiment>.csv` |
 | `trivy_audit.py`, `trivy_audit_cached.py` | `result/final/Trivy_<experiment>.csv` |
 | `ablation_intent_audit.py` | `ablation_selection/intent_results/<condition>.csv`, or with `--scope all` the intent scores of every row, `result/final/Intent_<experiment>.csv` |

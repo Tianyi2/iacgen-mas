@@ -13,9 +13,9 @@ CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,250,146,35,33,0.27
 CFN,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,250,153,24,26,0.3
 TF,IaCGen-MAS,DeepSeek-V4-Flash,247,151,13,44,0.24
 TF,Zero-shot,DeepSeek-V4-Flash,210,130,6,44,0.12
-TF,IaCGen-MAS,GLM-5.3-Flash,243,141,17,36,0.18
+TF,IaCGen-MAS,GLM-5.3-Flash,243,140,18,37,0.16
 TF,Zero-shot,GLM-5.3-Flash,170,100,4,35,0.24
-TF,IaCGen-MAS,Gemini-3.8-Flash,249,156,6,41,0.12
+TF,IaCGen-MAS,Gemini-3.8-Flash,249,155,6,41,0.18
 TF,Zero-shot,Gemini-3.8-Flash,210,135,5,40,0.06
 TF,IaCGen-MAS,Claude-Opus-5.5,247,154,11,42,0.11
 TF,Zero-shot,Claude-Opus-5.5,228,145,7,49,-0.01

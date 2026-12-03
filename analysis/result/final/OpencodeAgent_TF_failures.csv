@@ -1,11 +1,11 @@
 group,category,rows,row_numbers
-deployment environment,account or service restriction,2,"179, 363"
+deployment environment,account or service restriction,3,"172, 179, 363"
 deployment environment,name already in use,3,"204, 229, 350"
 deployment error,deployment wait timed out,2,"166, 184"
 deployment error,other deployment error,3,"50, 84, 338"
 harness,session timeout,1,249
-harness,workspace escape,7,"53, 149, 172, 217, 231, 343, 344"
+harness,workspace escape,1,343
 scoring rule the agent's test skipped,no resources created,1,351
-scoring rule the agent's test skipped,variable without default,3,"85, 160, 201"
+scoring rule the agent's test skipped,variable without default,4,"53, 85, 160, 201"
 static check,security,4,"127, 144, 241, 369"
 static check,syntax,1,326

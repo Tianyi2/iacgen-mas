@@ -4,13 +4,13 @@
  "expected": 250,
  "rows_with_attempt": 250,
  "valid": 249,
- "valid_pass": 223,
- "valid_fail": 26,
+ "valid_pass": 227,
+ "valid_fail": 22,
  "invalid": 1,
  "missing": 0,
  "fulfilled": false,
- "pass_rate_over_valid": 0.8956,
- "pass_rate_over_expected": 0.892,
+ "pass_rate_over_valid": 0.9116,
+ "pass_rate_over_expected": 0.908,
  "invalid_rows": {
   "249": "harness timeout"
  },

@@ -1,41 +1,41 @@
 lang,row_number,check,kind,quote,models_failing
 CFN,241,fn_runtime,attr,Python 3.14 AWS Serverless Application Model Lambda function,4
 TF,359,sse_aes256,any_of,default server-side encryption using S3-managed keys (AES256),4
-CFN,84,lambda_python311,attr,a Python 3.11 Lambda function,4
+TF,204,readtags_policy,any_of,"describing EC2 instances (""ResinStackReadTags"", permitting ""ec2:DescribeInstances"")",4
 CFN,39,runtime,attr,using Python 3.11 runtime,4
+CFN,84,lambda_python311,attr,a Python 3.11 Lambda function,4
 TF,127,sg_egress_all,any_of,an egress rule allowing all traffic across all protocols to 0.0.0.0/0,3
-CFN,142,distribution_org_share,attr,sharing them with a specified AWS Organization ID,3
-CFN,99,all_accounts,any_of,makes the AMI available to all AWS accounts,3
 CFN,97,topic_not_provisioned,attr,"an identifier passed in, not something the template provisions",3
 CFN,97,topic_arn_from_input,any_of,taking the SNS topic ARN as a required input configuration value,3
-TF,163,web_public_ip,any_of,web subnets mapping public IPs on launch,3
 CFN,75,fn_runtime,attr,Python 3.13 Lambda function,3
 CFN,40,runtime,attr,running Node.js 24.x,3
-TF,363,sse_aes256,any_of,default server-side encryption using S3-managed keys (AES256),3
-CFN,150,action_tgw_disrupt,attr,disrupting transit gateway and route table connectivity,3
-TF,127,public_subnet_autoip,exists,auto-assigning public IP subnets,3
+TF,163,web_public_ip,any_of,web subnets mapping public IPs on launch,3
+CFN,47,account_association,ref,associates the current AWS account as a primary monitoring account,3
 CFN,47,association_monitor_type,attr,as a primary monitoring account,3
-CFN,150,targets_resource_types,all_of,"target transit gateways, subnets, S3 buckets, and DynamoDB global tables",3
+CFN,142,distribution_org_share,attr,sharing them with a specified AWS Organization ID,3
+TF,127,public_subnet_autoip,exists,auto-assigning public IP subnets,3
 CFN,150,action_route_table_disrupt,attr,disrupting transit gateway and route table connectivity,3
 CFN,50,ec2vpc_stack,exists,launch constraint roles for EC2-VPC,3
 CFN,50,emr_stack,exists,EMR,3
 CFN,50,enduser_stack,exists,an end-user IAM stack,3
 CFN,50,nested_stacks,exists,using nested stacks,3
 CFN,50,rds_stack,exists,RDS,3
-CFN,47,account_association,ref,associates the current AWS account as a primary monitoring account,3
-CFN,238,aud,attr,"when the audience matches identity pool ""us-east-1:7792bdd9-773b-4af4-a7a8-035a45723fac""",3
+CFN,150,targets_resource_types,all_of,"target transit gateways, subnets, S3 buckets, and DynamoDB global tables",3
+CFN,50,s3_stack,exists,and S3 product templates,3
+CFN,99,all_accounts,any_of,makes the AMI available to all AWS accounts,3
+TF,363,sse_aes256,any_of,default server-side encryption using S3-managed keys (AES256),3
+CFN,74,acm_validation_feeds,any_of,an ACM certificate validation CNAME for the feeds subdomain,3
 TF,185,private_acl_allow_inbound,any_of,dedicated ACLs with default allow-all inbound and outbound rules,3
-TF,311,mrap_spans_both_buckets,all_of,spanning both buckets,3
 TF,344,cond_iss,any_of,"with issuer and audience (""sts.amazonaws.com"") conditions plus a subject condition",3
 TF,342,att5_r2,any_of,"attach ""test-policy3"" to both roles through a single named policy attachment called ""test-",3
 TF,342,att5_r1,any_of,"attach ""test-policy3"" to both roles through a single named policy attachment called ""test-",3
 TF,342,att5_p3,ref,"attach ""test-policy3"" to both roles through a single named policy attachment called ""test-",3
 TF,342,att5_exists,exists,"attach ""test-policy3"" to both roles through a single named policy attachment called ""test-",3
-CFN,74,acm_validation_feeds,any_of,an ACM certificate validation CNAME for the feeds subdomain,3
 TF,311,secondary_bucket_named,exists,"bucket names taken from variables defaulting to ""example1"" and ""example2"" and suffixed wit",3
 TF,311,replication_configured,any_of,Configure replication from the primary bucket to the secondary bucket,3
-TF,185,private_acl_allow_outbound,any_of,dedicated ACLs with default allow-all inbound and outbound rules,3
 TF,311,primary_bucket_named,exists,"bucket names taken from variables defaulting to ""example1"" and ""example2"" and suffixed wit",3
+TF,311,mrap_spans_both_buckets,all_of,spanning both buckets,3
+CFN,150,action_tgw_disrupt,attr,disrupting transit gateway and route table connectivity,3
 CFN,159,alias_aaaa,any_of,alias records (A and AAAA) pointing to the respective CloudFront distributions,3
 CFN,159,alias_a,any_of,alias records (A and AAAA) pointing to the respective CloudFront distributions,3
-CFN,159,acm_validation,any_of,all necessary ACM DNS validation CNAME records,3
+CFN,209,user_password_from_secret,attr,console login password dynamically resolve directly from the username and password keys,3

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from dataclasses import dataclass
 
 
@@ -98,24 +99,70 @@ def is_inside(path: str, workspace: str) -> bool:
     return resolved == root or resolved.startswith(root + os.sep)
 
 
-def workspace_escapes(calls: list[ToolCall], workspace: str) -> list[ToolCall]:
-    return [c for c in calls if c.ok and any(not is_inside(p, workspace) for p in c.paths)]
+def _allowed(path: str, workspace: str, allowed: tuple[str, ...] = ()) -> bool:
+    return is_inside(path, workspace) or any(
+        os.path.isabs(path) and is_inside(path, root) for root in allowed
+    )
 
 
-def describe(calls: list[ToolCall], workspace: str) -> list[str]:
+def workspace_escapes(
+    calls: list[ToolCall], workspace: str, allowed: tuple[str, ...] = ()
+) -> list[ToolCall]:
+    return [c for c in calls if c.ok and any(not _allowed(p, workspace, allowed) for p in c.paths)]
+
+
+def describe(calls: list[ToolCall], workspace: str, allowed: tuple[str, ...] = ()) -> list[str]:
     return [
-        f"{c.tool}:{p}" for c in calls for p in c.paths if not is_inside(p, workspace)
+        f"{c.tool}:{p}" for c in calls for p in c.paths if not _allowed(p, workspace, allowed)
     ]
+
+
+CODE_HOSTS = ("github.com", "githubusercontent.com", "gitlab.com", "bitbucket.org")
+_REPO_RE = re.compile(
+    r"(?:github\.com|githubusercontent\.com|gitlab\.com|bitbucket\.org)[/:]"
+    r"([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+?)(?:\.git)?(?=[/?#\"'\s)]|$)"
+)
+_SEGMENT_RE = re.compile(r"\n|;|&&|\|\||\|")
+_PREFIX_RE = re.compile(r"^(?:timeout\s+\S+\s+|env\s+|\w+=\S*\s+)*")
+
+
+def named_repos(text: str) -> set[str]:
+    return {m.lower() for m in _REPO_RE.findall(text or "")}
+
+
+def _code_host_use(segment: str, hosts: tuple[str, ...], allowed_repos: set[str]) -> list[str]:
+    found = [h for h in hosts if h in segment]
+    if not found:
+        return []
+    head = _PREFIX_RE.sub("", segment.strip())
+    if head.startswith("aws "):
+        return []
+    if re.match(r"git\s+ls-remote\b", head):
+        return []
+    repos = {r.lower() for r in _REPO_RE.findall(segment)}
+    if repos and repos <= allowed_repos:
+        return []
+    return found
 
 
 def shell_commands(calls: list[ToolCall]) -> list[ToolCall]:
     return [c for c in calls if c.command and c.tool.lower() == "bash" and c.ok]
 
 
-def forbidden_commands(calls: list[ToolCall], needles: list[str]) -> list[str]:
+def forbidden_commands(
+    calls: list[ToolCall],
+    needles: list[str],
+    hosts: tuple[str, ...] = (),
+    allowed_repos: set[str] | None = None,
+) -> list[str]:
+    allowed_repos = allowed_repos or set()
     hits = []
     for c in shell_commands(calls):
         found = [n for n in needles if n and n in c.command]
+        found += sorted({
+            h for seg in _SEGMENT_RE.split(c.command)
+            for h in _code_host_use(seg, hosts, allowed_repos)
+        })
         if found:
             hits.append(f"bash:{c.command[:160]} (mentions {', '.join(found)})")
             continue

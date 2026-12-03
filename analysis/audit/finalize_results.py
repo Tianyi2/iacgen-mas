@@ -177,6 +177,17 @@ def _load_superseded() -> dict:
 SUPERSEDED = _load_superseded()
 
 
+def _load_rescored() -> dict:
+    path = os.path.join(ROOT, "analysis", "audit", "rescored_escape_runs.csv")
+    if not os.path.exists(path):
+        return {}
+    t = pd.read_csv(path)
+    return dict(zip(t.run_id.astype(str), t.final_passed.astype(bool)))
+
+
+RESCORED = _load_rescored()
+
+
 def classify(row) -> tuple[str, str]:
     status = _txt(row.get("status"))
     if _txt(row.get("run_id")) in SUPERSEDED:
@@ -233,6 +244,13 @@ def load_attempts(exp) -> pd.DataFrame:
         _m = {"true": True, "1": True, "1.0": True, "false": False, "0": False, "0.0": False}
         a["final_validation_passed"] = a["final_validation_passed"].map(
             lambda v: _m.get(str(v).strip().lower(), float("nan")) if not (isinstance(v, float) and pd.isna(v)) else float("nan"))
+    if RESCORED and "run_id" in a:
+        hit = a["run_id"].astype(str).isin(RESCORED)
+        if hit.any():
+            a["final_validation_passed"] = a["final_validation_passed"].astype(object)
+            a.loc[hit, "final_validation_passed"] = a.loc[hit, "run_id"].astype(str).map(RESCORED)
+            a.loc[hit, "status"] = "ok"
+            a.loc[hit, "error_message"] = "workspace_escape cleared by scripts/reaudit_agent_escapes.py"
     has_id = a["run_id"].notna()
     a = pd.concat([a[has_id].drop_duplicates("run_id", keep="last"), a[~has_id]], ignore_index=True)
     return a

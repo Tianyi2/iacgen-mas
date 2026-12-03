@@ -16,18 +16,18 @@ CFN,Resource configuration rejected by the provider,0.7,1.45
 CFN,Template creates no resources,-0.22,
 CFN,YAML formatting (yamllint),0.97,20.0
 TF,Access control and public access,0.62,10.0
-TF,Encryption missing or weak,0.82,3.71
-TF,IAM and permission errors,-0.58,0.89
-TF,Invalid property or argument,0.97,3.29
-TF,Invalid reference or dependency,0.9,6.6
-TF,Invalid value or type,0.9,11.67
+TF,Encryption missing or weak,0.82,3.86
+TF,IAM and permission errors,0.22,1.29
+TF,Invalid property or argument,1.0,3.06
+TF,Invalid reference or dependency,0.97,7.0
+TF,Invalid value or type,0.9,8.75
 TF,Logging and monitoring,0.71,
-TF,Malformed template,0.97,8.33
-TF,Missing provider configuration,0.4,1.36
-TF,Missing required property,1.0,7.0
+TF,Malformed template,0.9,6.5
+TF,Missing provider configuration,1.0,2.19
+TF,Missing required property,1.0,7.33
 TF,Missing value,0.79,7.0
-TF,Network exposure,0.5,1.93
+TF,Network exposure,0.5,2.0
 TF,No actionable message,1.0,9.0
-TF,Referenced resource or service not available,1.0,10.0
-TF,Resource configuration rejected by the provider,0.62,4.23
+TF,Referenced resource or service not available,0.97,20.0
+TF,Resource configuration rejected by the provider,0.5,4.23
 TF,Template creates no resources,0.45,
