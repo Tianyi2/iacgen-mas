@@ -3,6 +3,6 @@ IaCGen + gate,250,2.12,1.47,86.01,83.15
 IaCGen,250,1.74,1.54,85.38,87.12
 IaCGen-MAS without Retriever,250,2.92,1.35,86.51,79.48
 IaCGen-MAS,250,2.42,1.42,86.02,81.34
-OpenCode + Validator,250,2.13,1.46,86.34,84.69
+OpenCode + Validator,250,2.36,1.34,87.16,83.43
 OpenCode (AWS CLI),250,2.22,1.38,88.11,84.22
 Zero-shot,250,1.48,1.82,83.11,84.65

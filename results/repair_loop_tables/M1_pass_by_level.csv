@@ -47,12 +47,12 @@ CFN,IaCGen-MAS,Claude-Opus-5.5,2,50,50,100.0,92.9,100.0
 CFN,IaCGen-MAS,Claude-Opus-5.5,3,50,49,98.0,89.5,99.6
 CFN,IaCGen-MAS,Claude-Opus-5.5,4,50,50,100.0,92.9,100.0
 CFN,IaCGen-MAS,Claude-Opus-5.5,5,50,50,100.0,92.9,100.0
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,all,250,227,90.8,86.6,93.8
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,all,250,236,94.4,90.8,96.6
 CFN,OpenCode + Validator,DeepSeek-V4-Flash,1,50,48,96.0,86.5,98.9
 CFN,OpenCode + Validator,DeepSeek-V4-Flash,2,50,47,94.0,83.8,97.9
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,3,50,49,98.0,89.5,99.6
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,4,50,40,80.0,67.0,88.8
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,5,50,43,86.0,73.8,93.0
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,3,50,47,94.0,83.8,97.9
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,4,50,45,90.0,78.6,95.7
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,5,50,49,98.0,89.5,99.6
 CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,all,250,215,86.0,81.2,89.8
 CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,1,50,46,92.0,81.2,96.8
 CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,2,50,46,92.0,81.2,96.8

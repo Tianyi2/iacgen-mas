@@ -15,6 +15,6 @@ CFN_RealAWS_OneShot_Gemini38F,Zero-shot,CFN,google/gemini-3.8-flash,0.75,3.75,25
 TF_RealAWS_OneShot_Gemini38F,Zero-shot,TF,google/gemini-3.8-flash,0.75,3.75,250,96,38.4,1.0,0.4,2.6,0.0099,2.47,0.0258,
 CFN_RealAWS_ZeroShot_Opus55,Zero-shot,CFN,anthropic/claude-opus-5.5,4.0,20.0,250,159,63.6,1.0,0.6,4.9,0.1011,25.29,0.159,prompt tokens estimated (measured mean 2): 601 tokens = mean of the other three zero-shot runs
 TF_RealAWS_ZeroShot_Opus55,Zero-shot,TF,anthropic/claude-opus-5.5,4.0,20.0,250,180,72.0,1.0,0.4,3.7,0.0752,18.81,0.1045,prompt tokens estimated (measured mean 2): 412 tokens = mean of the other three zero-shot runs
-CFN_RealAWS_OpenCode_DSV4F,OpenCode+Validator,CFN,deepseek/deepseek-v4-flash,0.0121,1.28,250,227,90.8,13.5,34.1,13.7,0.018,4.5,0.0198,prompt = OpenCode input tokens; completion = output + reasoning tokens
+CFN_RealAWS_OpenCode_DSV4F,OpenCode+Validator,CFN,deepseek/deepseek-v4-flash,0.0121,1.28,250,236,94.4,14.3,18.0,15.0,0.0194,4.86,0.0206,prompt = OpenCode input tokens; completion = output + reasoning tokens
 TF_RealAWS_OpenCode_DSV4F,OpenCode+Validator,TF,deepseek/deepseek-v4-flash,0.0121,1.28,250,242,96.8,11.0,20.6,15.7,0.0203,5.09,0.021,prompt = OpenCode input tokens; completion = output + reasoning tokens
 CFN_DPIaCEval_o3mini_DeployOnly,IaCGen-MAS (DPIaC-Eval),CFN,openai/o3-mini,1.1,4.4,153,138,90.2,11.7,105.7,18.4,0.197,30.14,0.2184,

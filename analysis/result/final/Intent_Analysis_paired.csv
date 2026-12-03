@@ -3,7 +3,7 @@ strict,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (DeepSeek-V4-Flash),Zero-shot (Dee
 strict,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (GLM-5.3-Flash),Zero-shot (GLM-5.3-Flash),250,183,163,46,26,0.02446090732832437
 strict,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (Gemini-3.8-Flash),Zero-shot (Gemini-3.8-Flash),250,211,217,20,26,0.4613911821367651
 strict,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (Claude-Opus-5.5),Zero-shot (Claude-Opus-5.5),250,225,237,6,18,0.022655844688415527
-strict,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,193,213,15,35,0.006600447966810918
+strict,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,193,203,26,36,0.25285439418811073
 strict,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,193,198,27,32,0.6029232012571504
 strict,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen-MAS without Retriever (DeepSeek-V4-Flash),250,193,171,39,17,0.004561532746408219
 strict,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),"IaCGen-MAS, all-severity gate (DeepSeek-V4-Flash)",250,193,189,31,27,0.6940040940761318
@@ -23,7 +23,7 @@ joint,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (DeepSeek-V4-Flash),Zero-shot (Deep
 joint,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (GLM-5.3-Flash),Zero-shot (GLM-5.3-Flash),250,176,61,123,8,1.3576781839928254e-27
 joint,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (Gemini-3.8-Flash),Zero-shot (Gemini-3.8-Flash),250,211,119,102,10,2.411372847954166e-20
 joint,IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (Claude-Opus-5.5),Zero-shot (Claude-Opus-5.5),250,224,155,77,8,2.7675726722352094e-15
-joint,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,191,203,20,32,0.12634707581392135
+joint,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,191,199,26,34,0.36629400670329104
 joint,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,191,173,45,27,0.04437092000802569
 joint,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen-MAS without Retriever (DeepSeek-V4-Flash),250,191,167,40,16,0.001841554788492544
 joint,Same model,CFN,IaCGen-MAS (DeepSeek-V4-Flash),"IaCGen-MAS, all-severity gate (DeepSeek-V4-Flash)",250,191,181,35,25,0.2450608330229457

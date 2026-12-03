@@ -7,7 +7,7 @@ CFN,IaCGen-MAS,Gemini-3.8-Flash,250,151,17,41,0.21
 CFN,Zero-shot,Gemini-3.8-Flash,246,147,9,43,0.23
 CFN,IaCGen-MAS,Claude-Opus-5.5,250,167,16,37,0.06
 CFN,Zero-shot,Claude-Opus-5.5,250,169,6,39,0.13
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,250,148,18,43,0.15
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,250,147,18,36,0.23
 CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,250,156,20,34,0.26
 CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,250,146,35,33,0.27
 CFN,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,250,153,24,26,0.3

@@ -3,6 +3,6 @@ IaCGen + gate,6,4,5,11,8
 IaCGen,12,6,14,20,17
 IaCGen-MAS without Retriever,5,3,1,5,2
 IaCGen-MAS,2,0,0,0,1
-OpenCode + Validator,2,3,1,10,7
+OpenCode + Validator,2,3,3,5,1
 OpenCode (AWS CLI),4,4,9,8,10
 Zero-shot,23,22,32,39,37

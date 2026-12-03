@@ -3,26 +3,26 @@ IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (DeepSeek-V4-Flash),Zero-shot (DeepSeek-V
 IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (GLM-5.3-Flash),Zero-shot (GLM-5.3-Flash),250,235,68,169,2,66.8,60.2,72.3,67.8,9.82708764783148e-48,2.555042788436185e-46
 IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (Gemini-3.8-Flash),Zero-shot (Gemini-3.8-Flash),250,248,126,122,0,48.8,42.5,54.9,245.0,3.76158192263132e-37,8.275480229788904e-36
 IaCGen-MAS vs zero-shot,CFN,IaCGen-MAS (Claude-Opus-5.5),Zero-shot (Claude-Opus-5.5),250,248,159,89,0,35.6,29.8,41.7,179.0,3.2311742677852644e-27,6.785465962349055e-26
-Coding agents,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,247,227,21,1,8.0,4.7,12.1,14.33,1.0967254638671875e-05,0.00015354156494140625
+Coding agents,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,247,236,12,1,4.4,1.7,7.8,8.33,0.00341796875,0.02734375
 Coding agents,CFN,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,247,215,33,1,12.8,8.7,17.6,22.33,4.0745362639427185e-09,6.926711648702621e-08
-Coding agents,CFN,OpenCode + Validator (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,227,215,28,16,4.8,-0.4,10.1,1.73,0.09614175442061423,0.46142578125
-Variants,CFN,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen-MAS without Retriever (DeepSeek-V4-Flash),250,247,234,14,1,5.2,2.4,8.8,9.67,0.0009765625,0.009765625
-Variants,CFN,IaCGen-MAS (DeepSeek-V4-Flash),"IaCGen-MAS, all-severity gate (DeepSeek-V4-Flash)",250,247,236,13,2,4.4,1.4,8.0,5.4,0.00738525390625,0.05169677734375
+Coding agents,CFN,OpenCode + Validator (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,236,215,28,7,8.4,3.9,13.2,3.8,0.0005082604475319386,0.005590864922851324
+Variants,CFN,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen-MAS without Retriever (DeepSeek-V4-Flash),250,247,234,14,1,5.2,2.4,8.8,9.67,0.0009765625,0.0087890625
+Variants,CFN,IaCGen-MAS (DeepSeek-V4-Flash),"IaCGen-MAS, all-severity gate (DeepSeek-V4-Flash)",250,247,236,13,2,4.4,1.4,8.0,5.4,0.00738525390625,0.03692626953125
 IaCGen-MAS vs zero-shot,TF,IaCGen-MAS (DeepSeek-V4-Flash),Zero-shot (DeepSeek-V4-Flash),250,246,113,133,0,53.2,46.8,59.2,267.0,1.8367099231598242e-40,4.224432823267596e-39
 IaCGen-MAS vs zero-shot,TF,IaCGen-MAS (GLM-5.3-Flash),Zero-shot (GLM-5.3-Flash),250,246,74,172,0,68.8,62.6,74.1,345.0,3.3409558876152446e-52,9.02058089656116e-51
 IaCGen-MAS vs zero-shot,TF,IaCGen-MAS (Gemini-3.8-Flash),Zero-shot (Gemini-3.8-Flash),250,249,96,153,0,61.2,54.9,67.0,307.0,1.7516230804060213e-46,4.3790577010150533e-45
 IaCGen-MAS vs zero-shot,TF,IaCGen-MAS (Claude-Opus-5.5),Zero-shot (Claude-Opus-5.5),250,250,180,70,0,28.0,22.6,33.9,141.0,1.6940658945086007e-21,3.3881317890172014e-20
-Coding agents,TF,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,246,242,5,1,1.6,-0.5,4.2,3.67,0.21875,0.46142578125
+Coding agents,TF,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode + Validator (DeepSeek-V4-Flash),250,246,242,5,1,1.6,-0.5,4.2,3.67,0.21875,0.4375
 Coding agents,TF,IaCGen-MAS (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,246,227,19,0,7.6,4.6,11.5,39.0,3.814697265625e-06,5.7220458984375e-05
-Coding agents,TF,OpenCode + Validator (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,242,227,20,5,6.0,2.2,10.2,3.73,0.004077315330505371,0.03669583797454834
-Variants,TF,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen-MAS without Retriever (DeepSeek-V4-Flash),250,246,241,8,3,2.0,-0.8,5.1,2.43,0.2265625,0.46142578125
-Variants,TF,IaCGen-MAS (DeepSeek-V4-Flash),"IaCGen-MAS, all-severity gate (DeepSeek-V4-Flash)",250,246,239,10,3,2.8,-0.1,6.1,3.0,0.09228515625,0.46142578125
+Coding agents,TF,OpenCode + Validator (DeepSeek-V4-Flash),OpenCode (AWS CLI) (DeepSeek-V4-Flash),250,242,227,20,5,6.0,2.2,10.2,3.73,0.004077315330505371,0.028541207313537598
+Variants,TF,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen-MAS without Retriever (DeepSeek-V4-Flash),250,246,241,8,3,2.0,-0.8,5.1,2.43,0.2265625,0.4375
+Variants,TF,IaCGen-MAS (DeepSeek-V4-Flash),"IaCGen-MAS, all-severity gate (DeepSeek-V4-Flash)",250,246,239,10,3,2.8,-0.1,6.1,3.0,0.09228515625,0.29180555406492203
 IaCGen,CFN,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen (DeepSeek-V4-Flash),250,247,181,67,1,26.4,21.0,32.2,45.0,4.675621868843738e-19,8.883681550803102e-18
 IaCGen,CFN,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen (deploys) (DeepSeek-V4-Flash),250,247,219,29,1,11.2,7.4,15.8,19.67,5.774199962615967e-08,9.238719940185547e-07
-IaCGen,CFN,IaCGen-MAS without Retriever (DeepSeek-V4-Flash),IaCGen (deploys) (DeepSeek-V4-Flash),250,234,219,20,5,6.0,2.2,10.2,3.73,0.004077315330505371,0.03669583797454834
-IaCGen,CFN,OpenCode (AWS CLI) (DeepSeek-V4-Flash),IaCGen (DeepSeek-V4-Flash),250,215,181,54,20,13.6,7.0,20.1,2.66,9.612986582365388e-05,0.0011535583898838464
-IaCGen,CFN,IaCGen (deploys) (DeepSeek-V4-Flash),IaCGen default schedule (deploys) (DeepSeek-V4-Flash),250,219,207,25,13,4.8,-0.0,9.7,1.89,0.07295138851623051,0.43770833109738305
+IaCGen,CFN,IaCGen-MAS without Retriever (DeepSeek-V4-Flash),IaCGen (deploys) (DeepSeek-V4-Flash),250,234,219,20,5,6.0,2.2,10.2,3.73,0.004077315330505371,0.028541207313537598
+IaCGen,CFN,OpenCode (AWS CLI) (DeepSeek-V4-Flash),IaCGen (DeepSeek-V4-Flash),250,215,181,54,20,13.6,7.0,20.1,2.66,9.612986582365388e-05,0.0012496882557075004
+IaCGen,CFN,IaCGen (deploys) (DeepSeek-V4-Flash),IaCGen default schedule (deploys) (DeepSeek-V4-Flash),250,219,207,25,13,4.8,-0.0,9.7,1.89,0.07295138851623051,0.29180555406492203
 IaCGen,CFN,IaCGen-MAS (DeepSeek-V4-Flash),IaCGen with security gate (DeepSeek-V4-Flash),250,247,216,31,0,12.4,8.6,17.0,63.0,9.313225746154785e-10,1.6763806343078613e-08
-IaCGen,CFN,IaCGen with security gate (DeepSeek-V4-Flash),IaCGen (DeepSeek-V4-Flash),250,216,181,49,14,14.0,8.0,20.0,3.41,1.1123023000449022e-05,0.00015354156494140625
-IaCGen,CFN,IaCGen-MAS without Retriever (DeepSeek-V4-Flash),IaCGen with security gate (DeepSeek-V4-Flash),250,234,216,20,2,7.2,3.7,11.2,8.2,0.00012111663818359375,0.0013322830200195312
-IaCGen,CFN,OpenCode + Validator (DeepSeek-V4-Flash),IaCGen with security gate (DeepSeek-V4-Flash),250,227,216,24,13,4.4,-0.4,9.3,1.81,0.09887174959294498,0.46142578125
+IaCGen,CFN,IaCGen with security gate (DeepSeek-V4-Flash),IaCGen (DeepSeek-V4-Flash),250,216,181,49,14,14.0,8.0,20.0,3.41,1.1123023000449022e-05,0.0001557223220062863
+IaCGen,CFN,IaCGen-MAS without Retriever (DeepSeek-V4-Flash),IaCGen with security gate (DeepSeek-V4-Flash),250,234,216,20,2,7.2,3.7,11.2,8.2,0.00012111663818359375,0.001453399658203125
+IaCGen,CFN,OpenCode + Validator (DeepSeek-V4-Flash),IaCGen with security gate (DeepSeek-V4-Flash),250,236,216,27,7,8.0,3.6,12.7,3.67,0.0008213953115046024,0.008213953115046024

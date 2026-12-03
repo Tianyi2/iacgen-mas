@@ -3,7 +3,7 @@
 | CFN_RealAWS_DSV4F                  |        250 |     249 |          247 |            2 |         1 |         0 | False       |                    0.988  |
 | CFN_RealAWS_GLM53F                 |        250 |     248 |          235 |           13 |         2 |         0 | False       |                    0.94   |
 | CFN_RealAWS_Gemini38F              |        250 |     250 |          248 |            2 |         0 |         0 | True        |                    0.992  |
-| CFN_RealAWS_OpenCode_DSV4F         |        250 |     248 |          228 |           20 |         2 |         0 | False       |                    0.912  |
+| CFN_RealAWS_OpenCode_DSV4F         |        250 |     248 |          236 |           12 |         2 |         0 | False       |                    0.944  |
 | CFN_RealAWS_Opus55                 |        250 |     250 |          246 |            4 |         0 |         0 | True        |                    0.984  |
 | CFN_RealAWS_Gemini36F_L345         |        150 |     137 |          136 |            1 |         0 |        13 | False       |                    0.9067 |
 | CFN_RealAWS_DSV4F_DeployOnly_L345  |        150 |     132 |          124 |            8 |         2 |        16 | False       |                    0.8267 |

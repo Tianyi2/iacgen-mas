@@ -1,5 +1,5 @@
 run,approach,pass_pct,llm_calls_mean,prompt_ktok_mean,completion_ktok_mean,usd_per_scenario,usd_per_pass
 CFN_RealAWS_DSV4F,IaCGen-MAS,98.8,10.1,124.9,26.2,0.035,0.0354
 CFN_RealAWS_OneShot_DSV4F,Zero-shot,38.8,1.0,0.6,14.6,0.0187,0.0482
-CFN_RealAWS_OpenCode_DSV4F,OpenCode+Validator,90.8,13.5,34.1,13.7,0.018,0.0198
+CFN_RealAWS_OpenCode_DSV4F,OpenCode+Validator,94.4,14.3,18.0,15.0,0.0194,0.0206
 CFN_RealAWS_OpencodeAgent_DSV4F,OpenCode (AWS CLI),86.0,50.908,176.939,13.602,0.02,0.0233

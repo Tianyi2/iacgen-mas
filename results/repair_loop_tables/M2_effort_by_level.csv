@@ -25,10 +25,10 @@ CFN,IaCGen-MAS,Claude-Opus-5.5,5,50,1.64,1.0,28.8,20.0,0.0
 CFN,IaCGen-MAS,Claude-Opus-5.5,rho_iters_vs_level,248,0.227,0.0003090935781061717,,,
 CFN,OpenCode + Validator,DeepSeek-V4-Flash,1,48,1.6,1.0,,,2.0
 CFN,OpenCode + Validator,DeepSeek-V4-Flash,2,47,2.36,2.0,,,3.0
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,3,49,2.96,2.0,,,1.0
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,4,40,3.38,3.0,,,10.0
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,5,43,3.4,3.0,,,7.0
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,rho_iters_vs_level,227,0.358,2.7620529503701716e-08,,,
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,3,47,3.64,3.0,,,3.0
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,4,45,3.51,3.0,,,5.0
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,5,49,4.0,3.0,,,1.0
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,rho_iters_vs_level,236,0.426,8.149223990063306e-12,,,
 CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,1,45,1.87,2.0,72.5,9.5,5.0
 CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,2,47,2.79,2.0,135.0,22.4,3.0
 CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,3,49,4.33,3.0,226.0,84.1,1.0

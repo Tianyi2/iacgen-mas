@@ -9,7 +9,7 @@ CFN,IaCGen-MAS without Retriever,Claude-Opus-5.5,7,17,18,8,2
 CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,13,66,70,41,9
 CFN,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,9,33,42,31,7
 CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,8,34,38,13,13
-CFN,OpenCode + Validator,DeepSeek-V4-Flash,3,14,36,27,9
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,7,19,37,25,6
 CFN,Zero-shot,Claude-Opus-5.5,3,7,3,0,1
 CFN,Zero-shot,DeepSeek-V4-Flash,4,18,34,16,7
 CFN,Zero-shot,GLM-5.3-Flash,8,49,80,32,18
