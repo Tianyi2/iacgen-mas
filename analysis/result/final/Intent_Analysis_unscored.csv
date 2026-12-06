@@ -258,3 +258,4 @@ TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,238,unevaluable,plan: Error
 TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,249,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
 TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,351,unevaluable,plan: Error: reading Organizations Organization: couldn't find resource with data.aws_organizations_organizati
 TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS without Retriever,Claude-Opus-5.5,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a

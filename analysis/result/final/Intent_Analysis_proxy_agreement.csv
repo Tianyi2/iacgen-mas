@@ -26,3 +26,4 @@ TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,243,148,22,37,0.24
 CFN,IaCGen,DeepSeek-V4-Flash,250,139,25,37,0.25
 CFN,IaCGen + gate,DeepSeek-V4-Flash,250,146,27,38,0.17
 CFN,IaCGen-MAS without Retriever,Claude-Opus-5.5,250,171,20,33,0.14
+TF,IaCGen-MAS without Retriever,Claude-Opus-5.5,249,157,18,41,0.08

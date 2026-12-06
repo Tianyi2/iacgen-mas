@@ -25,4 +25,5 @@ TF,Zero-shot,Claude-Opus-5.5,98.0,82.0,96.0,82.0,74.0
 TF,OpenCode + Validator,DeepSeek-V4-Flash,100.0,88.0,86.0,78.0,54.0
 TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,96.0,82.0,78.0,76.0,60.0
 TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,94.0,86.0,70.0,74.0,62.0
+TF,IaCGen-MAS without Retriever,Claude-Opus-5.5,90.0,90.0,92.0,80.0,72.0
 TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,88.0,88.0,74.0,62.0,60.0

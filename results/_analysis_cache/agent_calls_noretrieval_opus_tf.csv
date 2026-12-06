@@ -1,0 +1,501 @@
+model,arm,run_id,planner,engineer,retriever,remediator
+Claude-Opus-5.5,IaCGen-MAS,20261007_112936_805bd25f,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_164441_5760339d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_164558_d30dd0be,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_125827_610e41b1,1,4,3.0,3.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_164721_ccdb655c,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_131329_bf966349,1,4,2.0,3.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_131912_0d83cebe,1,4,2.0,3.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_132637_8cd3b7d6,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_113202_779bf80c,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_164820_13308a97,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_113355_03b902a5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_141906_85acdcc5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_142153_34525abe,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_142514_abd75e0d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_142751_77e14939,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_143030_ab7400ce,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_143355_8702b758,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_143721_ec91c561,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_144009_7ca66ad2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_144330_00e30783,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_144614_235766b7,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_144926_8d283ef4,1,3,1.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_145509_6e08fb59,1,3,1.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_145952_d1402534,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_150318_d4abd69f,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_150618_65a54c06,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_150930_6b563533,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_151207_40bee1f5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_151704_9b89536d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_113509_32e412bf,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_113738_b048678c,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_113930_98dee2f8,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_114047_c63f20aa,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_114150_3f2188f6,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_114305_6f93e4f1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_114411_98ed0e5f,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_114541_ce4cbd49,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_114702_f23a3f86,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_114928_d9868322,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_115211_90ba4bc9,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_115327_df84a651,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_115511_866eb5a2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_164921_83a985f2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_161603_5f800f48,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_165054_dc02f2d1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_164647_711ace62,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_164946_80c74fb1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_165617_334d3961,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_165920_657cc3ca,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_170337_a81072d7,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_170912_4c4035f6,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_171235_ebd67c31,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_172231_fcb42ae1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_172524_2e81b4b4,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_173418_332b763e,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_173735_bd5eec72,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_174026_134f6c97,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_174751_0b0670d4,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_175103_f09c71c5,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_175440_b42f5cd2,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_180124_6caddc22,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_180456_316c0e49,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_180759_eff03adf,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_181336_c845abce,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_181730_1dc96fbf,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_182016_d60c4103,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_182421_6be762a2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_182842_78c3ff87,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_183450_4cb068c4,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_183800_4d917d73,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_184404_b6543f3a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_184758_8a71d189,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_185357_841fced5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_185738_23b31fbb,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_190337_f6f15058,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_190610_550e253b,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_190911_423b1303,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_191157_9be85e3d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_191502_8f4bcc98,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_191817_b2b82500,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_192321_aa3c02e1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_192700_fe2be648,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_192949_7797bf3a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_193245_6757b524,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_193556_d1ec5cf8,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_193852_0920b1f1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_194319_bfb0ca13,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_194637_1e359cdc,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_195153_5412cfad,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_195825_2a441e04,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_200143_92b68218,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_200739_acc01381,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_201133_7eb8b180,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_201442_a5b87597,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_201904_9dcae9e8,1,4,2.0,3.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_204250_4e2a0d75,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_204658_870f60e7,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_204946_1ba4859a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_205305_27e8f7f2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_205705_9d7118fd,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_210019_ba10d246,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_210408_d14cf360,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_210809_8993ffe3,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_211059_7b8f8a43,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_211433_c9688687,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_212024_69439faf,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_212400_a4c52530,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_213036_5fa6e51f,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_213825_13a6dc4b,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_214237_6c41614a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_214624_72252825,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_214954_d4cc345f,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_215645_58a5f426,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_220150_124635db,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_220506_71ff5fb6,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_221239_96006ac7,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_221642_1181d1f9,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_222004_300b4699,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_222432_ebd5a1d2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_222829_9e33e4cb,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_223325_c480f9ce,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_224056_64842b5a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_224707_c3ef0297,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_225142_ee9371f8,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_225521_e89701c9,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_230139_554da6d3,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_230635_9fea5c0b,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_231330_279cfde1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_231735_c24b5a15,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_232133_9d59a122,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_233408_88e750b2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_234046_8697bc0c,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_234556_86331dd4,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_234933_75770f02,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261002_235641_2f194814,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_000222_b34cfc38,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_000730_862eb8dd,1,4,2.0,3.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_003725_7297b8c0,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_004945_9468c85d,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_005848_d0a66c55,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_012102_c7125f71,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_012532_773e8f9c,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_013152_6fac6705,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_013642_3eee69a1,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_015448_c4eaa5ed,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_020743_696da460,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_022306_afb3d454,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_023704_5c11979b,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_024848_b24da19a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_030044_0981a03f,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_031643_5b2fadb4,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_033318_1f69e36a,1,9,8.0,8.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_062418_fbdc9930,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_063630_cc5822ed,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_065213_69a90c8c,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_070619_e4139059,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_071803_67db09f3,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_073157_ec3fe3b1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_074401_7060e7af,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_075556_6bc9e139,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_080753_beb82ca8,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_082056_12e8b055,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_083309_e11740aa,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_084512_ee984a2d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_085836_f693d145,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_091057_2671e070,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_092310_548bc313,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_093455_0101ef9d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_094618_0f4b8df5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_100250_0c8447a2,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_101429_82ec5eb3,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_102612_dd8abaa5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_103801_a619a309,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_104953_811aab96,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_110232_e09c8a76,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_111456_0ad7c8ee,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_113133_a40b66e4,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_114505_fcc4eb18,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_115723_1d1f863a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_120959_6b950021,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_122307_1c9d5e3a,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_115644_b2ab332a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_131114_dc4e0363,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_132749_a18b2f0e,1,6,5.0,5.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_135533_1636eb94,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_121131_00e44a53,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_143501_fccc8f82,1,6,4.0,5.0
+Claude-Opus-5.5,IaCGen-MAS,20261003_150209_82fabb5c,1,4,3.0,3.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_165908_1cb45a86,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_121900_c23d4a3f,1,3,1.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_124155_db71c89f,1,3,1.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_125849_abd6d78b,1,12,11.0,11.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_173502_df19aa9a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_170730_3313a424,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_175605_89f29d03,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_170856_eee59729,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_180904_e3ca6475,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_181050_87ee4841,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_181218_2a3fde28,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_181856_a820648d,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_182314_54f0a62d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_182554_7a7d367f,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_182933_ddaff8da,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_183042_c9d4d5c0,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_183310_82072630,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_183439_2aee84e8,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_183937_e80b3a7a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_184638_99a58dc3,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_185019_e2008672,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_185950_135aef5e,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_190208_514bd59e,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_190330_e92e2ac3,1,4,3.0,3.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_191255_7717205a,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_191421_010dc899,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_191525_e5413a72,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_171152_659f6a32,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_193140_f4bcf988,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_193333_e4100720,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_193457_1e9017c0,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_193614_0bd9dd67,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_193742_8c38eed5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_194213_103950bc,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_194756_d664d796,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_195110_f79d54c9,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_195225_634b148d,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_195426_8623b887,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_195607_0b8e5cc1,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_195731_d8fbea99,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_195856_e2eec8ca,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_200006_593aa7e8,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_200226_d1f8cbbd,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_200423_63a4a931,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_200541_cf47ccc0,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_200708_a7a7ad06,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_200842_b8bc4aab,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_201142_334b79cf,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_201312_aca87d35,1,3,2.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_201706_fdf6b3ca,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_201841_91fa02a5,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_202043_a76db461,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_202304_f1b4abba,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_202434_e740aefb,1,3,2.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_202953_8b9e2b85,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_204228_5ca409ea,1,3,0.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_204650_417ea60b,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_204833_80e57b21,1,1,0.0,0.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_205347_cef81273,1,3,2.0,2.0
+Claude-Opus-5.5,IaCGen-MAS,20261008_171250_3711b67c,1,2,1.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_210349_20582aae,1,2,0.0,1.0
+Claude-Opus-5.5,IaCGen-MAS,20261007_210829_c701a7e1,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_091537_1e37a12e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_091417_fd7dc3f8,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_091301_7260aac2,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_090111_74211bce,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_001748_8aa3c478,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_001614_e6372392,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_001349_3a5ce938,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_225821_bb061f48,1,3,0.0,2.0
+Claude-Opus-5.5,Without Retriever,20261205_000325_2e30affa,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_053726_90f560fd,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_053611_6cdfc0a9,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_053501_936d6596,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_051549_de92a9b7,1,15,0.0,14.0
+Claude-Opus-5.5,Without Retriever,20261205_051423_b54f6f3c,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_051326_2808b59b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_050625_8183ea02,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261205_100043_59c11bb1,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261205_145714_19d79653,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_161455_5722ced5,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_161401_80be8ee2,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_161250_8abd9aec,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_161100_f392fa8a,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_052105_f19ef8fc,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_052007_2559d8fc,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_051853_0f99cc75,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_051733_4683b991,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_051638_0aa2893e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_051410_18ddc509,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_051208_b022dc57,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050940_0042e631,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_043635_79b9d9eb,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050831_80cc8424,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050723_1d264114,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050609_7cbbc147,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050503_ff71bcad,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050342_44d9bdb0,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050234_4009d0d8,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_050032_5171889f,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_041426_5f794ccc,1,10,0.0,9.0
+Claude-Opus-5.5,Without Retriever,20261204_041302_e0dccf2e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_041128_c9621240,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_040147_e2a65eb6,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_211414_3a9ee368,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_211154_b03d32ee,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_210109_b8ba9ae3,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_205941_3192f19b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_205408_85fd2a92,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_205230_3870b0eb,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_205026_fc8f39df,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_204652_5fa681ac,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_204420_3f527925,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_203758_1ae36cce,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_203617_4558740f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_202849_9abcf2cb,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_202719_1306bee7,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_201355_90563c6a,1,15,0.0,14.0
+Claude-Opus-5.5,Without Retriever,20261204_201036_b569b7fb,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_200504_634aea8d,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_200302_e54402b4,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_001808_f3c088bc,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_001618_a6555c7c,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_001439_1d49e7bf,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_001315_2995e42f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_001048_18a9b01a,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_000923_63a6260b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_000650_94ec3d3c,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_195811_9e703e25,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_195406_9e416977,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_195224_f0102d04,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_194740_63158da4,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_194510_e4e8dfa4,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_194049_6c0fe172,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_193859_a02e8209,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_193414_8edeb4d5,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_193234_152edd2c,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_193113_4bac273c,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_192947_23f14e1d,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_192815_ff65715e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_192626_a719e789,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_192259_bb7bd5f0,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_192048_88f840e4,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_191924_f5b40918,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_191751_8321cc30,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_191623_9e6db5c0,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_191500_8cecdd19,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_191115_23075569,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_165810_1ba8e11f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_190710_1f2ad9f9,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_190108_1bc7e0ef,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_185900_d69dde04,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_185444_533b0082,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_185014_a278315f,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_184837_bd6dbf7b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_183730_45525c87,1,15,0.0,14.0
+Claude-Opus-5.5,Without Retriever,20261203_182854_7122b061,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_165534_0d96524b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_165416_9c557239,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_165217_0e9f7043,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_164913_50015b07,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_143222_ec3bd09f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_142945_16922249,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_142714_478fc380,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_142531_8dd89d93,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_142315_911bd6df,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_141630_d530c313,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_141426_8d60b03d,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_140814_448ad659,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_140221_1a9dc4de,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_135919_253bf642,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_135715_90a18092,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_135520_31809427,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_135246_85bcc504,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_134908_7f10cd57,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_134640_f9f5aa02,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_133933_2f9223f7,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_182701_8c7d2344,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_133724_3c54a875,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_133450_a4667e61,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_133142_5ed8d5a6,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_132804_4ec00e52,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_085613_70d581a1,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_085114_7ad64242,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_084640_9c0eebdd,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_084229_d10e0e12,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_083820_62903e6b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_083436_94ff5084,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_082950_fdbb680f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_082620_bb5d537e,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_082336_03a8cb16,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_081442_3cd02107,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_081001_ab9152e7,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_153356_55824d5c,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_152653_cc99a759,1,4,0.0,3.0
+Claude-Opus-5.5,Without Retriever,20261205_152409_10691346,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_151955_f12c3f11,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261205_151203_8a3b1571,1,3,0.0,2.0
+Claude-Opus-5.5,Without Retriever,20261204_113233_105252b3,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_111944_1588d829,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_110657_cdab8477,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_104418_4057772a,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_103520_35b3cdec,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_102507_ecaeef38,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_101622_50f660cc,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_094834_c4e63fbc,1,3,0.0,2.0
+Claude-Opus-5.5,Without Retriever,20261204_094539_aa084959,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_050155_0827e84a,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_045740_2566b7cf,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_000544_f165eeda,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_000422_e63a8122,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_132144_f8acbe24,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_045100_a92a4637,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_043339_29b89b65,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_131659_a0ba20ca,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_131146_a576fc3e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_045649_58a1a308,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_000309_bfd5a295,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_043013_5e9b822b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_182538_9b0e1cb5,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_182419_36ef1863,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_182253_307390ac,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_182028_1354bbf8,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_181851_9b7861c4,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_130349_ee129568,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_164630_6a14c794,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_164446_5cabdfb3,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_164255_3294ab5f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_045537_c40214fc,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_045450_22523bfb,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_042406_e539f71b,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_045343_3715bbbe,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_045240_99b71e1f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_045116_467afe7d,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_000128_dce4cf63,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_000003_afd036c4,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_235814_345219f6,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_163646_52be9002,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_042127_944342ca,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_163459_dce1d668,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_163238_feffcaaf,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_162318_8c782da3,1,4,0.0,3.0
+Claude-Opus-5.5,Without Retriever,20261204_161423_3bdd15c5,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_155212_33e2a1e5,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_041216_aa670a96,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_040727_36f6ef1d,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_040021_a9dc896e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_035436_c1ef998b,1,3,0.0,2.0
+Claude-Opus-5.5,Without Retriever,20261203_034834_e275bc0e,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_033644_d0924dbd,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_032928_af3b6973,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_031741_a80be9f2,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_030808_44013347,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_092156_b68d6703,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_091913_997b0dd6,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_235641_129a38ea,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_235541_69bd8a75,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_181552_f8705180,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_181406_f7d6dd24,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_154108_56315200,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_152444_c8eaf8c6,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_151003_27a88c6f,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_145659_74dfb0b9,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_044803_d007086b,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_044705_ddade8e7,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_044557_76568f2d,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_044443_90f218bb,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_144119_7496de5e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_023656_e656e86e,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_023316_bfee53a1,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_022354_b0fa876b,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_022133_7395a620,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_044338_c98cb15f,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_044037_c5f04006,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_043911_d508ca52,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_043813_61c36150,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_235439_d5299278,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_235330_1ef6fa91,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_235149_9a7aa543,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_235034_a5464fc4,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_234916_8acfe4ec,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_233332_4ee852e5,1,15,0.0,14.0
+Claude-Opus-5.5,Without Retriever,20261203_232857_34de9719,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_232445_d2863d9a,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_232146_35815144,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_232040_d2dd49a4,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_231906_f9dc9e03,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_231635_c65dc450,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_231520_53e2d9af,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_181119_691dcb33,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_175943_79d443ce,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_191329_19cf2753,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261204_190320_e735cd36,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_160950_8ab90e05,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_160826_75d0c400,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_160651_76009dbc,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_160403_d68511f5,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261205_160230_fcb883b9,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_160034_47959bfd,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_155905_5ef1fd29,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_155715_a9b944e5,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261205_154924_cb4016a0,1,15,0.0,14.0
+Claude-Opus-5.5,Without Retriever,20261204_143003_e7179a87,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261204_141127_6a9ed27e,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261205_153857_2c3b805d,1,2,0.0,1.0
+Claude-Opus-5.5,Without Retriever,20261203_090910_2ed97b58,1,15,0.0,14.0
+Claude-Opus-5.5,Without Retriever,20261203_090712_a76ceea0,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_090254_872bb70d,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_090112_bc38d793,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_021759_03670631,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_021434_983cfc3a,1,1,0.0,0.0
+Claude-Opus-5.5,Without Retriever,20261203_021059_882e3e2a,1,1,0.0,0.0

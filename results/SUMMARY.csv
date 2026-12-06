@@ -43,6 +43,7 @@ CFN_RealAWS_NoRetrieval_DSV4Flash,cfn_eval_benchmark_real_aws.csv,250,250,244,23
 CFN_RealAWS_NoRetrieval_Opus55,cfn_eval_benchmark_real_aws.csv,250,250,250,244,6,0,0,True,0.976,0.976,263,0,CFNEvalRealAWS_NoRetrieval_Opus55_runs
 CFN_RealAWS_TrivyAll_DSFlash,cfn_eval_benchmark_real_aws.csv,250,250,245,236,9,5,0,False,0.9633,0.944,253,0,CFNEvalRealAWS_TrivyAll_DSFlash_sec_runs
 TF_RealAWS_NoRetrieval_DSV4Flash,tf_eval_benchmark_real_aws.csv,250,250,246,241,5,4,0,False,0.9797,0.964,260,0,TFEvalRealAWS_NoRetrieval_DSV4Flash_sec_runs
+TF_RealAWS_NoRetrieval_Opus55,tf_eval_benchmark_real_aws.csv,250,250,247,244,3,3,0,False,0.9879,0.976,438,0,TFEvalRealAWS_NoRetrieval_Opus55_runs
 TF_RealAWS_TrivyAll_DSV4Flash,tf_eval_benchmark_real_aws.csv,250,250,245,239,6,5,0,False,0.9755,0.956,284,0,TFEvalRealAWS_TrivyAll_DSV4Flash_sec_runs
 CFN_RealAWS_OpencodeAgent_DSV4F,cfn_eval_benchmark_real_aws.csv,250,250,237,215,22,13,0,False,0.9072,0.86,262,0,OpencodeAgentCriteriaDSV4F_CFNEvalRealAWS_runs
 TF_RealAWS_OpencodeAgent_DSV4F,tf_eval_benchmark_real_aws.csv,250,250,249,227,22,1,0,False,0.9116,0.908,255,0,OpencodeAgentCriteriaDSV4F_TFEvalRealAWS_runs

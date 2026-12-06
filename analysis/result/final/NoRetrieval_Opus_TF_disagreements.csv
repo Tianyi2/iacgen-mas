@@ -1,0 +1,18 @@
+model,row_number,difficulty,passes_with
+Claude-Opus-5.5,13,1,IaCGen-MAS
+Claude-Opus-5.5,67,2,IaCGen-MAS
+Claude-Opus-5.5,127,3,IaCGen-MAS
+Claude-Opus-5.5,338,2,IaCGen-MAS
+Claude-Opus-5.5,359,3,IaCGen-MAS
+Claude-Opus-5.5,363,4,IaCGen-MAS
+DeepSeek-V4-Flash,3,1,IaCGen-MAS
+DeepSeek-V4-Flash,104,3,IaCGen-MAS
+DeepSeek-V4-Flash,120,3,IaCGen-MAS
+DeepSeek-V4-Flash,144,4,Without Retriever
+DeepSeek-V4-Flash,148,4,IaCGen-MAS
+DeepSeek-V4-Flash,161,4,IaCGen-MAS
+DeepSeek-V4-Flash,168,5,IaCGen-MAS
+DeepSeek-V4-Flash,174,5,IaCGen-MAS
+DeepSeek-V4-Flash,201,5,Without Retriever
+DeepSeek-V4-Flash,249,5,Without Retriever
+DeepSeek-V4-Flash,311,4,IaCGen-MAS

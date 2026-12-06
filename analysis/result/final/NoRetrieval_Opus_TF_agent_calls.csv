@@ -1,0 +1,3 @@
+model,arm,planner,engineer,retriever,remediator
+Claude-Opus-5.5,IaCGen-MAS,250,356,67.0,106.0
+Claude-Opus-5.5,Without Retriever,250,405,0.0,155.0

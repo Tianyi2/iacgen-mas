@@ -1,0 +1,5 @@
+model,arm,llm_calls,ktokens,ktokens_median,minutes
+Claude-Opus-5.5,IaCGen-MAS,3.12,12.85,7.88,6.5
+Claude-Opus-5.5,Without Retriever,3.24,12.53,7.47,4.28
+DeepSeek-V4-Flash,IaCGen-MAS,7.98,141.28,27.36,16.73
+DeepSeek-V4-Flash,Without Retriever,8.78,135.86,37.28,12.64
