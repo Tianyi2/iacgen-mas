@@ -1,0 +1,6 @@
+comparison,IaCGen-MAS %,other %,difference (pp),only IaCGen-MAS,only other,McNemar p
+IaCGen-MAS@15 vs IaCGen@15,90.2,71.9,"+18.3 [+10.9, +25.8]",33,5,<0.001
+IaCGen-MAS@15 vs IaCGen@25,90.2,71.9,"+18.3 [+10.9, +25.8]",33,5,<0.001
+IaCGen-MAS@15 vs IaCGen + human expert@15,90.2,81.7,"+8.5 [+1.9, +15.3]",20,7,0.019
+IaCGen-MAS@15 vs IaCGen + human expert@20,90.2,90.2,"+0.0 [-6.5, +6.5]",12,12,1.000
+IaCGen-MAS@15 vs IaCGen + human expert@25,90.2,93.5,"-3.3 [-9.5, +2.8]",8,13,0.383

@@ -1,0 +1,6 @@
+- IaCGen-MAS passItr@1/5/10/15 = 24.2 / 77.8 / 87.6 / 90.2%
+- IaCGen (automated) passItr@1/5/10/15/25 = 20.9 / 39.2 / 66.0 / 71.9 / 71.9%
+- IaCGen + human expert passItr@1/5/10/15/20/25 = 20.9 / 39.2 / 66.7 / 81.7 / 90.2 / 93.5%
+- Without a human: IaCGen-MAS@15 90.2% vs automated IaCGen 71.9% (McNemar p = <0.001)
+- Human-assisted IaCGen first reaches 90.2% at iteration 20
+- Expert-assisted passes only: 13 scenarios, 5 of them without expert feedback

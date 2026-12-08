@@ -148,6 +148,8 @@ ENV_RE = re.compile("|".join([
     r"Stalled in CREATE_IN_PROGRESS", r"HandlerErrorCode: InternalFailure", r"InternalError", r"Resource handler returned message: \"null\"",
     r"tflocal apply timed out", r"timed out after", r"Throttling", r"Rate exceeded", r"ServiceUnavailable",
     r"RequestLimitExceeded", r"LimitExceeded", r"No valid credential sources",
+    r"VPC_QUOTA_EXHAUSTED",               # harness pre-deploy guard: the account's VPC quota is used up
+    r"InvalidKMSKey\.InvalidState",       # the account's default EBS key is unusable (pending deletion or disabled)
 ]), re.I)
 ERR_COLS = ["error_message", "deploy_error_message", "latest_error_terraform-validate", "latest_error_tflint",
             "latest_error_cfn-lint", "latest_error_yaml", "latest_error_trivy"]
@@ -258,9 +260,14 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--apply", action="store_true", help="really move complete flat run folders into organiser folders")
     ap.add_argument("--only", nargs="*", help="experiment names to process")
+    ap.add_argument("--relabel-existing", action="store_true",
+                    help="re-classify the final runs already in results/ (no benchmark_runs/ or runs/ needed); see relabel_existing()")
     args = ap.parse_args()
 
     exps = [e for e in EXPERIMENTS if not args.only or e["name"] in args.only]
+    if args.relabel_existing:
+        relabel_existing(exps)
+        return
     attempts = {e["name"]: load_attempts(e) for e in exps}
     all_thin = pd.concat([a for a in attempts.values() if not a.empty], ignore_index=True)
     enrich = build_enrichment(all_thin)
@@ -383,6 +390,80 @@ def write_rerun(e, out, rerun):
                + ("python -m baselines.oneshot_baseline " if oneshot else "python benchmark.py ") + " ".join(flags) +
                f" \\\n  --output-dir benchmark_runs/{e['dirs'][0]}/rerun_$(date +%Y%m%d_%H%M%S)")
     open(path, "w").write(cmd + "\n")
+
+
+def relabel_existing(exps):
+    """Re-apply classify() to the final runs stored in results/, for a machine without benchmark_runs/ and runs/.
+
+    Use it after changing ENV_RE, TAINTED or SUPERSEDED. It updates validity and invalid_reason in results_final.csv
+    and attempts_all.csv, and the counts in status.json, SUMMARY.csv and SUMMARY.md; it leaves rerun.sh untouched.
+    Only the final run of each row is re-classified, because attempts_all.csv keeps no error text. A row whose new
+    label would let another attempt outrank its final run is skipped: choosing that attempt needs the full finaliser.
+    """
+    summary_csv, summary_md = os.path.join(OUT, "SUMMARY.csv"), os.path.join(OUT, "SUMMARY.md")
+    summary = pd.read_csv(summary_csv, dtype=str, keep_default_na=False) if os.path.exists(summary_csv) else None
+    md = open(summary_md).read().splitlines() if os.path.exists(summary_md) else None
+    n_changed = 0
+    for e in exps:
+        out = os.path.join(OUT, e["name"])
+        paths = [os.path.join(out, f) for f in ("results_final.csv", "attempts_all.csv", "status.json")]
+        if not all(os.path.exists(p) for p in paths):
+            continue
+        final = pd.read_csv(paths[0], dtype=str, keep_default_na=False)
+        att = pd.read_csv(paths[1], dtype=str, keep_default_na=False)
+        changes = []
+        for i, row in final.iterrows():
+            validity, reason = classify(row)
+            if validity == row["validity"] and reason == row["invalid_reason"]:
+                continue
+            others = att[(att.row_number == row["row_number"]) & (att.run_id != row["run_id"])]
+            rank = others.validity.map(RANK)
+            if ((rank < RANK[validity]) | ((rank == RANK[validity]) & (others.run_id > row["run_id"]))).any():
+                print(f"[relabel] {e['name']} row {row['row_number']}: SKIPPED, another attempt would become final; "
+                      f"run the full finaliser")
+                continue
+            print(f"[relabel] {e['name']} row {row['row_number']} ({row['run_id']}): {row['validity']} -> {validity}  {reason}")
+            final.loc[i, ["validity", "invalid_reason"]] = [validity, reason]
+            att.loc[att.run_id == row["run_id"], ["validity", "invalid_reason"]] = [validity, reason]
+            changes.append(row["row_number"])
+        if not changes:
+            continue
+        n_changed += len(changes)
+        final.to_csv(paths[0], index=False)
+        att.to_csv(paths[1], index=False)
+        # status.json: the same fields as main(), recomputed from the updated final runs (missing rows are unchanged)
+        st = json.load(open(paths[2]))
+        valid = final[final.validity.isin(["valid_pass", "valid_fail"])]
+        invalid = final[~final.validity.isin(["valid_pass", "valid_fail"])]
+        expected_n = st["expected"]
+        n_pass = int((valid.validity == "valid_pass").sum())
+        st.update(valid=int(len(valid)), valid_pass=n_pass, valid_fail=int(len(valid) - n_pass), invalid=int(len(invalid)),
+                  fulfilled=bool(len(valid) >= expected_n) if "expected_n" in e else (not len(invalid) and not st["missing_rows"]),
+                  pass_rate_over_valid=round(n_pass / len(valid), 4) if len(valid) else None,
+                  pass_rate_over_expected=round(n_pass / expected_n, 4) if expected_n else None,
+                  invalid_rows={int(r.row_number): r.invalid_reason for r in invalid.itertuples()},
+                  rerun_rows=sorted({int(r) for r in invalid.row_number} | (set() if "expected_n" in e else set(st["missing_rows"]))))
+        json.dump(st, open(paths[2], "w"), indent=1)
+        cols = ["valid", "valid_pass", "valid_fail", "invalid", "fulfilled", "pass_rate_over_valid", "pass_rate_over_expected"]
+        if summary is not None:
+            for c in cols:
+                summary.loc[summary.experiment == e["name"], c] = str(st[c])
+        if md is not None:                                  # patch the table row in place (tabulate may be missing)
+            head = [h.strip() for h in md[0].split("|")[1:-1]]
+            for k, line in enumerate(md):
+                cells = line.split("|")[1:-1]
+                if cells and cells[0].strip() == e["name"]:
+                    for c in ("valid", "valid_pass", "valid_fail", "invalid", "fulfilled"):
+                        j, w = head.index(c), len(cells[head.index(c)])
+                        v = str(st[c])
+                        cells[j] = " " + (v.ljust(w - 2) if c == "fulfilled" else v.rjust(w - 2)) + " "
+                    md[k] = "|" + "|".join(cells) + "|"
+    if n_changed:
+        if summary is not None:
+            summary.to_csv(summary_csv, index=False)
+        if md is not None:
+            open(summary_md, "w").write("\n".join(md) + "\n")
+    print(f"[relabel] {n_changed} final runs re-labelled")
 
 
 if __name__ == "__main__":

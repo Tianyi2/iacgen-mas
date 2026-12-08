@@ -1,0 +1,22 @@
+set,row_number,difficulty,feedback,IaCGen + human expert,IaCGen,IaCGen-MAS,mas_validity
+only human-assisted IaCGen,31,5,advanced,15.0,inf,inf,valid_fail
+only human-assisted IaCGen,35,5,advanced,20.0,inf,inf,valid_fail
+only human-assisted IaCGen,36,2,moderate,9.0,9.0,inf,valid_fail
+only human-assisted IaCGen,75,5,advanced,16.0,inf,inf,valid_fail
+only human-assisted IaCGen,83,2,moderate,13.0,13.0,inf,valid_fail
+only human-assisted IaCGen,89,1,advanced,16.0,inf,inf,valid_fail
+only human-assisted IaCGen,94,4,advanced,21.0,inf,inf,valid_fail
+only human-assisted IaCGen,110,4,advanced,16.0,inf,inf,valid_fail
+only human-assisted IaCGen,114,3,moderate,10.0,10.0,inf,invalid_environment
+only human-assisted IaCGen,120,5,moderate,10.0,10.0,inf,valid_fail
+only human-assisted IaCGen,121,4,advanced,20.0,inf,inf,valid_fail
+only human-assisted IaCGen,130,5,simple,3.0,3.0,inf,valid_fail
+only human-assisted IaCGen,140,4,advanced,11.0,inf,inf,valid_fail
+only IaCGen-MAS,30,5,advanced,inf,inf,5.0,valid_pass
+only IaCGen-MAS,50,5,advanced,inf,inf,7.0,valid_pass
+only IaCGen-MAS,58,5,advanced,inf,inf,3.0,valid_pass
+only IaCGen-MAS,103,5,advanced,inf,inf,2.0,valid_pass
+only IaCGen-MAS,104,5,advanced,inf,inf,2.0,valid_pass
+only IaCGen-MAS,146,5,moderate,inf,inf,5.0,valid_pass
+only IaCGen-MAS,149,5,moderate,inf,inf,3.0,valid_pass
+only IaCGen-MAS,152,5,moderate,inf,inf,6.0,valid_pass
