@@ -1,11 +1,11 @@
 lang,turn type,turns,turns with >=1 error fixed %,new errors introduced/turn
-CFN,context size: small (tokens 7-304),1259,62.51,0.24
-CFN,context size: medium (tokens 305-673),1254,73.13,0.25
-CFN,context size: large (tokens 675-8590),1253,75.82,0.42
-CFN,context covers a failing resource type: False,402,75.62,0.15
-CFN,context covers a failing resource type: True,2304,71.7,0.31
-TF,context size: small (tokens 9-842),1173,75.36,0.3
-TF,context size: medium (tokens 843-2387),1166,67.92,0.31
-TF,context size: large (tokens 2389-14716),1169,65.87,0.3
-TF,context covers a failing resource type: False,438,84.02,0.14
-TF,context covers a failing resource type: True,584,73.29,0.49
+CFN,context size: small (tokens 7-305),1249,63.33,0.24
+CFN,context size: medium (tokens 306-673),1244,72.99,0.25
+CFN,context size: large (tokens 675-8590),1246,75.84,0.42
+CFN,context covers a failing resource type: False,401,75.56,0.15
+CFN,context covers a failing resource type: True,2294,71.71,0.31
+TF,context size: small (tokens 9-817),1087,74.79,0.3
+TF,context size: medium (tokens 819-2462),1089,66.39,0.34
+TF,context size: large (tokens 2463-14716),1084,65.22,0.31
+TF,context covers a failing resource type: False,441,84.35,0.14
+TF,context covers a failing resource type: True,592,72.3,0.49

@@ -2,14 +2,14 @@ group,exp,label,rows,pass,p@1,p@3,p@5,p@10,p@15,iters_mean,iters_median,iters_p9
 CFN main,CFN_RealAWS_DSV4F,DeepSeek-V4-Flash,250,247,19.2,62.4,80.0,93.2,98.8,3.71,3.0,8.0,19.2,151.0,10.1
 CFN main,CFN_RealAWS_GLM53F,GLM-5.3-Flash,250,235,18.4,62.4,80.0,87.6,94.0,3.56,2.0,7.0,18.4,180.0,11.5
 CFN main,CFN_RealAWS_Gemini38F,Gemini-3.8-Flash,250,248,49.2,90.8,95.6,98.4,99.2,2.0,2.0,3.0,49.2,66.0,5.1
-CFN main,CFN_RealAWS_Opus55,Claude-Opus-5.5,250,246,61.6,94.0,97.6,98.4,98.4,1.55,1.0,2.0,61.6,19.0,4.0
-CFN main,CFN_RealAWS_OpenCode_DSV4F,OpenCode+DSV4F,250,227,31.6,70.4,82.0,88.0,90.8,2.7,2.0,5.0,31.6,42.0,13.5
+CFN main,CFN_RealAWS_Opus55,Claude-Opus-5.5,250,248,62.0,94.8,98.4,99.2,99.2,1.55,1.0,2.0,62.0,18.0,3.7
+CFN main,CFN_RealAWS_OpenCode_DSV4F,OpenCode+DSV4F,250,236,29.6,68.0,83.6,91.2,94.4,3.02,2.0,6.0,29.2,26.0,14.3
 CFN main,CFN_RealAWS_Gemini36F_L345,Gemini-3.6-Flash (L3-5),137,136,31.4,81.8,94.2,97.8,99.3,2.48,2.0,4.0,31.4,48.0,6.4
 CFN main,CFN_RealAWS_DSV4F_DeployOnly_L345,DSV4F deploy-only (L3-5),134,124,22.4,59.7,72.4,89.6,92.5,3.49,2.0,7.0,22.4,254.0,12.1
 CFN main,CFN_DPIaCEval_o3mini_DeployOnly,o3-mini DPIaC-Eval,153,138,24.2,67.3,77.8,87.6,90.2,3.05,2.0,6.0,24.2,124.0,11.7
 TF main,TF_RealAWS_DSV4F,DeepSeek-V4-Flash,250,246,40.0,74.0,84.4,95.2,98.4,2.91,2.0,7.0,40.0,141.0,8.0
-TF main,TF_RealAWS_GLM53F,GLM-5.3-Flash,250,246,20.8,59.2,82.0,93.2,98.4,3.67,3.0,7.0,20.8,186.0,10.3
-TF main,TF_RealAWS_Gemini38F,Gemini-3.8-Flash,250,249,20.4,80.4,94.0,99.2,99.6,3.18,3.0,5.0,20.4,115.0,8.4
+TF main,TF_RealAWS_GLM53F,GLM-5.3-Flash,250,246,25.2,57.6,80.8,93.2,98.4,3.7,3.0,7.0,25.2,187.0,10.4
+TF main,TF_RealAWS_Gemini38F,Gemini-3.8-Flash,250,249,55.6,82.8,94.4,99.2,99.6,2.16,1.0,5.0,55.6,82.0,5.4
 TF main,TF_RealAWS_Opus55,Claude-Opus-5.5,250,250,76.4,95.6,98.4,99.6,100.0,1.42,1.0,2.0,76.4,13.0,3.1
 TF main,TF_RealAWS_OpenCode_DSV4F,OpenCode+DSV4F,250,242,53.6,84.0,89.6,95.2,96.8,2.13,1.0,4.0,53.6,25.0,11.0
 TF main,TF_IaCEval_DSV4F_LintOnly,DSV4F IaC-Eval (lint-only),372,363,30.9,59.4,83.3,96.2,97.6,3.23,3.0,6.0,30.9,103.0,9.8

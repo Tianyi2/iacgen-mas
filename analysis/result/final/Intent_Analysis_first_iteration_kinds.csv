@@ -1,0 +1,13 @@
+model,stage,all_of,any_of,attr,exists,ref
+Claude-Opus-5.5,IaCGen-MAS final,5,11,15,4,2
+Claude-Opus-5.5,IaCGen-MAS first iteration,3,6,9,1,0
+Claude-Opus-5.5,Zero-shot,3,7,3,0,1
+DeepSeek-V4-Flash,IaCGen-MAS final,4,38,61,39,5
+DeepSeek-V4-Flash,IaCGen-MAS first iteration,9,40,79,49,13
+DeepSeek-V4-Flash,Zero-shot,4,18,34,16,7
+GLM-5.3-Flash,IaCGen-MAS final,5,31,64,42,8
+GLM-5.3-Flash,IaCGen-MAS first iteration,14,47,90,69,32
+GLM-5.3-Flash,Zero-shot,8,49,80,32,18
+Gemini-3.8-Flash,IaCGen-MAS final,6,14,22,17,1
+Gemini-3.8-Flash,IaCGen-MAS first iteration,6,12,28,31,12
+Gemini-3.8-Flash,Zero-shot,9,13,22,25,9

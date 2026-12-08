@@ -1,0 +1,29 @@
+lang,system,model,all_of,any_of,attr,exists,ref
+CFN,IaCGen,DeepSeek-V4-Flash,11,41,47,41,27
+CFN,IaCGen + gate,DeepSeek-V4-Flash,15,36,64,45,6
+CFN,IaCGen-MAS,Claude-Opus-5.5,5,11,15,4,2
+CFN,IaCGen-MAS,DeepSeek-V4-Flash,4,38,61,39,5
+CFN,IaCGen-MAS,GLM-5.3-Flash,5,31,64,42,8
+CFN,IaCGen-MAS,Gemini-3.8-Flash,6,14,22,17,1
+CFN,IaCGen-MAS without Retriever,Claude-Opus-5.5,7,17,18,8,2
+CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,13,66,70,41,9
+CFN,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,9,33,42,31,7
+CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,8,34,38,13,13
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,7,19,37,25,6
+CFN,Zero-shot,Claude-Opus-5.5,3,7,3,0,1
+CFN,Zero-shot,DeepSeek-V4-Flash,4,18,34,16,7
+CFN,Zero-shot,GLM-5.3-Flash,8,49,80,32,18
+CFN,Zero-shot,Gemini-3.8-Flash,9,13,22,25,9
+TF,IaCGen-MAS,Claude-Opus-5.5,0,40,1,4,1
+TF,IaCGen-MAS,DeepSeek-V4-Flash,4,53,23,25,4
+TF,IaCGen-MAS,GLM-5.3-Flash,2,49,15,17,4
+TF,IaCGen-MAS,Gemini-3.8-Flash,1,18,4,3,0
+TF,IaCGen-MAS without Retriever,Claude-Opus-5.5,7,68,12,21,13
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,1,85,27,34,9
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,13,80,22,10,12
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,2,56,15,14,7
+TF,OpenCode + Validator,DeepSeek-V4-Flash,3,68,24,20,4
+TF,Zero-shot,Claude-Opus-5.5,1,10,1,1,0
+TF,Zero-shot,DeepSeek-V4-Flash,2,18,1,0,0
+TF,Zero-shot,GLM-5.3-Flash,5,25,1,9,2
+TF,Zero-shot,Gemini-3.8-Flash,0,29,1,6,0

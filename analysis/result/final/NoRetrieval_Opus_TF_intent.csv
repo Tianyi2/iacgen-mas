@@ -1,0 +1,5 @@
+model,measure,rows,mas,without,mas_pct,without_pct,only_mas,only_without,p,only_mas_mas_first,only_mas_both_first,only_without_without_first,only_without_both_first,mas_on_both_first,without_on_both_first,both_first,both_first_differ
+Claude-Opus-5.5,strict,250,222,212,88.8,84.8,23,13,0.13249816396273675,20,9,8,4,158,153,167,13
+Claude-Opus-5.5,joint,250,222,207,88.8,82.8,25,10,0.016673847800120715,22,9,8,4,158,153,167,13
+DeepSeek-V4-Flash,strict,250,207,193,82.8,77.2,39,25,0.10342187831608088,14,1,4,3,38,40,41,4
+DeepSeek-V4-Flash,joint,250,206,188,82.4,75.2,41,23,0.0327657590988232,15,1,4,3,38,40,41,4

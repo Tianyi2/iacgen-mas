@@ -1,0 +1,13 @@
+model,arm,row_number,iterations,security_failing,most_common,most_common_count
+Claude-Opus-5.5,Without Retriever,363,15,15,AWS-0132,15
+Claude-Opus-5.5,Without Retriever,127,15,15,AWS-0104|AWS-0164,15
+Claude-Opus-5.5,Without Retriever,359,15,15,AWS-0132,15
+DeepSeek-V4-Flash,IaCGen-MAS,201,15,13,AWS-0053|AWS-0054|AWS-0104,7
+DeepSeek-V4-Flash,IaCGen-MAS,184,15,3,AWS-0104|AWS-0130|AWS-0132|AWS-0164,1
+DeepSeek-V4-Flash,IaCGen-MAS,144,15,1,AWS-0132,1
+DeepSeek-V4-Flash,IaCGen-MAS,249,15,1,AWS-0164,1
+DeepSeek-V4-Flash,Without Retriever,184,15,5,AWS-0104,5
+DeepSeek-V4-Flash,Without Retriever,161,15,0,,0
+DeepSeek-V4-Flash,Without Retriever,148,15,0,,0
+DeepSeek-V4-Flash,Without Retriever,120,15,6,AWS-0086|AWS-0087|AWS-0091|AWS-0093,5
+DeepSeek-V4-Flash,Without Retriever,3,15,9,AWS-0053,7

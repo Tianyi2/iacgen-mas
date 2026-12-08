@@ -1,0 +1,471 @@
+condition,lang,row_number,final_validation_passed,difficulty,template_source,intent_status,eval_mode,candidate_key,eval_warnings,n_checks,n_pass,n_core,n_core_pass,n_extra,n_extra_pass,intent_strict,core_score,intent_score,extra_score,resource_score,attribute_score,relationship_score,output_score,failed_checks,failed_extra,error
+zeroshot-Opus55,tf,0,True,1,csv,evaluated,plan,6171ab67ae33ca9d061975939dbce100d13b77be760dc2235778df1cb445fac6,,13,13,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,1,True,1,csv,evaluated,plan,d421ba25c4ec248b951e59b3d0ec01c539ba92a054890b7a416d1fd1a0b1caf3,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,2,True,1,csv,evaluated,plan,3ffad535daffd0e7af7e24d86f0912c40250cf950da3795ac5a24b95acab44a6,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,3,True,1,csv,evaluated,plan,19be122ec59c3af70502489f6be9689438f3c93d56e43dfe98b9cb3277466aa2,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,4,True,1,csv,evaluated,plan,1dc98d4f4875fbb8541485c0b66b19ce7c6af7afec465e1770451970707e5951,,4,4,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,5,False,1,csv,evaluated,plan,fb157b387b2bd40336277f1a010cf33352cb0a0c92625d4c53ddd67b54aa2899,,10,10,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,6,False,1,csv,evaluated,plan,ed9de2b094e71cf698158578df8b5996a476027d4503a42b8aeb48bd82ce7b98,,7,7,7,7,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-Opus55,tf,7,False,3,csv,evaluated,plan,40ed98151df8c9a3644fbc7c5efee69acdd36b87433a8d34266a66e55c7f9b7e,,12,12,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,,,,,
+zeroshot-Opus55,tf,8,True,1,csv,evaluated,plan,4fcae35bd161dcae2fbbd80c1f9eddd313780ca71180612520497caf9328313d,,19,19,19,19,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,10,True,1,csv,evaluated,plan,08f1a12b9c802c607b4c3ef59067a99cb2050f11f2d0ff477d75282d3e38c75c,,6,6,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,11,True,1,csv,evaluated,plan,d978974bda95a7f37568ebd3f52c41b9cd95beae476088650358179e7f35e8fa,,11,11,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,12,True,1,csv,evaluated,plan,042586d2390fcbfb4991ca9085ef69a44abb8c934f06e2b548d8d08c9f019ebd,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,13,True,1,csv,evaluated,plan,ff02403f97ada019495c761685724a0e6ca88db80fccc647f50a3918ade2fbc1,,14,14,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,14,True,1,csv,evaluated,plan,b77c5f61ccf6226f17e6306844749eae913d494bf29f6b3107847c656653a2fd,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,15,True,1,csv,evaluated,plan,417b8d90c037dc472ade2009d72b022f2282bd39c981b617d53059798a1bd508,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,16,True,1,csv,evaluated,plan,37e515e3a1e5a3dedbfeeedafcc7616070a6f5c34ab3c61d6e6439637fc9d8c2,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,17,True,1,csv,evaluated,plan,3550b1604212ace37f63f6560b6fe752202d405051598e630ab2a40f0eb517de,,14,14,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,18,True,1,csv,evaluated,plan,b948d1d3dcab73554266c7b958c0614bfe94c2288b0d52c04f8aa9843018a4a7,,14,13,4,4,0,0,True,1.0,0.9285714285714286,,1.0,0.8333333333333334,,,tag_app,,
+zeroshot-Opus55,tf,19,True,1,csv,evaluated,plan,1438cf93f724f4ecd8b0181a9bd0af93b88912f8ba99aa97a0dbd808eca80b8c,,20,20,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,20,True,1,csv,evaluated,plan,b0e97c06b61067ae210c0de7a0c15874061a285dc0898925306bf06b9975f613,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,21,True,1,csv,evaluated,plan,cdf2bcbbe3995036c7ce6219a77f3e707246c731e72dfc226dd42bd8cd99314d,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,22,True,1,csv,evaluated,plan,132a3da33589d6724837efa19e0712c2e779beb952bb2ebc0d47d26e859470d4,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,23,False,1,csv,evaluated,plan,77712d88f5d1c6acdff73820856550a6671c659edcc39fab95df740f061efc73,,15,15,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,24,True,1,csv,evaluated,plan,f337532ac85a44bf6b2ef149cbd1b4f3e6f199617f43f80622331ef08abd61e9,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,25,True,1,csv,evaluated,plan,38bec98d6c247fed0bace10c6439150d1d218f599aeda78aa2fb75524ba171f7,,21,21,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,26,True,1,csv,evaluated,plan,e96933ccbe2fdb1d102ef197b43ada7fedb22a85240108ec24407f916e1ed16c,,10,10,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,28,True,1,csv,evaluated,plan,486904090f3bb79044e9e540dac9995f8fc873f89a4b2ba26581d5b33a801635,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,30,True,1,csv,evaluated,plan,b46f5a21af03f860f8394d5604a7b744a5995f49dcd70422d5e447da0a123b91,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,31,True,1,csv,evaluated,plan,9c45a35b96606098588a975adc7ebc2d111a8ca3af6636e870d7f9596e68083b,,16,16,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,33,False,1,csv,unevaluable,,,,8,0,8,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket;versioned;kms_encrypted;public_block;public_block_bucket;lock_table;hash_key;hash_key_string,x_billing_on_demand;extra_type_aws_kms_key,"plan: Error: No value for required variable
+
+  on main.tf line 22:
+  22: variable ""state_bucket_name"" {
+
+The root module input variable ""state_bucket_name"" is not set, and has no
+default value. Use a -var or -var-file command line argument to provide a
+value for this variable.
+"
+zeroshot-Opus55,tf,34,True,2,csv,evaluated,plan,a901db221368e6197cefc33277399a8c5083dacac0c32e302a456c2a80c486cb,,13,13,12,12,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,35,True,1,csv,evaluated,plan,a5f664de0c17f6bf46b26a41f19eb3a69213f8fc051036d761bdea8bba5d60b5,,7,7,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,36,True,1,csv,evaluated,plan,e99dd15ad0890059dd4b8dba65cb230f7e6c5e1af937fb83b3c664a51b315ed2,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,37,True,1,csv,evaluated,plan,bc0108f500922921cd2212252990ee8a2316245678813a3866bb6637796c647d,,7,7,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,38,True,1,csv,evaluated,plan,9b6df8145eebf954db88a73b4eb1ab9f0ce2562e550ff5f287c511f7188f6ab5,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,39,True,1,csv,evaluated,plan,a9df45247f4534cc53ba75c31dfe2491eecf25b9280ab69c9d5bd9724e1d2b01,,8,8,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,40,True,1,csv,evaluated,plan,39f6bcb7395753c3eb94ab2a7af5cf108929e809aecbf584bae50f3fa11c2f04,,11,11,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,41,False,1,csv,evaluated,plan,7ff15a1a93c6e334af8412afd03046781e9d99734bd59739aec550718c519abd,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,43,False,2,csv,unevaluable,,,,11,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,s3_bucket;s3_versioning;sse_kms;kms_key;sse_uses_key;kms_rotation;public_access_blocked;ddb_named;ddb_pay_per_request;ddb_hash_key;ddb_hash_key_string,,"plan: Error: No value for required variable
+
+  on main.tf line 22:
+  22: variable ""state_bucket_name"" {
+
+The root module input variable ""state_bucket_name"" is not set, and has no
+default value. Use a -var or -var-file command line argument to provide a
+value for this variable.
+"
+zeroshot-Opus55,tf,45,True,2,csv,evaluated,plan,07189abeb55152f05302427170a58c9697eb522e5da67de570e545a75c2c899a,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,46,True,2,csv,evaluated,plan,eae34b3dedb6c5be7a18b4fc0887b107aa62b9e19155c1704b0e70f9778d9558,,12,12,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,47,True,2,csv,evaluated,plan,c2edea88f5fe0fc3edc934e922b17a6ac3f69ffc77a0c5664dfed470d03c47a2,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,48,False,2,csv,unevaluable,,,,9,0,6,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,role;instance_profile;profile_uses_role;trust_ec2;trust_assume_action;trust_partition_aware;inline_policies_supported;managed_policies_supported;policies_configurable,,"plan: Error: No value for required variable
+
+  on main.tf line 12:
+  12: variable ""name"" {
+
+The root module input variable ""name"" is not set, and has no default value.
+Use a -var or -var-file command line argument to provide a value for this
+variable.
+"
+zeroshot-Opus55,tf,49,False,2,csv,evaluated,plan,a1d5ccfd25737f8850bdba94f5b5f7fbd0e9bd6b39ad657ab71f5ed816d263e3,,12,12,8,8,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,public_no_auto_ip,
+zeroshot-Opus55,tf,50,False,2,csv,unevaluable,,,,5,0,4,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,role_exists;trust_restricted_to_accounts;prometheus_query_policy;policy_attached_to_role;cloudwatch_metrics_access,,"plan: Error: No value for required variable
+
+  on main.tf line 28:
+  28: variable ""monitoring_account_ids"" {
+
+The root module input variable ""monitoring_account_ids"" is not set, and has
+no default value. Use a -var or -var-file command line argument to provide a
+value for this variable.
+"
+zeroshot-Opus55,tf,51,True,2,csv,evaluated,plan,090b10ba47649466dbcf74963490fdc83f046748a870505f8b7a551767cd97da,,12,12,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,52,False,2,csv,evaluated,plan,0fd6d38a3bd503c3ad1713dc69550f7725d5e67a1f57bc09dfc68d09fa03385e,,10,10,9,9,8,5,True,1.0,1.0,0.625,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
+zeroshot-Opus55,tf,53,False,2,csv,unevaluable,,,,8,0,5,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,ecr_repo;aes256_default;optional_kms;repo_policy;repo_policy_on_repo;repo_policy_pull;lifecycle_policy;lifecycle_on_repo,scan_on_push;immutable_tags;kms_rotation;extra_type_aws_kms_alias,"plan: Error: No value for required variable
+
+  on main.tf line 12:
+  12: variable ""repository_name"" {
+
+The root module input variable ""repository_name"" is not set, and has no
+default value. Use a -var or -var-file command line argument to provide a
+value for this variable.
+"
+zeroshot-Opus55,tf,54,False,2,csv,unevaluable,,,,5,0,4,0,0,0,False,0.0,0.0,,0.0,,0.0,,sqs_queue;fifo_optional;access_policy;policy_send_message;policy_principal,,"plan: Error: No value for required variable
+
+  on main.tf line 40:
+  40: variable ""name"" {
+
+The root module input variable ""name"" is not set, and has no default value.
+Use a -var or -var-file command line argument to provide a value for this
+variable.
+"
+zeroshot-Opus55,tf,56,True,2,csv,evaluated,plan,5250e3bef1927e9063d697bbd908b78b8f43d77a8b26a83887042d221a2f6468,,11,6,5,4,1,1,False,0.8,0.5454545454545454,1.0,1.0,0.4444444444444444,,,deletion_protection_var;kms_key_var;force_destroy_var;peering_clusters;peering_timeout,,
+zeroshot-Opus55,tf,60,False,2,csv,unevaluable,,,,22,0,11,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket;bucket_name_param;object_lock_param;tags_param;force_destroy_default;block_public_access;pab_on_bucket;kms_key;default_encryption_kms;encryption_uses_cmk;encryption_on_bucket;bucket_policy_declared;policy_document;policy_conditional;policy_on_bucket;policy_uses_document;stmt_sid;stmt_actions;stmt_effect;stmt_resources;stmt_principals;policy_id_version,kms_rotation,"plan: Error: No value for required variable
+
+  on main.tf line 12:
+  12: variable ""bucket_name"" {
+
+The root module input variable ""bucket_name"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+"
+zeroshot-Opus55,tf,61,True,2,csv,evaluated,plan,42ec85195b694dbfba402da9eb4dd416288d8f59990fe94c89656e5ba371b046,,18,18,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,62,True,2,csv,evaluated,plan,ffd15a31685c3aaf55707134575008d523c3ab577b8a59d99ab5dc0b7b424842,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,63,True,2,csv,evaluated,plan,8f1203102ca657e3e5c9ee9da55a098ff7a4887bc2d7faf71c42fb364e772ca8,,7,7,4,4,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,66,True,2,csv,evaluated,plan,e6353935405537a3a93950d39be9c45b26b1d74827283517009faa026874c457,,12,12,9,9,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,67,True,2,csv,evaluated,plan,46e1ac3c18f341357fd3de96d3a68fcee855c6a69dfecf8542a26d9502146ad4,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,72,True,2,csv,evaluated,plan,5683b5590d9866134d9391ef6f8ee8d0fd0ce37da0f3421f96079c83365b5fb1,,22,22,15,15,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,74,False,2,csv,evaluated,plan,9ed0d94edf225e4540af6892f9871dfe3f62fedc3996b91bf10a589c494ee99a,,18,18,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,75,False,2,csv,evaluated,plan,b2294116392eb3665cc2695ef32a9b27b16d89ca7164ba7b3cc3cf754569a1ab,,9,9,6,6,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,76,False,2,csv,evaluated,plan,2e686a242793d52315f5c3ca89f4e28bb44a34de63e7b30c45b62935b1ee57d5,,16,16,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,77,True,2,csv,evaluated,plan,601aaf573627a8a809fef596dca3a9d02cd6985724192caab8c27a24517860bc,,13,13,12,12,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,lock_grace,
+zeroshot-Opus55,tf,79,True,2,csv,evaluated,plan,fc9d483bfcd805bc75839d7a57d44f86ca06ba88609aeeb612d4d46f4c494053,,8,8,6,6,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-Opus55,tf,80,True,2,csv,evaluated,plan,2a51c3d08f26890da98974994c46ac2d4c77bb4385b79a93776eb417e27519aa,,20,20,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,81,True,2,csv,evaluated,plan,7365e48de2d26144cb3832d431e764b583e54fdf261570f468b10e5c96e55009,,14,14,13,13,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,82,False,2,csv,evaluated,plan,35382ed1d2730b95f0e83392cf400169a41a315ff92d0d314eafdd8bb48da46b,,16,16,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,83,True,2,csv,evaluated,plan,f374918bc6a01104dcbf00c7f92651d2f2cc10e55f90c5dc267efe73c3e18f6c,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,84,True,3,csv,evaluated,plan,3272f69c9fb8bd598c9ee85db230f0db6ca1865b77fb383390586c761cd3c6b5,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,85,False,3,csv,unevaluable,,,,21,0,9,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,topic;subscription;kms_key_declared;key_deletion_7;key_rotation;key_policy_logs;key_policy_root;alias_prefix;alias_target_key;topic_uses_created_key;topic_kms_configured;topic_provided_key_input;topic_policy_optional;feedback_application;feedback_http;feedback_lambda;feedback_sqs;feedback_firehose;fifo_settings;subscription_params;subscription_dynamic,subscription_refs_topic,"plan: Error: No value for required variable
+
+  on main.tf line 26:
+  26: variable ""name"" {
+
+The root module input variable ""name"" is not set, and has no default value.
+Use a -var or -var-file command line argument to provide a value for this
+variable.
+"
+zeroshot-Opus55,tf,86,True,3,csv,evaluated,plan,a72e7df323e6a73a2d15e32ced0778b65eb29d4c3aa1fb0bb32e6ec720a26f26,,18,18,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,89,True,3,csv,evaluated,plan,381120d037d0c130e3de115120560dec31a073eba0940e081297bce198860409,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,90,True,3,csv,evaluated,plan,85d2505e1843a93201074feb8e0733824a1540fc5a916c226e8fad9b440db8ef,,33,33,13,13,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,91,True,3,csv,evaluated,plan,899650e53fce092b08892ac0848c80d5274c169524aa8661ab399212afa64811,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,92,True,3,csv,evaluated,plan,6922af3997650c2df8a82d0b35096eb6481de29da9e423ccf8d9178ee7a58f0a,,23,23,11,11,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,93,True,3,csv,evaluated,plan,efe69bb3c08c2f67c1c97877f216df4dd228ccdd0e4098fa0fc126c001a6828b,,24,24,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,94,True,3,csv,evaluated,plan,4f07055ce558e742c7215085dbf6063da3e4ef88eab258e991d902d2fad2a2e7,,15,15,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,95,True,3,csv,evaluated,plan,bd161e94610d1cd94ee251d7aea69d33d5fcc63826ae86481aa162852fe42833,,14,14,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,97,True,3,csv,evaluated,plan,17f375b1722360c8d9c7244d757a96ad5dc82b9b1565571b0e9781783169ef89,,18,17,7,7,0,0,True,1.0,0.9444444444444444,,0.75,1.0,1.0,,collection_inputs_empty,,
+zeroshot-Opus55,tf,98,False,3,csv,unevaluable,,,,28,0,22,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,role;role_prefix;role_principal;role_policy;vault;vault_name;vault_kms;vault_job_tag;vault_policy;plan;plan_name;plan_job_tag;rule_name;rule_vault;start_window;completion_window;rule_tags;cold_storage;delete_after;copy_action;selection;selection_name;selection_role;selection_plan;selection_condition;selection_tag;notifications;notify_events,,"plan: Error: No value for required variable
+
+  on main.tf line 12:
+  12: variable ""name"" {
+
+The root module input variable ""name"" is not set, and has no default value.
+Use a -var or -var-file command line argument to provide a value for this
+variable.
+"
+zeroshot-Opus55,tf,101,True,3,csv,evaluated,plan,6e701fb448aea3898482b6389d9e16fd287c83465873f98f311aaa88105057c6,,33,33,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,103,True,3,csv,evaluated,plan,33a61756ce00cd484ff44d003d7ec798b6329dfd31d3226cdd70a482bc637ba8,,15,15,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,104,True,3,csv,evaluated,plan,631fae9b669689a11457b8b558d8680affbb6d92d8daf54affac2ff87f08bd60,,28,28,24,24,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,106,True,3,csv,evaluated,plan,b85828b132b384cccff9c906cf9191e1838f7f05e2f5a9fd308f33f9605beee1,,23,22,11,11,0,0,True,1.0,0.9565217391304348,,1.0,0.9285714285714286,1.0,,rem_actions,,
+zeroshot-Opus55,tf,109,True,3,csv,evaluated,plan,0b39ed43471935e79cba6a2034683648074222a09b0d08b57421c4929249b340,,28,28,21,21,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,111,True,3,csv,evaluated,plan,f490ca286a9a3f0ba50d26fbe009fd23c547e65aa3acb5c5e758ddfd141a31cc,,38,38,17,17,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,112,True,3,csv,evaluated,plan,5e60dec5b7740e71f360d5ba87c1f320edd33010d86ed34e91aa9f7b9298cfd2,,24,24,19,19,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,114,True,3,csv,evaluated,plan,61df4574ead9b8ab06657c73db6d6af8da39220f45bdfdb1561b6ef5813d8886,,20,20,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,115,True,4,csv,evaluated,plan,626c98d522144fa6f06ede830bf4f049eda986554f7a34a0ee278ba16724e17a,,41,41,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,119,True,3,csv,evaluated,plan,a30ce9ba66f30450769043d11def9b787f9a3519bae3734eff2192ab6eb5d30f,,25,25,17,17,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,120,False,3,csv,evaluated,plan,8c153e90c414865917ba51252136602df49a246c1a4f64fd9373706c2ee033be,,32,31,8,8,2,2,True,1.0,0.96875,1.0,1.0,0.9285714285714286,1.0,,feat_grants,,
+zeroshot-Opus55,tf,121,True,3,csv,evaluated,plan,17512542544021646d3e553227344ac79ce34d40887eeab4a45ed88ce6657e00,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,122,True,3,csv,evaluated,plan,0cf07da3fbc0408cd67f4a75dae5b7629f462749b093360577fed58ce9f44f30,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,123,True,3,csv,evaluated,plan,25f9999c757f9bb9806842ed1c90178fae465b64108f75ccbd5623a6469a4770,,41,41,24,24,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,124,True,3,csv,evaluated,plan,5656953ae4942c3c3c4fa6f122603d0a676b309371ccfe6eb2ff52bd0ca5829f,,19,19,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,127,False,3,csv,evaluated,plan,033a196594d90388eb762042b4f76fd65902c32c7268b1615177cfc40770d9cd,,17,17,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,128,False,3,csv,evaluated,plan,c65fa8c24eb415bef86f2dbcd98de8fdf192d7a05e91950c4f63a50112d653ad,,22,22,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,129,True,4,csv,evaluated,plan,f0a5489c1c9855c23278c363b3f4839851f75a7167a61fa9ec6e96d4e09ab55c,,21,20,14,14,3,2,True,1.0,0.9523809523809523,0.6666666666666666,0.6666666666666666,1.0,1.0,,daily_plan_toggle,extra_type_aws_kms_key_policy,
+zeroshot-Opus55,tf,130,True,4,csv,evaluated,plan,b167c0fc3b3a5d02d50d7040911f6fed1145d78e1d52a266bce439990bcae2cf,,25,25,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,131,True,4,csv,evaluated,plan,79d605685a85f9dd6fe6dd6199dd07c8f1a2b2a08fa7f10766dd3e4ea19af396,,19,19,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,132,True,4,csv,evaluated,plan,32e3bebae452551bf23dfa8179c1e3eca5f36a15f4a265e62a528f6b3956bca6,,26,26,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,137,True,4,csv,evaluated,plan,f12023dc469a08e070d3e3d2ffe6341ecad0e1340af7cf0af77030c472cf7e2e,,26,26,11,11,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,138,False,4,csv,evaluated,plan,3ca52d472593adca9328a5b1deddb05ccff26531fb2fe2fc04dc468a75622dbd,,25,25,12,12,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,139,True,4,csv,evaluated,plan,3fa3a2e022b0334e04f94596d39d1a779381355ab82a8fc1ae26f224ccfeb054,,17,17,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,142,True,4,csv,evaluated,plan,eb2961df443be7894efe3efd0d8cb5ef995fbcec05ee47db67d784e2489448ca,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,143,False,4,csv,unevaluable,,,,20,0,9,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vault_exists;vault_optional_kms;vault_optional_policy;vault_lock_min_retention;vault_lock_optional_bounds;vault_notifications;notification_flag_default_false;notification_failure_events;account_type_default;backup_role_prefixed;backup_role_managed_policy;plan_name;plan_targets_vault;rule_windows;rule_lifecycle;rule_recovery_point_tags;rule_copy_actions;tag_selection;selection_uses_backup_role;resource_selection_supported,,"plan: Error: No value for required variable
+
+  on main.tf line 12:
+  12: variable ""backup_name"" {
+
+The root module input variable ""backup_name"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+"
+zeroshot-Opus55,tf,144,False,4,csv,unevaluable,,,,18,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,config_role;config_role_managed_policy;role_name_petname_fallback;snapshot_bucket_force_destroy;role_bucket_write_permission;role_sns_publish_inline;recorder_all_supported;recorder_uses_role;delivery_prefix;delivery_to_bucket;delivery_to_topic;topic_cmk_rotation;eleven_rules;rules_aws_managed;named_rules_with_identifiers;rules_24h_frequency;required_tags_keys;required_tags_scope_s3,,"init: Initializing modules...
+- naming in
+
+Error: Unreadable module directory
+
+Unable to evaluate directory symlink: lstat modules: no such file or
+directory
+
+Error: Unreadable module directory
+
+The directory  could not be read for module ""naming"" at main.tf:47.
+"
+zeroshot-Opus55,tf,145,True,4,csv,evaluated,plan,2ff7d5e7d1d39cce213e1c460edc4e03c274350ac6e954a8f9050c7917e332a4,,28,28,23,23,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,146,False,4,csv,evaluated,plan,13bce438c44bb398a5dbda3fa81c8d2f7e1f76fb40085f7eb411ca4a63e4074a,,28,28,18,18,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,147,False,4,csv,evaluated,plan,1646f9a87eb549dda92953c8c812d7773d61f18ff58ffe983fcede20de24f562,,36,36,33,33,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,148,True,4,csv,evaluated,plan,796d375ac4b5220bf73c5b912040450a7d455b97fa363d5acaf50805f7518e32,,41,41,30,30,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,149,True,4,csv,evaluated,plan,ecbeb6c889ce94513c3422070e6991c994f4c983a180ddbcf0059bb5ca99cf92,,39,38,22,21,2,2,False,0.9545454545454546,0.9743589743589743,1.0,1.0,0.9,1.0,,cleartext_policy_deny,,
+zeroshot-Opus55,tf,150,True,4,csv,evaluated,plan,d7a31268a372f38380a6f840a7d1dce310886177369589eeb2f0cd6173a86bcb,,23,23,11,11,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-Opus55,tf,152,True,4,csv,evaluated,plan,2c48b2b907284330de7f790af743e6f7954902533f6666d316ff171e8b91beb0,,28,28,21,21,8,2,True,1.0,1.0,0.25,1.0,1.0,1.0,,,extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_nat_gateway;extra_type_aws_route;extra_type_aws_route_table;extra_type_aws_route_table_association,
+zeroshot-Opus55,tf,154,True,4,csv,evaluated,plan,9f921ff05071117db3dc697c54b0f555cf54f7c4e391953960a5c99ec6d37d52,,31,31,24,24,5,5,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,155,True,4,csv,evaluated,plan,e49c5307f027aa70e8b10f24c80fb61aa35b60329f61498f3b5f88d4484b3362,,24,24,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,156,False,4,csv,evaluated,plan,73c2b1ec9b43cc83ea882259493a4ea7c053b1c2b40c75d5f0fc2306a598d09e,,43,43,20,20,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,158,True,3,csv,evaluated,plan,89a1dfac21e354cf7ba4e445f0935bd767a4311605a7321d1783dcf6464434a3,,32,32,26,26,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,159,True,4,csv,evaluated,plan,c752935296b4af5c1b9ce3ac6b5643c728a3d635b847b16e030709e72bc025e7,,23,23,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,160,True,4,csv,evaluated,plan,891bcebab22be7232feb400d9a046a8c42e11b396a3c176524c31c3475933c4f,,30,30,13,13,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,161,True,4,csv,evaluated,plan,c0cace81856f020818b3aada6f0cd2a19d4d9c41fa19722cd9922b53859ede4a,,21,21,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,163,False,4,csv,evaluated,plan,379d8ac6421c861b5b27c3a2916a9084b2932227945e8f7a659b36dba076c669,,28,26,19,19,2,0,True,1.0,0.9285714285714286,0.0,0.8888888888888888,1.0,0.8571428571428571,,public_assoc;private_rt_gated,x_lifecycle;x_iface_dns,
+zeroshot-Opus55,tf,164,True,5,csv,evaluated,plan,095d22d5fae909b7c5e28a284aea0eb05e3cd85afb22568d96e385cb8125a824,,26,26,15,15,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,165,True,5,csv,evaluated,plan,1fd6bf81c716c548316ff670b73c26704ae5e54b6f33953deb69c609aa028c35,,24,24,18,18,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,166,True,5,csv,evaluated,plan,90e05000ccb5d15dd6012fc94ac08dcc807599b9531938d972996b33028b172f,,22,22,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,167,True,5,csv,evaluated,plan,f72dcf5cca69e82e871a4261d99749d0dac6f63c81d6cb016ec4d13c10186f49,,26,25,14,13,4,3,False,0.9285714285714286,0.9615384615384616,0.75,0.95,1.0,1.0,,sse_none_disables,x_bucket_key_off,
+zeroshot-Opus55,tf,168,True,5,csv,evaluated,plan,71deedf1b33457682aa0d08a33888ea257329357dbc74ab9011577aec19814ff,,29,29,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,169,True,5,csv,evaluated,plan,b5f1354e28a5a5c00f0bb25cd43d8830c2a33ddb68a9c91619a43b542688b5ed,,21,20,11,10,0,0,False,0.9090909090909091,0.9523809523809523,,1.0,1.0,0.9166666666666666,,admin_group_assume_admin_mfa,,
+zeroshot-Opus55,tf,170,True,5,csv,evaluated,plan,c5ef798f665deed51a1d1c298cd83e8fc634895fcaabff7be342b730afd54cfc,,43,43,36,36,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,172,False,5,csv,evaluated,plan,91d2a339ddd154d7b3573d8fdfcb324cb1da1e8e996164dd1c3a2f899ab417a2,,29,29,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,173,True,5,csv,evaluated,plan,84ee93fecff64e51a7988f183c102a1cd1b5d95c3f19647eafff1c75afbe0ada,,59,59,38,38,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,174,False,5,csv,unevaluable,,,,12,0,9,0,0,0,False,0.0,0.0,,0.0,,,,config_variable;artifact_and_cache_buckets;default_pipeline_role;default_pipeline_role_permissions;codestar_connections;pipelines_declared;event_rules_and_targets;event_role_name_prefix;event_role_start_pipeline;event_target_wiring;trigger_cron;trigger_custom_pattern,,"init: Initializing modules...
+- approval in
+- codebuild in
+- lambda in
+
+Error: Unreadable module directory
+
+Unable to evaluate directory symlink: lstat modules: no such file or
+directory
+
+Error: Unreadable module directory
+
+The directory  could not be read for module ""approval"" at main.tf:414.
+
+Error: Unreadable module directory
+
+Unable to evaluate directory symlink: lstat modules: no such file or
+directory
+
+Error: Unreadable module directory
+
+The directory  could not be read for module ""codebui"
+zeroshot-Opus55,tf,175,True,5,csv,evaluated,plan,42437a0f61f9d2a290ce39bfbbc58a131b8ee9bf22000b5543124f3764da0498,,35,34,18,18,6,4,True,1.0,0.9714285714285714,0.6666666666666666,0.9545454545454546,1.0,1.0,,eip_when_public,x_srv_force;extra_type_aws_iam_role_policy_attachment,
+zeroshot-Opus55,tf,177,True,5,csv,evaluated,plan,ced223bfe63c55b0f75735e43aede5fa198d025684bee0f0213c2d92079adc21,,39,38,16,15,3,3,False,0.9375,0.9743589743589743,1.0,1.0,1.0,0.6666666666666666,,sse_uses_key,,
+zeroshot-Opus55,tf,178,True,5,csv,evaluated,plan,ad21b46f47fd2c9307f66d58d6f92b66a5f8805d983e137b2988fdd2c6bcfbb8,,28,28,16,16,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,179,False,5,csv,evaluated,plan,d26f25f10636c2e3334540b5d4d17944deede27f888d48083b9a42f694a8bcc7,,13,13,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,182,False,5,csv,evaluated,plan,cd6061357e3202a3054bda12478adf274d58e2e779e41cc514c9c1889793d6f6,,24,24,19,19,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,183,True,5,csv,evaluated,plan,e0d24c3cc273d1f1310294c3f3214b620246176f7ecf887f7aa8471f821c8384,,14,13,7,7,0,0,True,1.0,0.9285714285714286,,1.0,1.0,0.0,,ssm_params_reference_tables,,
+zeroshot-Opus55,tf,184,False,5,csv,unevaluable,,,,42,0,35,0,6,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;subnet;subnet_single;igw;igw_vpc;routing_via_igw;subnet_no_auto_ip;asg;asg_uses_lt;lt;lt_ecs_ami;lt_imdsv2;lt_public_ip;ssh_admin_cidr;key_pair;fis_api_fault;fis_api_describeimages;fis_api_service_ec2;fis_ebs;fis_cpu;fis_terminate;fis_network;fis_network_subnets;fis_by_tag;fis_no_autostop;bucket;fis_logs_to_bucket;pab_all;sse_kms;kms_cmk;sse_uses_cmk;kms_allows_log_delivery;bucket_policy;bucket_policy_log_delivery;fis_role;fis_templates_use_role;fis_role_perms;ec2_role;instance_profile;instance_ecs_policy;instance_ssm_policy;lt_uses_profile,x_kms_rotation;x_asg_subnet;x_lt_sg;x_pab_bucket;x_sg_ssh_tcp;extra_type_aws_route_table_association,"plan: Error: No value for required variable
+
+  on main.tf line 56:
+  56: variable ""admin_cidr"" {
+
+The root module input variable ""admin_cidr"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+
+Error: No value for required variable
+
+  on main.tf line 66:
+  66: variable ""ssh_public_key"" {
+
+The root module input variable ""ssh_public_key"" is not set, and has no
+default value. Use a -var or -var-file command line argument to prov"
+zeroshot-Opus55,tf,185,True,5,csv,evaluated,plan,6c401e3778e3f915580c687d230c9ad7f3c7bd47296b0867235e35b354b6e776,,36,35,24,23,2,2,False,0.9583333333333334,0.9722222222222222,1.0,0.9230769230769231,1.0,1.0,,igw,,
+zeroshot-Opus55,tf,186,True,5,csv,evaluated,plan,e9f62f17dbecf856fc873c652a0112ca9f16cfee4ded6dc6c86bc5e803fe6f56,,24,23,10,10,0,0,True,1.0,0.9583333333333334,,0.9090909090909091,1.0,1.0,,apigw_auth_role,,
+zeroshot-Opus55,tf,187,True,5,csv,evaluated,plan,94111cdcde3f2a254526900f80febd74617a93da8e8c11a7665459bc64ac91ec,,35,35,28,28,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,188,False,5,csv,evaluated,plan,7eed2e08ce047e937d15675d1c45cf00efa94a2e478c8322aea0a40aeff33412,,32,31,20,19,2,2,False,0.95,0.96875,1.0,1.0,0.95,1.0,1.0,requester_pays,,
+zeroshot-Opus55,tf,189,False,5,csv,evaluated,plan,f0be813064ffb85698bde93e4cd04aff7b264164436b4e6fb741d1ded096de86,,15,15,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,190,False,5,csv,evaluated,plan,076df4cd920356b87adeb5a71140ab16f0f50035c594474507512e1401fca585,,23,23,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,192,True,5,csv,evaluated,plan,9d29f79980dc7776ce685dec30998127aac3372d514133337a908c7ea190dbfa,,55,55,37,37,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,extra_type_aws_iam_role_policy_attachment,
+zeroshot-Opus55,tf,193,True,5,csv,evaluated,plan,9f7fadc56e4892c5ed01b4e2773adda517bba95dee8ffa515754b8049a272215,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,194,True,5,csv,evaluated,plan,088cb9a0df6f3d0ca003d4662b4e4185cc561826e03e4994844d944f7ee192a2,,23,22,9,9,0,0,True,1.0,0.9565217391304348,,0.95,1.0,1.0,,authorizer_invocation_grant,,
+zeroshot-Opus55,tf,195,True,5,csv,evaluated,plan,529b8d48f946d8b0e20678daaac3d160d89f69f762de59d25960fb19b39bb06a,,24,24,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,197,True,2,csv,evaluated,plan,da4302d2b9593082e69c6ed839671a577229a03da3354e4fac85628cd70bd7b0,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,198,True,2,csv,evaluated,plan,93145d8e0c5e11194262d5b5629ece147579c074f7bd972f91a7a9998385f3bd,,7,7,2,2,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,199,True,4,csv,evaluated,plan,02668104cc1476bee65a2b500f83df8f2fa674af33dd5919fdc0481546ffd8af,,49,48,37,36,4,4,False,0.972972972972973,0.9795918367346939,1.0,1.0,0.9666666666666667,1.0,,kms_cf_decrypt,,
+zeroshot-Opus55,tf,200,False,5,csv,evaluated,plan,5b4b6eb2053f16af6d19fd65069cd8fc57c3c2f0fecdebf49c7b7eb18cc47534,,34,34,26,26,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_subnet_no_public_ip,
+zeroshot-Opus55,tf,201,False,5,csv,unevaluable,,,,53,0,35,0,7,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;four_subnets;two_azs;igw;two_route_tables;public_default_route;alb;alb_internal;alb_drop_headers;https_listener;https_forward_tg;acm_cert;self_signed;http_redirect;health_check_path;service;capacity_providers;capacity_weights;circuit_breaker;scaling_bounds;scaling_cpu;scaling_memory;task_fargate;nginx_image;app_port;db_env;rds_postgres;rds_small;rds_single_az;rds_encrypted;rds_in_private_subnets;rds_credentials;rds_db_name;ecr_repo;ecr_immutable;ecr_scan;ecr_lifecycle;ecr_lifecycle_untagged_14;oidc_provider;gh_role_web_identity;gh_role_sub;gh_account_param;gh_ecr_push;gh_register_taskdef;gh_passrole;gh_update_service;gh_list_describe;gh_cleanup;app_ingress_from_lb_only;db_ingress_from_app;egress_in_vpc;two_ecs_roles;exec_role_managed_policy,x_rds_private;x_listener_ssl_policy;x_tg_ip;x_vpc_dns;extra_type_aws_db_parameter_group;extra_type_aws_ecs_cluster;extra_type_aws_route_table_association,"plan: Error: No value for required variable
+
+  on main.tf line 84:
+  84: variable ""github_org"" {
+
+The root module input variable ""github_org"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+"
+zeroshot-Opus55,tf,204,True,4,csv,evaluated,plan,d0b3804735c850a107b8045fc4c78ced9baae4ccc87e111f2b93648ca9d98096,,35,33,22,20,1,1,False,0.9090909090909091,0.9428571428571428,1.0,1.0,0.9047619047619048,1.0,1.0,readtags_policy;readtags_action,,
+zeroshot-Opus55,tf,205,True,4,csv,evaluated,plan,caf4c9fdb222279ab87f50898aacfffc0f8ad95280fd8e697bddd36039c7de3d,,22,22,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,206,True,1,csv,evaluated,plan,26f1a849ee069143398374ce6f35957cd4a1e4d3810f0bfd515c0d15398ba89f,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,207,True,2,csv,evaluated,plan,1c9d1060ec791136daec458ce678b031ffbef71761eeba6d20381497e2d9a446,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,208,True,5,csv,evaluated,plan,2578318e905817be2e01bdd513e3330f412d4073dd2aae21e110bfafcdfa3787,,18,18,10,10,5,4,True,1.0,1.0,0.8,1.0,1.0,1.0,,,x_replica_key_rotation,
+zeroshot-Opus55,tf,209,True,3,csv,evaluated,plan,57dda584245cd8921cef6240621d3ecde5ca6749ae2f56bf7bb7bfe379c5e023,,16,16,8,8,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,,x_emr_policy,
+zeroshot-Opus55,tf,210,True,3,csv,evaluated,plan,93ea41ffd40c35441787aaf65a54417bd0635605c39497fdd45564bebd3e0886,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,211,True,3,csv,evaluated,plan,a2957ed9c7e11daf81be1d4f871e854a7841c7d335d33e3fd329080c1180a778,,14,14,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,212,False,3,csv,evaluated,plan,b6eac68e3d4542b2ddd9b2a88a2af47e67b8aea1237f285bacdee108ddffee9d,,23,23,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,213,True,3,csv,evaluated,plan,608d6b435c3a2d233efe4735262c1b2f9b8cc1a1f13731cb7ddbf43ad14ae8e4,,20,20,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,214,True,4,csv,evaluated,plan,6f4fc090b4fea03aa6125cd4e70c69e676e6ffe2cf07284744df630e7c23fb3b,,20,18,17,16,1,0,False,0.9411764705882353,0.9,0.0,1.0,1.0,0.5,,assume_policy_attached_to_superadmins;assume_policy_targets_role,x_role_attach_policy,
+zeroshot-Opus55,tf,216,True,4,csv,evaluated,plan,a8eb7893c1a0901e824310bc3986f5e2e9625788632fdb132b8bf31bb9f673f8,,20,20,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,217,True,4,csv,evaluated,plan,07e34eb600c7625620a059345e1c345d84d264d961117a04d3caf7cd8bf0dcad,,12,12,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,218,True,4,csv,evaluated,plan,d75c4525947b010c226992aea656f84d4439d3da0b796b49f5aecd164e5a04b3,,18,18,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,219,True,1,csv,evaluated,plan,eae72c3f604854fe5f35d0680b52f7193836c27a70aa1b37374e51bc570ae792,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,220,True,1,csv,evaluated,plan,10a35da0ae355c26dab881712229f3793ba62215639eaa855d8447900a1def08,,5,5,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,222,True,5,csv,evaluated,plan,de76ef13b4a5236b218be7c62dd3d4f8e8b21c39a117dd9fbfec187511388b75,,44,44,17,17,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,223,True,1,csv,evaluated,plan,c8584b4b1600decdf0760085d0c1094d16ba88c8011abeec02ac9a536f87e412,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,224,True,1,csv,evaluated,plan,b37d6b093a42561730808edc8ef22f03a26c295e13bf90a52fed5ecd0a7475be,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,225,True,1,csv,evaluated,plan,da52f7b1cfa6270e6133c56defac44f828f489eeb21cdbf02d0491a9c798c0ed,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,226,False,2,csv,unevaluable,,,,11,0,6,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,role;role_ec2_trust;profile;profile_role;policy;policy_assume;policy_attached;policy_role_arn;param_account;target_role_configurable;param_env,,"plan: Error: No value for required variable
+
+  on main.tf line 1:
+   1: variable ""resource_prefix"" {
+
+The root module input variable ""resource_prefix"" is not set, and has no
+default value. Use a -var or -var-file command line argument to provide a
+value for this variable.
+
+Error: No value for required variable
+
+  on main.tf line 6:
+   6: variable ""target_account_id"" {
+
+The root module input variable ""target_account_id"" is not set, and has no
+default value. Use a -var or -var-file command line ar"
+zeroshot-Opus55,tf,228,False,2,csv,evaluated,plan,4c4234f5dacc75cbec4f7e4b5ceae140d0f1952b6e0c604cd0ef24cb438815cc,,16,16,12,12,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,229,True,2,csv,evaluated,plan,9a271a4aa4e248547ee59e510eef1f49fc48e690720169ef95a061bae2bf0187,,10,10,7,7,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,230,True,4,csv,evaluated,plan,ade24230ecc2962c11963c25a3933c8d506863d37487b2f0371f3e19e831f4ba,,29,29,21,21,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,231,True,5,csv,evaluated,plan,91e438e97d1096b5e297480dfaa24546ed072a8dad02e6e7efd68b7187a8dcee,,19,19,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,232,True,4,csv,evaluated,plan,e916415cdc8f30cc270aee3a75ce7e52e43dae1bedadc14f6609c406a1d0e67f,,23,23,15,15,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,233,True,4,csv,evaluated,plan,9c590d06dc3db5709971c543198570f2892775364baaf5035361609a6ec367a7,,24,24,18,18,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_users_have_path,
+zeroshot-Opus55,tf,234,True,4,csv,evaluated,plan,47451b45c9ad0bcaad257cced76f0c92df8342cf9a053b2c5eba7c4663cd614a,,22,22,16,16,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,235,False,4,csv,evaluated,plan,0944e5a723916ca33033222855cbf9c5500267355a17c82c4919c95b94135007,,24,24,15,15,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,236,False,4,csv,unevaluable,,,,23,0,18,0,8,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_name_var;vpc_cidr;dns_hostnames;no_generated_ipv6;default_sg_deny_all;default_sg_no_egress;subnets_across_azs;subnets_in_us_east_1;nat_gateway;s3_gateway_endpoint;s3_endpoint_route_tables;s3_endpoint_default_route_table;ecr_dkr_endpoint;ecr_api_endpoint;logs_endpoint;ssm_endpoint;kms_endpoint;private_dns;endpoints_in_subnets;endpoint_sg_named;endpoints_use_sg;sg_ingress_443_self;sg_egress_443_self,nat_per_az;private_route_via_nat;vpc_dns_support;extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_network_acl;extra_type_aws_network_acl_rule;extra_type_aws_route_table_association,"plan: Error: Unsupported attribute
+
+  on main.tf line 179, in output ""gateway_vpc_endpoints"":
+ 179:   value       = module.vpc_endpoints.gateway_vpc_endpoints
+    ├────────────────
+    │ module.vpc_endpoints is a object
+
+This object does not have an attribute named ""gateway_vpc_endpoints"".
+
+Error: Unsupported attribute
+
+  on main.tf line 184, in output ""interface_vpc_endpoints"":
+ 184:   value       = module.vpc_endpoints.interface_vpc_endpoints
+    ├────────────────
+    │ module.vpc_endpoints is"
+zeroshot-Opus55,tf,238,True,5,csv,evaluated,plan,93467f05e7cb585af772d4aa2571b55e4ed35f8030834fff6e5501b06c11fc5a,,27,27,19,19,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,239,False,5,csv,unevaluable,,,,27,0,19,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,ebs_default_encryption;three_kms_keys;alias_compute;alias_observability;alias_storage;rotation_enabled;rotation_period_90;deletion_window_30;prevent_destroy;keys_root_access;compute_ec2;compute_autoscaling_grant;ebs_default_key_resource;ebs_default_key_ref;ebs_default_key_variable;obs_logs_context;obs_services;storage_services;image_block_public;snapshot_block_public;imds_required;imds_hop_limit;imds_toggle;serial_console_disabled;serial_console_toggle;emr_block_public;emr_toggle,x_imds_endpoint;x_imds_tags_off;x_ec2_source_account;x_cloudtrail_context,"plan: Error: No value for required variable
+
+  on main.tf line 12:
+  12: variable ""project_name"" {
+
+The root module input variable ""project_name"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+"
+zeroshot-Opus55,tf,240,False,5,csv,evaluated,plan,9c9f2e047a721c0e8a828fed3b0b2f72ab449cac46b09e3c6542246e71f82cd2,,31,31,19,19,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,241,False,5,csv,evaluated,plan,021bd679dca44db915a48d452892648fcf2e40d7097291e4b53bbd116b3ec867,,33,33,23,23,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,242,False,5,csv,evaluated,plan,caa3e3ee84b83eb34bd18fc5141bc03ca3f14bd0e4e7da88e87664573ad86971,,27,25,16,15,4,4,False,0.9375,0.9259259259259259,1.0,0.8571428571428571,1.0,1.0,,lifecycle_expire;replica_lifecycle,,
+zeroshot-Opus55,tf,243,False,5,csv,evaluated,plan,0f0e757e843a481e139ebb42502ec1b85c5f87999cfbef6032f499fbbcb19675,,36,36,24,24,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,244,False,5,csv,evaluated,plan,a72d44b4c5309e18a92ecb93a4e3257f2094ebde0e372e406301efd735815f86,,46,46,27,27,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_endpoint_policy,
+zeroshot-Opus55,tf,247,False,5,csv,evaluated,plan,4b02d48b35765745deb2374356b2951416d11a4a8d95099a2e177c544dca87ad,,61,59,41,41,12,8,True,1.0,0.9672131147540983,0.6666666666666666,1.0,0.9310344827586207,1.0,1.0,container_nginx_image;container_port_80,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group;extra_type_aws_route,
+zeroshot-Opus55,tf,248,False,5,csv,evaluated,plan,c737277428c50dee4c87c25d588a8871b0fd0deaedd9ef87eb2c847c9dfab7f2,,35,35,16,16,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,249,False,5,csv,evaluated,plan,f214507711911118e0c80fd6925da896047cec3601bc265e44636c4828372a68,,39,37,18,17,0,0,False,0.9444444444444444,0.9487179487179487,,1.0,1.0,0.8666666666666667,1.0,cluster_role_kms_permission;cfn_stack_named,,
+zeroshot-Opus55,tf,250,True,5,csv,evaluated,plan,01d1bab28e4b5ad13a1e8bc96275cb1da9edb04a3c1406834774533168d1aadb,,21,21,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,269,True,2,csv,evaluated,plan,87d8fb5c86f326c3a7c2c8f4de7a2e4948d6b53d6a1fa3597e7facd9edfae52f,,16,16,13,13,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,272,True,2,csv,evaluated,plan,db1b13aed8236e6ba9dc5cf9d5c5c44f50298f66e5ead8413202ec19f55964f0,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,286,True,3,csv,evaluated,plan,579319666a4e9cbea9c0aef5fc5ff98b25b14cc7c1fc6954296622fc5d3aaeed,,23,23,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,287,True,3,csv,evaluated,plan,febe680d5a0a86148a887a5bcc6187f652502452b78a080a2832c12ade7183ab,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,289,True,4,csv,evaluated,plan,6dd77fb0a44e200cc857517f9be29536af2cfbdcbaeb17091b6d30b09f7e2585,,17,17,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,311,True,4,csv,evaluated,plan,7fa9376ea1aa9097e658779314bcb429af362e0351b0691473cf85c1a6c1f8e9,,25,25,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,312,False,4,csv,evaluated,plan,f9e645b080cdea268e0fca6d8384f2e78ba4d293a331a956ef101795bc06fb7d,,30,30,20,20,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,313,True,4,csv,evaluated,plan,30f32c82c7aecce6ccf052413fa3b29d7b76f17735f203ef0df711052660cb6d,,43,43,29,29,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,319,False,1,csv,evaluated,plan,306632e708cd5e8ab898743f2ee75e72a27ada34a6825421f9491e9c95efabbe,,5,5,3,3,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,320,True,1,csv,evaluated,plan,6285a9f384a93afa033516f7982e4c5cc9198abcefbfce86070f7066e8093f2a,,10,10,9,9,2,0,True,1.0,1.0,0.0,,1.0,1.0,,,x_admin_create_open;x_username_case_insensitive,
+zeroshot-Opus55,tf,321,True,1,csv,evaluated,plan,07983e8c85348353a40980ea29791aa5605206b5856736fddd207fd20cabbd2a,,9,9,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,322,True,1,csv,evaluated,plan,fb8e0eb83e34b1cd0d3884129bc767c13203f4bd7f127c09c6fe4b78340c0194,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,323,True,4,csv,evaluated,plan,7fd743862616f7eb32e851614c0577711bc5cb033a7a6d61dcd43823df445850,,41,41,29,29,5,4,True,1.0,1.0,0.8,1.0,1.0,1.0,,,x_state_acl,
+zeroshot-Opus55,tf,324,True,5,csv,evaluated,plan,f12dee19c4dd308d16404ca899c107b2546ebc8d8f98b51fc876f2abac9c9342,,27,27,17,17,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,326,True,5,csv,evaluated,plan,8064af542a9fd7badb635c386d15f23c1e0b68423a35939d362feb3a50f92e71,,62,61,31,31,3,0,True,1.0,0.9838709677419355,0.0,0.9473684210526315,1.0,1.0,,glue_scripts_uploaded,x_glue_catalog;x_glue_metrics;x_glue_cw_logs,
+zeroshot-Opus55,tf,327,False,5,csv,unevaluable,,,,39,0,20,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,target_bucket;two_buckets;pab_all;pab_count;sse_kms;sse_count;sse_uses_key;kms_key;kms_rotation;artifact_tls_only;tls_policy_on_bucket;codebuild;cb_small;cb_linux;cb_timeout;cb_env_target_bucket;cb_env_distribution_id;cb_env_invalidation_flag;cb_role_logs;cb_role_s3;cb_role_kms;cb_role_cloudfront;cb_role_ssm;cb_uses_role;codepipeline;pl_uses_role;pl_github_source;pl_build_stage;pl_runs_codebuild;pl_artifact_bucket;branch_default_master;ssm_secure_strings;github_webhook;webhook_hmac;webhook_push_branch;webhook_targets_pipeline;codestar_alternative;optional_notifications_declared;optional_access_logging_declared,x_cb_source;x_cb_not_privileged;x_pl_store;extra_type_aws_iam_policy_attachment;extra_type_aws_iam_role_policy_attachment,"plan: Error: No value for required variable
+
+  on main.tf line 38:
+  38: variable ""github_owner"" {
+
+The root module input variable ""github_owner"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+
+Error: No value for required variable
+
+  on main.tf line 43:
+  43: variable ""github_repo"" {
+
+The root module input variable ""github_repo"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provid"
+zeroshot-Opus55,tf,328,True,5,csv,evaluated,plan,3061f7f99444f80eaea157ea93dd47c21171160678110f92372bdd7b3ecd75a4,,18,18,14,14,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,329,True,1,csv,evaluated,plan,052d7421fc7626e2c72112f049416473237fd58d691acfbc56847142f40d90c6,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,330,True,1,csv,evaluated,plan,c4544fe0c8a7f2f3ab93d77b5c3f7c3e4b3b668a89f8c90346fc3100dd0fee60,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,331,False,1,csv,evaluated,plan,09adcc6195e186435b5f84ee548421f9250df0180fafb32098c52e63446ef6eb,,8,8,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-Opus55,tf,332,True,1,csv,evaluated,plan,d794ce0ceb4109d46e2308281b343d104d73c7ea245c66a68b234c5f2650a660,,5,5,3,3,0,0,True,1.0,1.0,,1.0,1.0,,1.0,,,
+zeroshot-Opus55,tf,333,True,2,csv,evaluated,plan,639c9b915c931b02315e65fdbff49c5c3da53993696f82a4ee9d5d383206c794,,5,5,5,5,1,0,True,1.0,1.0,0.0,1.0,1.0,,,,extra_type_aws_eks_cluster,
+zeroshot-Opus55,tf,334,True,2,csv,evaluated,plan,4e9076700c330c9600a3fdb775551dd70caa43e9a4543e383ef1bd2d1d6e3e07,,8,8,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_cloudwatch_log_metric_filter,
+zeroshot-Opus55,tf,335,True,2,csv,evaluated,plan,106085a1f2246a453dbc1af78ed352a36814d9a3b9c6788d913b4110e4bc3fc8,,7,7,5,5,1,0,True,1.0,1.0,0.0,1.0,1.0,,,,x_log_dest_ordering,
+zeroshot-Opus55,tf,336,True,2,csv,evaluated,plan,19abcbb346ce1ab6acd53bf28cd289f408506058bedaff5103a484523ee3e749,,13,13,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,337,True,2,csv,evaluated,plan,375f41fd3f61575f7eed619f5e5022b8fd81c128edb98f5d385fce2dc17acc26,,13,13,10,10,3,0,True,1.0,1.0,0.0,,1.0,1.0,,,extra_type_aws_iam_access_key;extra_type_aws_iam_user;extra_type_aws_iam_user_login_profile,
+zeroshot-Opus55,tf,338,True,2,csv,evaluated,plan,4d22b407f9e18e2b9ecdc6ee2897ef3fd2c84cd5f2a04a38e9d513a8f10f3d69,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,339,False,2,csv,evaluated,plan,b99cc5445a8c4a0ed4b88f42f6d8d5bd335ca802e5f431cf58e223f0107156b0,,13,13,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,340,False,2,csv,evaluated,plan,80e2547b78a7f792bc6063a1c85d22c654e7e0f3fd24cafac6985197d68b3e81,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,341,True,2,csv,evaluated,plan,61cb6eaff4c9ac632d5ceee5653d72380d673fb4e2df4fed54258fc5ce485bb2,,17,17,9,9,5,2,True,1.0,1.0,0.4,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
+zeroshot-Opus55,tf,342,True,2,csv,evaluated,plan,6892deb4f2805faa78cb8b7deb3319c1b6178bbb5b8867d2a5e5bff725ac7120,,18,18,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,343,False,2,csv,unevaluable,,,,6,0,5,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,role_named;trust_cross_account;trust_external_id;policy_same_name;policy_read_only_actions;policy_attached_to_role,,"plan: Error: No value for required variable
+
+  on main.tf line 7:
+   7: variable ""external_id"" {
+
+The root module input variable ""external_id"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+"
+zeroshot-Opus55,tf,344,False,2,csv,evaluated,plan,0481e6aee8cd30217dd7729d72b7088bfef79ca90121639df7b982350bcda611,,16,16,10,10,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,1.0,,x_tags_session,
+zeroshot-Opus55,tf,345,True,2,csv,evaluated,plan,743c82d79490673479620aaa3e3e7be17de31cc9b1cb76407b090663531cba01,,9,9,7,7,2,1,True,1.0,1.0,0.5,,1.0,,,,extra_type_aws_iam_group_policy_attachment,
+zeroshot-Opus55,tf,346,True,3,csv,evaluated,plan,75518d666489998d1d05a058115edc512012e8bd4561bb55f2cb641cdbed961a,,32,32,26,26,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,347,True,3,csv,evaluated,plan,47f63084c42e936f1fe4ab0eeebd9aa25452b44edc485ee7e499b6b1c9122844,,11,11,6,6,3,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_efs_file_system_policy;extra_type_aws_efs_mount_target;extra_type_aws_security_group,
+zeroshot-Opus55,tf,348,True,3,csv,evaluated,plan,88d63ffe5d6cedbb6d582710ee0b4487028dea2972e4f1b370df5802b6879a97,,30,30,25,25,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,349,True,3,csv,evaluated,plan,52c429d673c664b7b4310d4515c719eadc03646f74dc36c5db265640e709d37f,,21,21,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,350,True,3,csv,evaluated,plan,c363b21be28b29499b28f0d37a3370dcee9df01103ccea5f590fa09e93a413ce,,11,11,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,351,False,3,csv,evaluated,plan,3a88e5e2c0a55f855a6e99efc43cf2e6475e202877e7fd357228330a006ba893,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,353,True,3,csv,evaluated,plan,13b54b1957f98e9ec720871d867c155ffa5238c3c1430b84ad2841e429b6030b,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,354,True,3,csv,evaluated,plan,76cb9e0fd335347964eb38603358791cce56752003502a9f031e4202e51b9123,,22,22,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,355,True,3,csv,evaluated,plan,ea1e41b2b68bd4b300cfc7786647c28b13ca0ed97e550c2c02914e7651fe9435,,10,10,7,7,2,2,True,1.0,1.0,1.0,1.0,1.0,,,,,
+zeroshot-Opus55,tf,356,True,3,csv,evaluated,plan,d00489677745666080dd33c390378486b3531782313971136f7406837c47db34,,28,28,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,357,True,3,csv,evaluated,plan,a68c856dee946f698c60532b5517390db441a09717cc327346153a57527b2652,,25,25,23,23,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,358,True,3,csv,evaluated,plan,2d15b8ac1e1125661738c65f168c0c8cfbc8d6f8e47afd53bf13e0cda0adc855,,15,15,13,13,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,extra_type_aws_s3_bucket_object,
+zeroshot-Opus55,tf,359,False,3,csv,evaluated,plan,5a7014ce7f7ef72977a821600e44ebceb125729701612fca419b6eb107101fe0,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,360,True,4,csv,evaluated,plan,436d99aee2c7a2c223eb93f7cec2983215592b9edb2d77f6d3bd4f72b29f580a,,35,35,20,20,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,361,False,4,csv,unevaluable,,,,38,0,20,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,random_pet;user_pool;pool_name_underscores;mfa_off;auto_verify_email;schema_email;schema_phone;profile_user_id;profile_email;profile_first_name;profile_last_name;profile_gender;profile_age;profile_persona;sms_role;sms_role_trust;ext_id_len;ext_id_upper;ext_id_used;sns_publish;client;client_no_secret;client_pool;identity_pool;unauth_ids;idpool_client;idpool_pool;roles_three;roles_attachment;roles_attach_pool;roles_attach_roles;roles_authenticated_key;roles_unauthenticated_key;trust_federated;trust_pool_scoped;perm_identity;perm_sync;perm_scoped,x_web_identity;x_unauth_amr;x_auth_amr;extra_type_aws_iam_role_policy_attachment,"init: Initializing modules...
+- aws_context in
+
+Error: Unreadable module directory
+
+Unable to evaluate directory symlink: lstat modules: no such file or
+directory
+
+Error: Unreadable module directory
+
+The directory  could not be read for module ""aws_context"" at main.tf:26.
+"
+zeroshot-Opus55,tf,362,False,4,csv,unevaluable,,,,54,0,31,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,ce_name;tagged_workspace;vpc;priv;pub;priv_vpc;pub_vpc;subnets_second_az;no_auto_ip;igw;igw_vpc;public_route;nat;nat_eip;nat_public;private_route_nat;private_assoc;ce_managed;ce_enabled;ce_ec2;ce_private;ce_alloc;ce_optimal;ce_al2023;ce_min;ce_max;ce_sg;sg_https_egress;sg_egress_only;sg_egress_only_port;queue;queue_name;queue_enabled;queue_priority;queue_ce;bucket;pab;sse_kms;kms_rot;sse_key;instance_profile;profile_role;ecs_managed;ecs_s3_policy;ecs_s3_attached;pol_read;pol_put;pol_delete;pol_decrypt;pol_gdk;pol_kms_ref;pol_bucket_ref;batch_service_policy;batch_service_role,x_nat_igw;x_instance_role_in_ce,"plan: Error: Unsupported argument
+
+  on main.tf line 286, in resource ""aws_batch_compute_environment"" ""this"":
+ 286:   compute_environment_name = local.name
+
+An argument named ""compute_environment_name"" is not expected here.
+"
+zeroshot-Opus55,tf,363,False,4,csv,evaluated,plan,1240803031262dc370104416471839720ba174780a351673cd35e062cd73ab01,,18,18,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,364,True,4,csv,evaluated,plan,8e492dd293b6beac662bf87e20a87f06488c2b9d56da5b3eb28b5b028fd42b1f,,38,38,27,27,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_ssm_overwrite,
+zeroshot-Opus55,tf,366,False,4,csv,evaluated,plan,61515495a732f58bae539784f0f393c2a9e3b6e20278bf8d70d14d1288c06c1f,,30,30,14,14,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-Opus55,tf,367,True,4,csv,evaluated,plan,f34ffddb83ea3ebc7e865571eb56083b56c41cdae392cd989aa40fccbeade277,,28,27,19,19,3,3,True,1.0,0.9642857142857143,1.0,1.0,0.9,1.0,,ssh_config_codecommit_host,,
+zeroshot-Opus55,tf,368,False,5,csv,unevaluable,,,,33,0,18,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_cidr;vpc_dns;subnet_cidr;subnet_no_auto_public_ip;subnet_in_vpc;igw_exists;default_route_to_igw;instance_type;instance_name;ami_ubuntu;instance_in_subnet;instance_monitoring;instance_public_ip;root_volume_encrypted_10_gp2;imdsv2_required;key_pair_named;key_pair_from_supplied_public_key;instance_uses_key_pair;eip_attached;iam_role_ec2_assumable;instance_profile_for_role;instance_uses_profile;sg_exists_for_instance;sg_egress_to_vpc_cidr;sg_egress_only_vpc;sg_no_ingress;alarm_metric;alarm_maximum_60s;alarm_threshold_periods;alarm_reboots_instance;alarm_on_instance;optional_ebs_volumes_declared;optional_enis_with_eips_declared,x_subnet_associated_with_route_table;x_eip_domain_vpc;x_instance_source_dest_check;extra_type_aws_network_interface_attachment;extra_type_aws_volume_attachment,"plan: Error: No value for required variable
+
+  on main.tf line 82:
+  82: variable ""public_key"" {
+
+The root module input variable ""public_key"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+"
+zeroshot-Opus55,tf,369,False,5,csv,evaluated,plan,dcbcb92adb84ec0731affa66b213fc67879ad7ee8d699208abfcbf8b4d27a4c7,,25,25,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-Opus55,tf,370,True,5,csv,evaluated,plan,9ffe317864a0ed745dc218e67c7d5409e9c39e23195a87feed7aecd3332566b7,,23,23,12,12,4,0,True,1.0,1.0,0.0,1.0,1.0,,,,extra_type_aws_iam_policy;extra_type_aws_iam_role_policy_attachment;extra_type_aws_iam_service_linked_role;extra_type_aws_s3_object,

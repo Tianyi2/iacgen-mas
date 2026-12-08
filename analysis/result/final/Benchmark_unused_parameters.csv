@@ -1,0 +1,4 @@
+language,references,with_parameters,with_unused_parameter,share_pct,share_of_those_with_parameters_pct
+CloudFormation,250,131,11,4.4,8.4
+Terraform,250,184,46,18.4,25.0
+Both,500,315,57,11.4,18.1

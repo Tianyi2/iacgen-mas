@@ -2,8 +2,8 @@ exp,rows,invalid,pass_% (all rows),pass_% (invalid excluded)
 CFN_RealAWS_DSV4F,250.0,1.0,98.8,99.2
 CFN_RealAWS_GLM53F,250.0,2.0,94.0,94.8
 CFN_RealAWS_Gemini38F,250.0,0.0,99.2,99.2
-CFN_RealAWS_Opus55,250.0,0.0,98.4,98.4
-CFN_RealAWS_OpenCode_DSV4F,250.0,2.0,90.8,91.5
+CFN_RealAWS_Opus55,250.0,0.0,99.2,99.2
+CFN_RealAWS_OpenCode_DSV4F,250.0,2.0,94.4,95.2
 CFN_RealAWS_Gemini36F_L345,137.0,0.0,99.3,99.3
 CFN_RealAWS_DSV4F_DeployOnly_L345,134.0,2.0,92.5,93.9
 CFN_DPIaCEval_o3mini_DeployOnly,153.0,2.0,90.2,91.4

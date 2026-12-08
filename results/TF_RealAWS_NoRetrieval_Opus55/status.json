@@ -1,0 +1,28 @@
+{
+ "experiment": "TF_RealAWS_NoRetrieval_Opus55",
+ "dataset": "tf_eval_benchmark_real_aws.csv",
+ "expected": 250,
+ "rows_with_attempt": 250,
+ "valid": 247,
+ "valid_pass": 244,
+ "valid_fail": 3,
+ "invalid": 3,
+ "missing": 0,
+ "fulfilled": false,
+ "pass_rate_over_valid": 0.9879,
+ "pass_rate_over_expected": 0.976,
+ "invalid_rows": {
+  "13": "deploy_error_message: AlreadyExists",
+  "67": "deploy_error_message: already exists",
+  "338": "deploy_error_message: AlreadyExists"
+ },
+ "missing_rows": [],
+ "rerun_rows": [
+  13,
+  67,
+  338
+ ],
+ "attempts": 438,
+ "extra_rows_outside_dataset": 0,
+ "organizer": "TFEvalRealAWS_NoRetrieval_Opus55_runs"
+}

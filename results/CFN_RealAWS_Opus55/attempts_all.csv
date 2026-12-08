@@ -5,6 +5,7 @@ row_number,run_id,status,final_validation_passed,iterations_used,validity,invali
 1,20260925_133131_6f75cedf,ok,True,7.0,superseded,pass from the Sep 25 run whose calls are all labelled claude-haiku-4 (provenance unverified); replaced by clean locked-proxy rerun 20261009_202952 (15 iterations; failed at the cap),cloudformation_20260925_001704_Opus55/results_merged.csv
 1,20261008_134113_cad7c0b1,ok,False,15.0,invalid_environment,deploy_error_message: AlreadyExists,cloudformation_20260925_202548/rerun_20261008_134015/results.csv
 1,20261009_202955_b4fe9397,ok,False,15.0,valid_fail,,cloudformation_20260925_202548/rerun_20261009_202952/results.csv
+1,20261126_140738_6e12e945,ok,True,1.0,valid_pass,,cloudformation_20260925_202548/rerun_20261126_140737/results.csv
 2,20260925_011006_af852e24,ok,True,4.0,valid_pass,,cloudformation_20260925_001704_Opus55/results_merged.csv
 2,20261008_142739_55b252b0,ok,True,5.0,valid_pass,,cloudformation_20260925_202548/rerun_20261008_134015/results.csv
 3,20260925_030542_327811a0,ok,True,2.0,valid_pass,,cloudformation_20260925_001704_Opus55/results_merged.csv
@@ -243,6 +244,7 @@ row_number,run_id,status,final_validation_passed,iterations_used,validity,invali
 172,20261006_080448_0fd4a02d,ok,True,1.0,valid_pass,,cloudformation_20260925_202548/rerun_20261005_152615/results.csv
 174,20261006_080926_fab39c0f,ok,True,12.0,superseded,pass obtained with hidden tool use (HTTP probes of public S3 buckets by the remediator; multi-turn engineer calls); replaced by clean locked-proxy rerun 20261008_202003_4a72b6bb,cloudformation_20260925_202548/rerun_20261005_152615/results.csv
 174,20261008_202003_4a72b6bb,ok,False,15.0,valid_fail,,cloudformation_20260925_202548/rerun_20261008_134015/results.csv
+174,20261126_140858_f3b43f36,ok,True,2.0,valid_pass,,cloudformation_20260925_202548/rerun_20261126_140737/results.csv
 175,20261006_131701_cebd80b6,ok,True,2.0,valid_pass,,cloudformation_20260925_202548/rerun_20261005_152615/results.csv
 175,20261009_002820_2dab417a,ok,False,15.0,superseded,Claude session limit text in 19 of 44 calls (old proxy); replaced by rerun_20261009_132742,cloudformation_20260925_202548/rerun_20261008_134015/results.csv
 175,20261009_132744_53f22b3e,ok,True,4.0,valid_pass,,cloudformation_20260925_202548/rerun_20261009_132742/results.csv

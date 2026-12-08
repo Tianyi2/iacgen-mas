@@ -1,0 +1,11 @@
+,value
+feedback_turns,1095.0
+human_turns,92.0
+scenarios_with_human_feedback,38.0
+first_human_after_iteration_min,7.0
+first_human_after_iteration_median,11.0
+first_human_after_iteration_max,17.0
+passed,143.0
+passed_before_human,110.0
+passed_after_human,33.0
+human_scenarios_failed,5.0

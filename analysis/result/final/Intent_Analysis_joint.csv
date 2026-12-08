@@ -1,0 +1,29 @@
+lang,system,model,joint,joint_pct
+CFN,IaCGen-MAS,DeepSeek-V4-Flash,191,76.4
+CFN,Zero-shot,DeepSeek-V4-Flash,94,37.6
+CFN,IaCGen-MAS,GLM-5.3-Flash,176,70.4
+CFN,Zero-shot,GLM-5.3-Flash,61,24.4
+CFN,IaCGen-MAS,Gemini-3.8-Flash,211,84.4
+CFN,Zero-shot,Gemini-3.8-Flash,119,47.6
+CFN,IaCGen-MAS,Claude-Opus-5.5,224,89.6
+CFN,Zero-shot,Claude-Opus-5.5,155,62.0
+CFN,OpenCode + Validator,DeepSeek-V4-Flash,199,79.6
+CFN,OpenCode (AWS CLI),DeepSeek-V4-Flash,173,69.2
+CFN,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,167,66.8
+CFN,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,181,72.4
+TF,IaCGen-MAS,DeepSeek-V4-Flash,206,82.4
+TF,Zero-shot,DeepSeek-V4-Flash,104,41.6
+TF,IaCGen-MAS,GLM-5.3-Flash,198,79.2
+TF,Zero-shot,GLM-5.3-Flash,69,27.6
+TF,IaCGen-MAS,Gemini-3.8-Flash,227,90.8
+TF,Zero-shot,Gemini-3.8-Flash,94,37.6
+TF,IaCGen-MAS,Claude-Opus-5.5,222,88.8
+TF,Zero-shot,Claude-Opus-5.5,171,68.4
+TF,OpenCode + Validator,DeepSeek-V4-Flash,202,80.8
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,191,76.4
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,188,75.2
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,182,72.8
+CFN,IaCGen,DeepSeek-V4-Flash,143,57.2
+CFN,IaCGen + gate,DeepSeek-V4-Flash,174,69.6
+CFN,IaCGen-MAS without Retriever,Claude-Opus-5.5,209,83.6
+TF,IaCGen-MAS without Retriever,Claude-Opus-5.5,207,82.8

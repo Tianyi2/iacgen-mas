@@ -2,14 +2,14 @@ experiment,dataset,expected,rows_with_attempt,valid,valid_pass,valid_fail,invali
 CFN_RealAWS_DSV4F,cfn_eval_benchmark_real_aws.csv,250,250,249,247,2,1,0,False,0.992,0.988,263,0,CFNEvalRealAWS_DeepseekV4Flash_sec_runs
 CFN_RealAWS_GLM53F,cfn_eval_benchmark_real_aws.csv,250,250,248,235,13,2,0,False,0.9476,0.94,259,0,CFNEvalRealAWS_GLM53Flash_sec_runs
 CFN_RealAWS_Gemini38F,cfn_eval_benchmark_real_aws.csv,250,250,250,248,2,0,0,True,0.992,0.992,250,0,CFNEvalRealAWS_Gemini38Flash_runs
-CFN_RealAWS_OpenCode_DSV4F,cfn_eval_benchmark_real_aws.csv,250,250,248,228,20,2,0,False,0.9194,0.912,295,0,OpencodeDSV4F_CFNEvalRealAWS_Full_runs
+CFN_RealAWS_OpenCode_DSV4F,cfn_eval_benchmark_real_aws.csv,250,250,248,236,12,2,0,False,0.9516,0.944,380,0,OpencodeDSV4F_CFNEvalRealAWS_Full_runs
 CFN_RealAWS_Opus55,cfn_eval_benchmark_real_aws.csv,250,250,250,246,4,0,0,True,0.984,0.984,336,0,CFNEvalRealAWS_Opus55_runs
 CFN_RealAWS_Gemini36F_L345,cfn_eval_benchmark_real_aws_diff345.csv,150,137,137,136,1,0,13,False,0.9927,0.9067,150,13,Gemini36Flash_CFNEvalRealAWS_runs
 CFN_RealAWS_DSV4F_DeployOnly_L345,cfn_eval_benchmark_real_aws_diff345.csv,150,134,132,124,8,2,16,False,0.9394,0.8267,147,13,CFNEvalRealAWS_DeepseekV4Flash_deployability_runs
 CFN_DPIaCEval_o3mini_DeployOnly,iac_with_difficulty_levels.csv,153,153,151,138,13,2,0,False,0.9139,0.902,160,0,DPIaCEval_O3Mini_deployability_runs
 TF_RealAWS_DSV4F,tf_eval_benchmark_real_aws.csv,250,250,250,246,4,0,0,True,0.984,0.984,251,0,TFEvalRealAWS_DeepseekV4Flash_sec_runs
-TF_RealAWS_GLM53F,tf_eval_benchmark_real_aws.csv,250,250,250,246,4,0,0,True,0.984,0.984,295,0,TFEvalRealAWS_GLM53Flash_sec_runs
-TF_RealAWS_Gemini38F,tf_eval_benchmark_real_aws.csv,250,250,249,249,0,1,0,False,1.0,0.996,250,0,TFEvalRealAWS_Gemini38Flash_runs
+TF_RealAWS_GLM53F,tf_eval_benchmark_real_aws.csv,250,250,250,246,4,0,0,True,0.984,0.984,321,0,TFEvalRealAWS_GLM53Flash_sec_runs
+TF_RealAWS_Gemini38F,tf_eval_benchmark_real_aws.csv,250,250,249,249,0,1,0,False,1.0,0.996,319,0,TFEvalRealAWS_Gemini38Flash_runs
 TF_RealAWS_OpenCode_DSV4F,tf_eval_benchmark_real_aws.csv,250,250,246,242,4,4,0,False,0.9837,0.968,421,0,TFEvalRealAWS_OpencodeDSV4F_runs
 TF_RealAWS_Opus55,tf_eval_benchmark_real_aws.csv,250,250,250,250,0,0,0,True,1.0,1.0,261,0,TFEvalRealAWS_Opus55_runs
 TF_IaCEval_DSV4F_LintOnly,iac_eval_benchmark.csv,372,372,367,367,0,5,0,False,1.0,0.9866,373,0,IaCEval_DeepseekV4Flash_lint_runs
@@ -22,7 +22,6 @@ CFN_RealAWS_OneShot_GLM53F,cfn_eval_benchmark_real_aws.csv,250,250,246,68,178,4,
 TF_RealAWS_OneShot_GLM53F,tf_eval_benchmark_real_aws.csv,250,250,249,74,175,1,0,False,0.2972,0.296,250,0,OneShot_GLM53F_TFEvalRealAWS_runs
 CFN_RealAWS_ZeroShot_Opus55,cfn_eval_benchmark_real_aws.csv,250,250,247,159,88,3,0,False,0.6437,0.636,256,0,ZeroShotMAS1_Opus55_CFNEvalRealAWS_runs
 TF_RealAWS_ZeroShot_Opus55,tf_eval_benchmark_real_aws.csv,250,250,249,178,71,1,0,False,0.7149,0.712,250,0,ZeroShotMAS1_Opus55_TFEvalRealAWS_runs
-TF_RealAWS_Gemini38F_FirstAttempt,tf_eval_benchmark_real_aws.csv,250,69,69,47,22,0,181,False,0.6812,0.188,69,0,FirstAttempt_Gemini38F_TFEvalRealAWS_runs
 CFN_Ablation_IaCGOD,cfn_eval_benchmark_ablation.csv,50,50,50,49,1,0,0,True,0.98,0.98,50,0,Ablation_IaCGOD_CFN_runs
 CFN_Ablation_NoDenseRAG,cfn_eval_benchmark_ablation.csv,50,50,50,49,1,0,0,True,0.98,0.98,50,0,Ablation_NoDenseRAG_CFN_runs
 CFN_Ablation_OpenCodeRetriever,cfn_eval_benchmark_ablation.csv,50,50,47,45,2,3,0,False,0.9574,0.9,50,0,Ablation_OpenCodeRetriever_CFN_runs
@@ -44,6 +43,7 @@ CFN_RealAWS_NoRetrieval_DSV4Flash,cfn_eval_benchmark_real_aws.csv,250,250,244,23
 CFN_RealAWS_NoRetrieval_Opus55,cfn_eval_benchmark_real_aws.csv,250,250,250,244,6,0,0,True,0.976,0.976,263,0,CFNEvalRealAWS_NoRetrieval_Opus55_runs
 CFN_RealAWS_TrivyAll_DSFlash,cfn_eval_benchmark_real_aws.csv,250,250,245,236,9,5,0,False,0.9633,0.944,253,0,CFNEvalRealAWS_TrivyAll_DSFlash_sec_runs
 TF_RealAWS_NoRetrieval_DSV4Flash,tf_eval_benchmark_real_aws.csv,250,250,246,241,5,4,0,False,0.9797,0.964,260,0,TFEvalRealAWS_NoRetrieval_DSV4Flash_sec_runs
+TF_RealAWS_NoRetrieval_Opus55,tf_eval_benchmark_real_aws.csv,250,250,247,244,3,3,0,False,0.9879,0.976,438,0,TFEvalRealAWS_NoRetrieval_Opus55_runs
 TF_RealAWS_TrivyAll_DSV4Flash,tf_eval_benchmark_real_aws.csv,250,250,245,239,6,5,0,False,0.9755,0.956,284,0,TFEvalRealAWS_TrivyAll_DSV4Flash_sec_runs
-CFN_RealAWS_OpencodeAgent_DSV4F,cfn_eval_benchmark_real_aws.csv,250,250,237,214,23,13,0,False,0.903,0.856,262,0,OpencodeAgentCriteriaDSV4F_CFNEvalRealAWS_runs
-TF_RealAWS_OpencodeAgent_DSV4F,tf_eval_benchmark_real_aws.csv,250,250,249,223,26,1,0,False,0.8956,0.892,255,0,OpencodeAgentCriteriaDSV4F_TFEvalRealAWS_runs
+CFN_RealAWS_OpencodeAgent_DSV4F,cfn_eval_benchmark_real_aws.csv,250,250,237,215,22,13,0,False,0.9072,0.86,262,0,OpencodeAgentCriteriaDSV4F_CFNEvalRealAWS_runs
+TF_RealAWS_OpencodeAgent_DSV4F,tf_eval_benchmark_real_aws.csv,250,250,249,227,22,1,0,False,0.9116,0.908,255,0,OpencodeAgentCriteriaDSV4F_TFEvalRealAWS_runs

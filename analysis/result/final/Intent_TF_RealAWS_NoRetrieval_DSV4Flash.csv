@@ -1,0 +1,344 @@
+condition,lang,row_number,final_validation_passed,difficulty,template_source,intent_status,eval_mode,candidate_key,eval_warnings,n_checks,n_pass,n_core,n_core_pass,n_extra,n_extra_pass,intent_strict,core_score,intent_score,extra_score,resource_score,attribute_score,relationship_score,output_score,failed_checks,failed_extra,error
+noretrieval-DSV4F,tf,0,True,1,csv,evaluated,plan,0f74d5007688d0b59f41a066f1be539fdc9f07c3f72f4525146de4f4b2f9e20f,,13,13,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,1,True,1,csv,evaluated,plan,77835dff2224dce422d8d51e1acabe690e0837333f6053caf2d6a003fb272be9,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,2,True,1,csv,evaluated,plan,10ac572162d4442c9e1cd797f1d7010f1166b75d615df603fc52fed49189adcd,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,3,False,1,csv,evaluated,plan,36faa85ec8d68959e77226b5136182984899e3e094060c9d29d14742974141fc,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,4,True,1,csv,evaluated,plan,778f9b98a00519061a8f63434ad311b39ccaa0c9b69619b38fec5f6776ed770b,,4,4,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,5,True,1,csv,evaluated,plan,59892e20c8ccd1d9b6bcaec00d5dbd9f42cb404ff48d90caec2d6022b6e9bbba,,10,10,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,6,True,1,csv,evaluated,plan,f2ca3ade5956608b1f84cee64727a9f5b292342d0f03c8b905b5143b519f80dd,,7,7,7,7,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+noretrieval-DSV4F,tf,7,True,3,csv,evaluated,plan,bdc5d3faa3dc1fd644bf49ef189355765321fbec7f53c1b718d651c226d315a0,,12,12,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,8,True,1,csv,evaluated,plan,a2948ca74fbdf159e73053d4dcf3573328595c53a8ebc17d31b432d105109898,,19,19,19,19,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,kms_rotation,
+noretrieval-DSV4F,tf,10,True,1,csv,evaluated,plan,e2eb3ddba115d208e7d6f55405c9078408901f6a3ba958f6903cf97c92ddb08b,,6,6,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,11,True,1,csv,evaluated,plan,d2718628124948c544c3642791f68c1b2ac2cb6d50983a2163aa251490e67b1f,,11,11,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,12,True,1,csv,evaluated,plan,51d4c0ad6c6f6e90eb7cca792159400c27b2500a07be85dabc19e400cb33c509,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,13,True,1,csv,evaluated,plan,6c6b57f747d49bdb606ac5e137e2275510ca0d90bb02c40c460ab6dfc46282e0,,14,2,14,2,0,0,False,0.14285714285714285,0.14285714285714285,,0.0,0.125,0.25,,bucket_named;bucket_versioning;bucket_sse_kms;pab_exists;pab_acls;pab_policy;table_named;table_hash_key;table_hash_type;table_billing;table_read;table_write,,
+noretrieval-DSV4F,tf,14,True,1,csv,evaluated,plan,756382a8e9eaa0d7e727b39c693c3f36f36b2cefacc00c253aeee24ca5a2e436,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,15,True,1,csv,evaluated,plan,ec962c40d20704a6b554f3841000d051ab26ff450c829287fbef488e70a63393,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,16,True,1,csv,evaluated,plan,66ddefff55bb9e0be81bc3360024af8d6ad9e778a9a612c943bda691fdc9c399,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,17,True,1,csv,evaluated,plan,659238b748cf8ddc0681c18cb9367c92fd354389dac81ab458a9b762df0c49f6,,14,13,11,10,0,0,False,0.9090909090909091,0.9285714285714286,,1.0,0.8888888888888888,1.0,,bucket_name,,
+noretrieval-DSV4F,tf,18,True,1,csv,evaluated,plan,c56365ba049c6825ab66130ce8cef0739a3ef27bafab46976c0e63ffe1c86de4,,14,13,4,4,0,0,True,1.0,0.9285714285714286,,1.0,0.8333333333333334,,,tag_app,,
+noretrieval-DSV4F,tf,19,True,1,csv,evaluated,plan,b4fe1ec3f67c34b3dc91519e3eb28166f49361f032ee0924602c986cc419df88,,20,20,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,20,True,1,csv,evaluated,plan,9124ffa687f8be33f766550494da776b308ce6c74c8344f60ddb2130bcc8187a,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,21,True,1,csv,evaluated,plan,b074dda3911c1278737c513635471234a2e6bbde04cbc0ea51b7b02699f9af76,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,22,True,1,csv,evaluated,plan,00ba0396ff7e042ccc9288affe846a8dec7908502dd388956e0f098dd2e701a1,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,23,True,1,csv,evaluated,plan,80037693c7653a0ae829ce5a6563c9d2644d61542c58a339776b4267df3911f1,,15,15,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,24,True,1,csv,evaluated,plan,08e7d4464decdf3a81a5cfe3f489584bfd84cae57ff87574c7480e30a00bf216,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,25,True,1,csv,evaluated,plan,711dcddd1511143527a6814ccb495e05a260397f34012626cb530be6d4e97702,,21,21,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,26,True,1,csv,evaluated,plan,9c98cc4edeaa4e16918edce39dfe064bcf1ba87acfb6f4619d6402195238ba7f,,10,10,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,28,True,1,csv,evaluated,plan,ca377189327f5106e679914e5a074c4e5109c29634f337c9cb9fc897cb12e2e9,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,30,True,1,csv,evaluated,plan,a05fb5fc8b3d1fbb6f68c568d5f122b5bfaacde4897dda3697255f1065a46388,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,31,True,1,csv,evaluated,plan,8c7b2aecec28b27be1a64aeac43edf34109ec6b51b6d28e3ccf528e2d7e2d73f,,16,16,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,33,True,1,csv,evaluated,plan,6c575ed06f7c815f8142f162b65358b814a0d097d703762f816a0d29e5afc8ce,,8,8,8,8,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,34,True,2,csv,evaluated,plan,8af104f6bcdc92c0d9fca662fdf18295acb9b2ceb8bbd7ef3e38fcad9e314034,,13,13,12,12,2,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,policy_doc_refs_topic;policy_attached_to_topic_via_doc,
+noretrieval-DSV4F,tf,35,True,1,csv,unevaluable,,,,7,0,6,0,0,0,False,0.0,0.0,,0.0,0.0,,,slr;log_policy;principal;act_create_stream;act_put_events;act_put_batch;resources_logs,,"plan: Error: reading IAM Role (AWSServiceRoleForAmazonElasticsearchService): couldn't find resource
+
+  with data.aws_iam_role.es_role,
+  on main.tf line 11, in data ""aws_iam_role"" ""es_role"":
+  11: data ""aws_iam_role"" ""es_role"" {
+
+"
+noretrieval-DSV4F,tf,36,True,1,csv,evaluated,plan,0e44ba638fd7ea24dd290f186eb03ec333fea1b5c67258ec854b651589a1273f,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,37,True,1,csv,evaluated,plan,3416e3a066802b9e492dd70b1555b12f913c54dee4b5691f18e4e6266fdd9d82,,7,7,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,38,True,1,csv,evaluated,plan,51cf17832b6615bbb56c66f2ca12831eb5efefc9ea527498201408d293a9785a,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,39,True,1,csv,evaluated,plan,3c11626a7bde2237aedefb439ec22d0b760037e62561329d19995f053ad33fa1,,8,8,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,40,True,1,csv,evaluated,plan,46959d280fea5a8e1a65b43a933a2fe937a29dcab149b8114c046593f500040e,,11,11,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,41,True,1,csv,evaluated,plan,af869099d4ce03eae352d30b4b922ab66b0963a7450a5d09cafbbd794166f814,,13,12,8,8,0,0,True,1.0,0.9230769230769231,,1.0,0.8888888888888888,,,sg_icmp_egress_port,,
+noretrieval-DSV4F,tf,43,True,2,csv,evaluated,plan,3f36fb742f221d3b78bd06d0de13faf42d559fa81b7a2e51974bfa45f4de45b9,,11,7,10,7,0,0,False,0.7,0.6363636363636364,,0.6666666666666666,0.0,1.0,,ddb_named;ddb_pay_per_request;ddb_hash_key;ddb_hash_key_string,,
+noretrieval-DSV4F,tf,45,True,2,csv,evaluated,plan,06eaa3a5f66dd0e1345b24d9fe29a949bcdb0b423716509c885c93f4ae9931a4,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,46,True,2,csv,evaluated,plan,84505047964300a10a01fd7055d0333e1ea5ff9c8e147a4251badb1b33b289d2,,12,12,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,47,True,2,csv,evaluated,plan,0d4322c6aaf79b99d2c4ed94388e4ea457df5d3e959e4853d9df915446c681c9,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,48,True,2,csv,evaluated,plan,2f79dcce95cb910386d9e73f707462da9c4f56432c3e995860d11066d01c1af6,,9,9,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,49,True,2,csv,evaluated,plan,012a4398bb95a3cc574997425b8bfda7e4bdd14b9295fa1758ee457147a39ea6,,12,12,8,8,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,vpc_dns_hostnames,
+noretrieval-DSV4F,tf,50,True,2,csv,evaluated,plan,6fcb0f481fe77ec72d71c201ed0c4848d22cc7d0d492d65b09c25eb89e30c0fa,,5,5,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,51,True,2,csv,evaluated,plan,420c42cbfd9847e26022ea1842a9b5daf23e76f17014f00a05d5806f4bfc7b8f,,12,12,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+noretrieval-DSV4F,tf,52,True,2,csv,evaluated,plan,ecc3b52201f8479a1ebab0cf663926ec52fc10f7aa0cd0c998c928048da7eee8,,10,10,9,9,8,5,True,1.0,1.0,0.625,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
+noretrieval-DSV4F,tf,53,True,2,csv,evaluated,plan,f93fcf9ef4ef117e6525b379ba7148d7ecc9b271ced49d059c585bcc7c9c7581,,8,8,5,5,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,54,True,2,csv,evaluated,plan,0c9fcad592ecc49048d1a206e35687d9cc5467f5bbe7bad6c230c97cac69b0a7,,5,5,4,4,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+noretrieval-DSV4F,tf,56,True,2,csv,evaluated,plan,f17c2aa5a46a318899c3170a2c3cb08d4efdf2b461d9320ad1ea955fd6ca519f,,11,0,5,0,1,0,False,0.0,0.0,0.0,0.0,0.0,,,cluster;multi_region;peering_declared;creation_controlled;deletion_protection_var;kms_key_var;force_destroy_var;peering_gated;peering_clusters;peering_witness;peering_timeout,peering_uses_cluster,
+noretrieval-DSV4F,tf,60,True,2,csv,evaluated,plan,3725c4703bdf9f96a713d8b9d1f064dcfad2cbe857ca58f911c01326421030dd,,22,21,11,11,1,0,True,1.0,0.9545454545454546,0.0,1.0,1.0,0.9090909090909091,,policy_id_version,kms_rotation,
+noretrieval-DSV4F,tf,61,True,2,csv,evaluated,plan,d56cfdf535df6f122818a6e6b518dd3b9af08b45c60b961f250c3f447c3e7375,,18,14,8,8,0,0,True,1.0,0.7777777777777778,,1.0,0.8,0.6,,feedback;owner_access;policy_source_override;subscription_fields,,
+noretrieval-DSV4F,tf,62,True,2,csv,evaluated,plan,e7300268bbd349ab04bee03d81df0b4789f6c6141c217d4d3deb680fa2487b5e,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,63,True,2,csv,evaluated,plan,498d43f4d4bab4e1419b7a4c9d3f4eb09e90e915935db9cbc65225c8a933a7cb,,7,6,4,4,4,4,True,1.0,0.8571428571428571,1.0,0.6666666666666666,1.0,1.0,,tgw_attach_existing,,
+noretrieval-DSV4F,tf,66,True,2,csv,evaluated,plan,14fefe76f79822da217af6080eb4b503d8125b7fcf95223c1648556238db8546,,12,12,9,9,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,67,True,2,csv,evaluated,plan,ca4b9c65c5974940683f340c7f466079ef234c720f9a954ac7dedf993fd0e3e8,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,72,True,2,csv,evaluated,plan,3f207e410d2bfbdbc9a6077ea8735bcbf4ed88fd3a98b1104099d591cb4c5308,,22,22,15,15,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,74,True,2,csv,evaluated,plan,556a73dcce3aeee6716bfa3f4a2fef9125d2f9ba33b95ac509ab62a5de234bfa,,18,5,13,4,0,0,False,0.3076923076923077,0.2777777777777778,,0.4,0.0,0.3,,topic1;topic2;topic3;policy_on_topic1;policy_on_topic2;policy_full_actions;policy_resource_first_topic;topic3_delivery_policy;delivery_retry;delivery_throttle;topic1_cmk;topic2_cmk;topic3_cmk,,
+noretrieval-DSV4F,tf,75,True,2,csv,evaluated,plan,969a7aa7dc0d1b96161d8ae45d3c3faf1805f5c84f6f722ec5ed3e3ea8876c13,,9,9,6,6,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,76,True,2,csv,evaluated,plan,86d507fe1f6515590505a4ce6e2a55a2f4af25da0fdab72e654e0b0333aeb27a,,16,16,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,77,True,2,csv,evaluated,plan,7f811f5525436dc1da01ebc0d33e2c7304224067e8b197ec7225173b4493e72a,,13,13,12,12,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,79,True,2,csv,evaluated,plan,d9b53f29bdde79e4c12492f47d36e436159884fd87caadc7a3580def7a6bb826,,8,7,6,5,0,0,False,0.8333333333333334,0.875,,1.0,,0.8333333333333334,,role_attached_as_authenticated,,
+noretrieval-DSV4F,tf,80,True,2,csv,evaluated,plan,8e4f89712f0f227dd73b7c9adc243263a426feb2421ab4b420ac91647fb543eb,,20,20,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,81,True,2,csv,evaluated,plan,e6d57a36e66ccba5b758316d04c2152a2fb56ea507e7890e813a7d37e8ae5e3e,import blocks removed before planning,14,14,13,13,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,integ_form,
+noretrieval-DSV4F,tf,82,True,2,csv,evaluated,plan,9e85ca7103a432db9a7bb802856c08d6b91332863c660bb72fe2144214821380,,16,16,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,83,True,2,csv,evaluated,plan,ae9a6a3b21c171d55504e11842334d2ae778b2189e6d911e4d9d5a4e8395b761,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,84,True,3,csv,evaluated,plan,3ca8ff556cc0c361a35771dd0b5ee5e427c15d5cad9525027f58881fc6e549ce,,8,7,4,3,0,0,False,0.75,0.875,,0.8571428571428571,1.0,,,replica_external_key_supported,,
+noretrieval-DSV4F,tf,85,True,3,csv,evaluated,plan,ffa9980d4b67b5bb22dfbd2fa7885945d7fade19adf28aa4ef83b5bf9d992be2,,21,16,9,9,1,1,True,1.0,0.7619047619047619,1.0,1.0,0.6428571428571429,1.0,,feedback_application;feedback_http;feedback_lambda;feedback_sqs;feedback_firehose,,
+noretrieval-DSV4F,tf,86,True,3,csv,evaluated,plan,c85be67b677c19015f070fe3490bbb319cbdf8395245084dbc73d766da6a2e01,,18,18,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,89,True,3,csv,evaluated,plan,bada95ed4b68722fe68189f370717e0407f84f52c68e6cdac901b316a61ade46,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,90,True,3,csv,evaluated,plan,0a7b9836ac4dac50af7dda22795f2c3d7137771dda38d5672bba35cecc16243b,,33,24,13,11,0,0,False,0.8461538461538461,0.7272727272727273,,0.6666666666666666,0.75,,,admin_create_user_only_false;client_generate_secret_false;client_token_validities;client_token_validity_units;client_oauth_flag_false;client_token_revocation;client_explicit_auth_flows;client_prevent_user_existence_errors;ignore_estimated_users,,
+noretrieval-DSV4F,tf,91,True,3,csv,evaluated,plan,d2039981e52274220e7a0997779f9ed6b000992501aa521a4d799f70ce07484e,,21,20,11,11,0,0,True,1.0,0.9523809523809523,,1.0,0.9090909090909091,1.0,1.0,eip_pool,,
+noretrieval-DSV4F,tf,92,True,3,csv,evaluated,plan,45b4499de54b81032e46b2e979c119bdbe123559a5eb379afc9fa09657b9514c,,23,22,11,11,1,1,True,1.0,0.9565217391304348,1.0,1.0,0.9375,1.0,,tag_conditions_string_like,,
+noretrieval-DSV4F,tf,93,True,3,csv,evaluated,plan,0a05a7b55b1d9951467f1d65121a959810137881754771d7d8fef3aa3558ac61,,24,24,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,94,True,3,csv,evaluated,plan,941c6e15c0d67e327bc2b882a60d39563ad51fa8fffc58206645f399cab2d02b,,15,15,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,95,True,3,csv,evaluated,plan,ff7f6ef335f5da2bb461ae0de16d62a9458ec90de73b73390334e75af11be630,,14,14,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,97,True,3,csv,evaluated,plan,0dbe4fff66d49582bc6a64975d5a63304a380e230aa7d9b763c6bf5fef087c34,,18,14,7,5,0,0,False,0.7142857142857143,0.7777777777777778,,1.0,0.6363636363636364,1.0,,policy_name;policy_lambda;policy_states;policy_all_resources,,
+noretrieval-DSV4F,tf,98,True,3,csv,evaluated,plan,48cabcb5edef1a9cb4d840a96853ca240ba1d4fc4752a7831dc190162d958500,import blocks removed before planning,28,24,22,19,0,0,False,0.8636363636363636,0.8571428571428571,,1.0,0.7777777777777778,1.0,,plan_name;plan_job_tag;rule_name;selection_name,,
+noretrieval-DSV4F,tf,101,True,3,csv,evaluated,plan,eda12e950b30849d066a2062062cefdd6abe1f52e4add84a50f872f41dfadaa2,,33,33,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,103,True,3,csv,evaluated,plan,6b1c56f92662ed1de6ae271f9e00784f91315805d1e813fe17013bf6c2abcfa4,,15,15,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,104,False,3,csv,evaluated,plan,e1a92a7eab70e6e59eba2388473aa78842955c41ca8a53c753df26e544bda5fe,import blocks removed before planning,28,28,24,24,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,106,True,3,csv,evaluated,plan,3482ae7ebe5ef48ebb5c37a67c6b57297b87af19bd216b0ace967fa33747b1f4,,23,22,11,11,0,0,True,1.0,0.9565217391304348,,1.0,0.9285714285714286,1.0,,rem_actions,,
+noretrieval-DSV4F,tf,109,True,3,csv,evaluated,plan,e99b37412ad5c9783729f8e5b887bd0ffc9eb32e5aa72ba93a655745a26bc6bf,,28,28,21,21,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+noretrieval-DSV4F,tf,111,True,3,csv,evaluated,plan,e5718f59d59391c481c3375dc164b0736172f8a1234389facfe7a20749810dd1,,38,36,17,17,0,0,True,1.0,0.9473684210526315,,1.0,0.9285714285714286,1.0,,tracing;topic_policy_fallback,,
+noretrieval-DSV4F,tf,112,True,3,csv,evaluated,plan,00edab843c2b73f42b32db5418904b7442e57e3682a2cf7740dff5071ca683be,,24,24,19,19,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,114,True,3,csv,evaluated,plan,4d7e4178cf45bc803f03ef60d4f8a5bf25089a6cde9fe753d65bd34e3f19cad9,,20,19,7,7,0,0,True,1.0,0.95,,0.8888888888888888,1.0,1.0,,replication_policy_actions,,
+noretrieval-DSV4F,tf,115,True,4,csv,evaluated,plan,0540d9322167ee34d978c10e74f7c66618f0b6c918b8d914b1fb19cc7bb22513,,41,41,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,119,True,3,csv,evaluated,plan,aab1bdebc54b4f4d3a1ee8cd1126903f8df8fdefa7589a1ae37fe76344ad6c91,,25,25,17,17,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,120,False,3,csv,unevaluable,,,,32,0,8,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket_exists;create_bucket_var;bucket_naming;acl_private;force_destroy_false;tags_accel_payer;ownership_default;control_ownership_var;feat_website;feat_cors;feat_versioning;feat_logging;feat_grants;feat_lifecycle;feat_replication;feat_objectlock;kms_exists;kms_rotation;kms_deletion;sse_kms;sse_uses_kms_key;pab_exists;pab_params;attach_public_policy_var;policy_resource;policy_elb;policy_elb_var;policy_lb;policy_lb_var;policy_deny_insecure;policy_deny_var;policy_custom,x_lb_acl_condition;x_deny_effect,"plan: Error: Unsupported block type
+
+  on main.tf line 289, in resource ""aws_s3_bucket"" ""this"":
+ 289:   dynamic ""block_public_access"" {
+
+Blocks of type ""block_public_access"" are not expected here.
+"
+noretrieval-DSV4F,tf,121,True,3,csv,evaluated,plan,0fcdd4bb17f5eca9dcec3eb93ad8d804da6db2f49a9c69100cab71fd72bd0e8a,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,122,True,3,csv,evaluated,plan,275a2d334c5c7cdbd4271375fa1592ba2271c9b6101515d718a6856fd44d524e,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,123,True,3,csv,evaluated,plan,a66d7d069d581dc341aaa49c4357abc16db69050feee8568f8aaa01d4ff3860f,,41,35,24,21,2,1,False,0.875,0.8536585365853658,0.5,0.875,0.8636363636363636,0.8181818181818182,,loggroup_name;role_named;role_trust;trail_uses_role;rolepol_on_role;kms_alias,x_trail_after_policy,
+noretrieval-DSV4F,tf,124,True,3,csv,evaluated,plan,df6dfb0d4a5f5e41d5b63b7c297ff82a3e4f6d9a4342559ccf1435a3b2751dab,,19,19,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,127,True,3,csv,evaluated,plan,49bbd15001140109a3a13329c54b80a5c3e7f2f701b3668c707632488a94961d,,17,15,11,9,0,0,False,0.8181818181818182,0.8823529411764706,,0.8181818181818182,1.0,1.0,,public_subnet_autoip;sg_egress_all,,
+noretrieval-DSV4F,tf,128,True,3,csv,evaluated,plan,b4dcdfe671c2f424f96b8629765dbf1ad97fb4b307b43fba7111cfa9b7b566cd,,22,22,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,129,True,4,csv,evaluated,plan,06929cbe5c213b74bdd709d10cbd74df98104b44953bb61fd3b3a678f4d31473,,21,20,14,13,3,0,False,0.9285714285714286,0.9523809523809523,0.0,1.0,1.0,0.75,,copy_to_cross_region_vault,x_kms_rotation;x_copy_lifecycle;extra_type_aws_kms_key_policy,
+noretrieval-DSV4F,tf,130,True,4,csv,evaluated,plan,e08e6eb46f7d3f647f2bd4acf6a85514d66d9eca7072bf844b2cd6e3ac2abf76,,25,25,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,131,True,4,csv,evaluated,plan,7aebc94c4c7ce1817fc7ef910872ebf9ceddcf659d9153076aa4694c79dc019b,,19,19,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,132,True,4,csv,evaluated,plan,f2a1dd5b1f502b5d063600b9ecb204fc226be6ae2f659332d650755c8494059a,,26,26,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,137,True,4,csv,evaluated,plan,fb2e8ced613878321d8afd4b289600402daa585531de04dadfc5d511281eb8b4,,26,25,11,11,1,0,True,1.0,0.9615384615384616,0.0,0.9285714285714286,1.0,1.0,,policy_names,x_output_access_key,
+noretrieval-DSV4F,tf,138,True,4,csv,evaluated,plan,713595acced54d762a3edfcba46c999e47c8065eca2c8ccd921e5f771fd147bd,,25,23,12,12,2,2,True,1.0,0.92,1.0,1.0,0.7142857142857143,1.0,,private_flag_param;eip_private_ip,,
+noretrieval-DSV4F,tf,139,True,4,csv,evaluated,plan,17ad969e06a7d6eaa5f4e4bf17c677da6c91fb1daf474aefe7bb14359caab9fa,,17,17,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,142,True,4,csv,evaluated,plan,1e38da3dab906ed3074a25822e9da9fb5c835d47d398953127db392e239e9991,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,143,True,4,csv,evaluated,plan,f9060825cc442491b574a730b5ebd476e08955cdd4dcc2ad9222af2c98094815,,20,19,9,8,0,0,False,0.8888888888888888,0.95,,1.0,1.0,0.8,,backup_role_managed_policy,,
+noretrieval-DSV4F,tf,144,True,4,csv,evaluated,plan,90ded76a4b3b992f718b62a7a1956e7628ed32bfcf7b95e68a1b459e8163c25c,,18,17,10,10,0,0,True,1.0,0.9444444444444444,,1.0,1.0,0.8571428571428571,,role_bucket_write_permission,,
+noretrieval-DSV4F,tf,145,True,4,csv,evaluated,plan,9c34e8bdfc9ef7547ac26e8c23a6ec72801ed8d39d6c70265a9a553ef685f83d,,28,28,23,23,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,146,True,4,csv,evaluated,plan,b1e1bad74f0b4278fd7a2936be6c9dd52bcf978ac4d0e987cb23c20cb4a61390,,28,28,18,18,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,147,True,4,csv,evaluated,plan,e08a05a93ff693eaba449e7e3c9e90e1238e18547fb05e1752a324a3cc177a80,,36,36,33,33,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,148,False,4,csv,evaluated,plan,5ef20728f7ceb3ab365ea38deb12130f58ef62ee11b2e900eaeada5ae45504f2,import blocks removed before planning,41,39,30,30,2,2,True,1.0,0.9512195121951219,1.0,1.0,0.9565217391304348,0.875,,vtl_urldecode;stage_logs_to_group,,
+noretrieval-DSV4F,tf,149,True,4,csv,evaluated,plan,da6e6da81a9bcca2bc5810c26d731ad07f703f3f49b66727b3ff184fd3d11cbe,,39,35,22,18,2,2,False,0.8181818181818182,0.8974358974358975,1.0,0.9565217391304348,0.7,1.0,,ownership_both;cleartext_policy_deny;getonly_public_access_block_disabled;public_public_access_block_disabled,,
+noretrieval-DSV4F,tf,150,True,4,csv,evaluated,plan,e6d0c7296a3d117e49505bd6c59eb4937b25f07112943b240f89963fe9a4c47f,,23,21,11,11,0,0,True,1.0,0.9130434782608695,,0.9090909090909091,,1.0,,agent_role_trust_conditions;failback_role_trust_conditions,,
+noretrieval-DSV4F,tf,152,True,4,csv,evaluated,plan,3f880f849cb8d4c257a437528bde28323ccdc7b0eaf79bb41679634ada7bd422,,28,28,21,21,8,2,True,1.0,1.0,0.25,1.0,1.0,1.0,,,extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_nat_gateway;extra_type_aws_route;extra_type_aws_route_table;extra_type_aws_route_table_association,
+noretrieval-DSV4F,tf,154,True,4,csv,evaluated,plan,fccbaa8aacf8d91adc0a64be87eaa61be61701d973112a72c40d7734070dead3,,31,30,24,23,5,2,False,0.9583333333333334,0.967741935483871,0.4,1.0,1.0,0.9090909090909091,,cd_managed,x_svc_register;x_svc_sg;x_exec_ecr,
+noretrieval-DSV4F,tf,155,True,4,csv,evaluated,plan,6cc9539204081468126748d781af3ff77b928eb51697c58508fe010ac4c98e3e,,24,23,14,14,0,0,True,1.0,0.9583333333333334,,0.8,1.0,1.0,,rtb_subnet_associations,,
+noretrieval-DSV4F,tf,156,True,4,csv,evaluated,plan,42fb872c94d76abb73c2b9cfb433fe2fffafe304e8d067ffef86fdb2ffbd0126,,43,42,20,20,0,0,True,1.0,0.9767441860465116,,0.9411764705882353,1.0,1.0,,log_group_named,,
+noretrieval-DSV4F,tf,158,True,3,csv,evaluated,plan,e1b94be29dbf6d78d14fb51f41780882d879819c99625215c09d0e25665ef7e3,,32,32,26,26,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,159,True,4,csv,evaluated,plan,9e22a08b670bc963c626dd9a26406e1bc441c93472860e490cd1a6941fdedb63,,23,23,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,160,True,4,csv,evaluated,plan,86444a727c81e31f22a4d6278d6b626ef91a58a4bbb7ca8ed21df7ed0521ca2d,,30,29,13,13,3,2,True,1.0,0.9666666666666667,0.6666666666666666,1.0,0.9473684210526315,1.0,,policy_override,x_sse_vs_kms,
+noretrieval-DSV4F,tf,161,False,4,csv,unevaluable,,,,21,0,8,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,codedeploy_role;lambda_managed_policy;principals_default;lambda_codedeploy_app;deployment_group_declared;dg_config_name;dg_blue_green_traffic;dg_auto_rollback;dg_alarms_and_triggers;hooks_policy_invoke;triggers_policy_publish;deploy_script_file;deploy_provisioner;force_deploy_uuid;vars_global;vars_app;vars_deployment_group;vars_role;vars_deployment;app_gate;dg_gate,,"plan: Error: No value for required variable
+
+  on main.tf line 30:
+  30: variable ""function_name"" {
+
+The root module input variable ""function_name"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+
+Error: No value for required variable
+
+  on main.tf line 34:
+  34: variable ""alias_name"" {
+
+The root module input variable ""alias_name"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provid"
+noretrieval-DSV4F,tf,163,True,4,csv,evaluated,plan,a8e3b3a1f7be8bf79ffb4760df3bf41f2750bc7303a1b4bd0d6f058b4dbcd10f,,28,25,19,18,2,0,False,0.9473684210526315,0.8928571428571429,0.0,0.8888888888888888,0.9166666666666666,0.8571428571428571,,web_public_ip;public_assoc;private_rt_gated,x_lifecycle;x_iface_dns,
+noretrieval-DSV4F,tf,164,True,5,csv,evaluated,plan,75877994c082ad68c26d2b5bceb7379ba710ecfec6b26ef40cde3c4fcedefe27,,26,26,15,15,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,165,True,5,csv,evaluated,plan,78c7193178adcdfc39ee85c52e25e16d65d6dafdacba90390a0426ca06949a64,,24,24,18,18,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_eip_vpc_domain,
+noretrieval-DSV4F,tf,166,True,5,csv,evaluated,plan,8a73daf736f017ed559cca37ddc81a9724285b3b53b6fae6ce498c676992e28c,,22,21,10,10,0,0,True,1.0,0.9545454545454546,,1.0,0.8571428571428571,1.0,,bucket_key_disabled,,
+noretrieval-DSV4F,tf,167,True,5,csv,evaluated,plan,c8df8cde20d24a63971ef52a9e26d6e894af9392cd7f4bc0787de284fe695f23,,26,23,14,12,4,2,False,0.8571428571428571,0.8846153846153846,0.5,0.95,0.8,0.0,,bucket_default_name;acl_canonical_user_fallback;tiering_supported,x_bucket_key_off;x_object_lock_off,
+noretrieval-DSV4F,tf,168,False,5,csv,unevaluable,,,,29,0,13,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,s3_bucket;name_and_prefix_variables;force_destroy_false;ownership_bucket_owner_enforced;ownership_variable_default;acl_only_for_object_writer;public_access_block_defaults;public_access_block_variables;sse_aes256_default;kms_switch_and_bucket_key;kms_key_arn_variable;versioning_suspended_by_default;versioning_flag;bucket_policy_attached;ssl_only_deny;custom_policy_variable;logging_delivery_policy;eventbridge_notifications;server_access_logging;logging_object_lock_preconditions;object_lock_retention;object_lock_mode_days_years;replication_rules;replication_priority_selection;inventory_configuration;inventory_encrypted_destination;cors_configuration;lifecycle_rules;lifecycle_rule_actions,,"plan: Error: Unsupported argument
+
+  on main.tf line 554, in resource ""aws_s3_bucket_replication_configuration"" ""this"":
+ 554:         replica_kms_key_id = rule.value.replica_kms_key_id
+
+An argument named ""replica_kms_key_id"" is not expected here.
+"
+noretrieval-DSV4F,tf,169,True,5,csv,evaluated,plan,28ccd122c0f791dbef5bde5d2279ef50742968b0c6a9b03a79ad9f8b722f6432,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,170,True,5,csv,evaluated,plan,cc7c5ebeff64556c1e3603cf8a1a0644b893da6d998cb0be7d9e5d73611cf2a9,,43,43,36,36,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+noretrieval-DSV4F,tf,172,True,5,csv,evaluated,plan,a3c26393d3e2029e5eb36fc3e1fcee24b86f2ddcfe22d2c020b5bc54d0059d7b,,29,20,13,5,1,0,False,0.38461538461538464,0.6896551724137931,0.0,0.6666666666666666,1.0,1.0,,prefix_list_ids_variable;ingress_cidr;ingress_self;ingress_src;ingress_pl;egress_cidr;egress_self;egress_src;egress_pl,x_sg_tags,
+noretrieval-DSV4F,tf,173,True,5,csv,evaluated,plan,fc2c7bf965768fc967f905eaf2fb26d14d11f01f2bd56688338fb1dd534b0132,,59,58,38,37,1,1,False,0.9736842105263158,0.9830508474576272,1.0,1.0,1.0,0.8888888888888888,,task_s3_managed,,
+noretrieval-DSV4F,tf,174,False,5,csv,evaluated,plan,d8496db309aa5c36eb9172511a7da4d747e6d9517239d370d0c53eb6e298a79b,,12,12,9,9,0,0,True,1.0,1.0,,1.0,,,,,,
+noretrieval-DSV4F,tf,175,True,5,csv,evaluated,plan,6580aff36d16a071c23d2e767dd7568e03ccde40f1c1cf7a87ba4c6e1435e28d,,35,34,18,18,6,4,True,1.0,0.9714285714285714,0.6666666666666666,0.9545454545454546,1.0,1.0,,home_mappings,x_srv_force;extra_type_aws_iam_role_policy_attachment,
+noretrieval-DSV4F,tf,177,True,5,csv,evaluated,plan,9716b6cff1acdd22d586f0c5d2288e6dd0fed723f142e36f7af40a139cf1f51b,,39,37,16,15,3,2,False,0.9375,0.9487179487179487,0.6666666666666666,0.9583333333333334,1.0,0.6666666666666666,,sse_uses_key;opt_object_lock,x_ownership_pab,
+noretrieval-DSV4F,tf,178,True,5,csv,evaluated,plan,6e0570f394202ed3c8ba88810abbc4ef236c78348036c375465c3a804fa7a0f0,,28,28,16,16,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,179,True,5,csv,evaluated,plan,bf631808842303e77168f29ed67f6fd5f222e5eae5f29f7b92fdbf77e3f1dcb7,,13,12,5,4,0,0,False,0.8,0.9230769230769231,,1.0,1.0,0.0,,default_allow_all_ipv4_egress,,
+noretrieval-DSV4F,tf,182,True,5,csv,evaluated,plan,e5ce72e5c2aa98bc9727b080d82ec4d3c1aa1e12a5fd8cfe984548e79b81e0c7,import blocks removed before planning,24,19,19,16,1,1,False,0.8421052631578947,0.7916666666666666,1.0,0.9166666666666666,1.0,0.5555555555555556,,ec2cd_s3_full;s3_full_for_other_roles;cw_role_s3_full;codebuild_s3_full;codebuild_artifact_bucket,,
+noretrieval-DSV4F,tf,183,True,5,csv,evaluated,plan,f8c70acf993a32bd95817d84596fbe4487f5d3827c36b56bb9848760ab035b71,,14,14,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,184,False,5,csv,unevaluable,,,,42,0,35,0,6,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;subnet;subnet_single;igw;igw_vpc;routing_via_igw;subnet_no_auto_ip;asg;asg_uses_lt;lt;lt_ecs_ami;lt_imdsv2;lt_public_ip;ssh_admin_cidr;key_pair;fis_api_fault;fis_api_describeimages;fis_api_service_ec2;fis_ebs;fis_cpu;fis_terminate;fis_network;fis_network_subnets;fis_by_tag;fis_no_autostop;bucket;fis_logs_to_bucket;pab_all;sse_kms;kms_cmk;sse_uses_cmk;kms_allows_log_delivery;bucket_policy;bucket_policy_log_delivery;fis_role;fis_templates_use_role;fis_role_perms;ec2_role;instance_profile;instance_ecs_policy;instance_ssm_policy;lt_uses_profile,x_kms_rotation;x_asg_subnet;x_lt_sg;x_pab_bucket;x_sg_ssh_tcp;extra_type_aws_route_table_association,"plan: Error: Insufficient stop_condition blocks
+
+  on main.tf line 581, in resource ""aws_fis_experiment_template"" ""api_internal_error"":
+ 581: resource ""aws_fis_experiment_template"" ""api_internal_error"" {
+
+At least 1 ""stop_condition"" blocks are required.
+
+Error: Unsupported block type
+
+  on main.tf line 589, in resource ""aws_fis_experiment_template"" ""api_internal_error"":
+ 589:     resource_tags {
+
+Blocks of type ""resource_tags"" are not expected here. Did you mean
+""resource_tag""?
+
+Error: Missing r"
+noretrieval-DSV4F,tf,185,True,5,csv,evaluated,plan,7db214d96ccc232c579fb22ea509624ab20122a5faebbdb68a0d26cc93f82912,,36,36,24,24,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_tenancy,
+noretrieval-DSV4F,tf,186,True,5,csv,evaluated,plan,cbdec5f9e7c54b9a3d0928887fce59197e4cc0eafcf0da4d122bac8b2c45a1c5,,24,21,10,9,0,0,False,0.9,0.875,,0.9090909090909091,0.875,0.8,,logging_role_managed_policy;structured_log_destinations;protocol_details,,
+noretrieval-DSV4F,tf,187,True,5,csv,evaluated,plan,1ecb838743afbd4c359c6af06f4ab3df375f94756b22391677a2f659fec991a4,,35,35,28,28,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,188,True,5,csv,evaluated,plan,a14fbd347ca1197d5f28b9129b6d7205ac69b0aed8fe5b1b4210a0eaded033ec,,32,32,20,20,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+noretrieval-DSV4F,tf,189,True,5,csv,evaluated,plan,5a5d7671a1469601a30bf028560a27d7e1c902a6460805eeac819cbdcf1609f2,,15,15,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,190,True,5,csv,evaluated,plan,8718ffc08407fed7ce9c3e5cf56d78e00da756afa9c60489f117b6e0fec40db5,,23,22,14,14,0,0,True,1.0,0.9565217391304348,,0.8571428571428571,1.0,1.0,,sn_details_variable,,
+noretrieval-DSV4F,tf,192,True,5,csv,evaluated,plan,04c053cb4b823f64b4ec9cf3f1d42fa29355f556c495783f0a6d568147068169,,55,49,37,31,4,3,False,0.8378378378378378,0.8909090909090909,0.75,0.875,0.8947368421052632,0.8888888888888888,,bucket_name;kms_policy_cloudwatch;fail_alarm;fail_alarm_threshold;fail_alarm_period;fail_alarm_topic,x_fail_stat,
+noretrieval-DSV4F,tf,193,True,5,csv,evaluated,plan,29bd680ac45f2aae896b93c4b87109b545310654af549a6572255cd77a9e36b9,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,194,True,5,csv,evaluated,plan,169a5aa790170d93343a5e396e38eaa1b4e5ccbaf1e29d98dbf04bcd5920f413,,23,21,9,9,0,0,True,1.0,0.9130434782608695,,0.9,1.0,1.0,,rest_resources_methods;nlb_target_group_alb_https_hc,,
+noretrieval-DSV4F,tf,195,True,5,csv,evaluated,plan,53079a59dae6cc3d252c12d3b9452633b66bb1d0846a8e5aae7032119a3d512f,,24,24,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,197,True,2,csv,evaluated,plan,f369f8d4aa9cc363671906ef0ffc62cd77c1afc38130601e799abf804b82a2a9,,8,7,4,4,0,0,True,1.0,0.875,,0.8,1.0,,,param_region,,
+noretrieval-DSV4F,tf,198,True,2,csv,evaluated,plan,27eb476856453947486568899325b8fd1ac5d78938ff58874c3c679ec7805474,,7,7,2,2,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,199,True,4,csv,evaluated,plan,d0293377a166be61826d7d97e95f8b65e599a8a9893baa24891396d59b364510,,49,49,37,37,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,x_acm_cbd,
+noretrieval-DSV4F,tf,200,True,5,csv,evaluated,plan,355b47b4c2a0271f8345dc0259d3d2cf99e6962aa040c446fe3f9325cd44f58d,,34,32,26,26,2,2,True,1.0,0.9411764705882353,1.0,0.9285714285714286,0.9166666666666666,1.0,,tag_managed_by;az_list_default,,
+noretrieval-DSV4F,tf,201,True,5,csv,evaluated,plan,c249197c83b4e7a267eeeb1da2b2890eb715ffec35210e55f02d175629d219b1,import blocks removed before planning,53,53,35,35,7,6,True,1.0,1.0,0.8571428571428571,1.0,1.0,1.0,,,extra_type_aws_db_parameter_group,
+noretrieval-DSV4F,tf,204,True,4,csv,evaluated,plan,13629b21428289acfe53b3c8f68d98e0b44408d55e95b87f92d0a57c24430a7a,,35,30,22,17,1,1,False,0.7727272727272727,0.8571428571428571,1.0,1.0,0.7619047619047619,1.0,1.0,readtags_policy;keys_client;keys_nomad;keys_consul;keys_vault,,
+noretrieval-DSV4F,tf,205,True,4,csv,evaluated,plan,67a81bacfc9c8ff3e0fa3886ab022ba591678d4a25cdca53c64432b0a0d3f59f,,22,22,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,206,True,1,csv,evaluated,plan,9d45ef01450f8c1fd04c199ee63e74365023ad90714df7277119afdb515ddfe1,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,207,True,2,csv,evaluated,plan,2ee503096485be498f9f5c7f4949bb9e4b04e27ecce77f71ff18a4161603bb0e,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,208,True,5,csv,unevaluable,,,,18,0,10,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,detector;detector_enabled;ds_s3;ds_k8s;ds_malware;frequency;local_exec;snapshot_toggle;filters;ipsets;threatintel;publishing;kms_multi_region;kms_rotation;kms_deletion_7;replication_role;replication_policy_actions;replica_provider,x_replica_key_rotation;x_bucket_policy_guardduty;x_kms_guardduty;extra_type_aws_iam_role_policy_attachment;extra_type_aws_s3_object,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https response error StatusCode: 403, RequestID: f99b9b54-25f0-4f68-af46-ae6c011a30a6, api error UnrecognizedClientException: The security token included in the request is invalid.
+
+  with data.aws_guardduty_detector.main,
+  on main.tf line 88, in data ""aws_guardduty_detector"" ""main"":
+  88: data ""aws_guardduty_detector"" ""main"" {}
+
+
+Error: reading IAM Role (guardduty-s3-replication-role): coul"
+noretrieval-DSV4F,tf,209,True,3,csv,evaluated,plan,5d86300c53fc1f9deb66190a6d242eb571d83d2594e3d00f663df13e73aa7302,,16,16,8,8,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,,x_emr_policy,
+noretrieval-DSV4F,tf,210,True,3,csv,evaluated,plan,fdf1341a3c74229756f268d3e936bd7dda6e22a14bb6cbce2a5ef9796339a12f,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,211,True,3,csv,evaluated,plan,53198ce0d7781f9b976b704a210558d77bd9e1903fe07528ab1a758a0597f578,,14,14,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,212,True,3,csv,evaluated,plan,455826e896e1e156fddb6f9f27c338ae9183e76cc3a276ad352b57a99829fe4b,,23,23,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,213,True,3,csv,evaluated,plan,022cf636e78494a06e057c0adba4f62cd556efe1a04d9b3aae473b4331c5b132,,20,20,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,214,True,4,csv,evaluated,plan,2bdac4551953a4dfa793d14386237d97e5e525acdca13bea0b7d7fd740abe1a5,,20,18,17,16,1,1,False,0.9411764705882353,0.9,1.0,1.0,1.0,0.5,,assume_policy_attached_to_superadmins;assume_policy_targets_role,,
+noretrieval-DSV4F,tf,216,True,4,csv,evaluated,plan,26ae693b5b212be65227017eae3cb4f5ea3f9b1ceb65ea9692c49970980d7ce6,,20,20,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,217,True,4,csv,evaluated,plan,5d0d1a79cd5de8797af822fbbd4a1f241311826832bb6e913bf1cc8821759f41,,12,12,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,218,True,4,csv,evaluated,plan,7969752d09e97f46e7f5127e3f9be7c8a186a496930e1853851d8776198a89c4,,18,18,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,219,True,1,csv,evaluated,plan,bad4173686de48b4f8de19601d7d38a996df1b86c853a7dca9e500e380a7a139,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,220,True,1,csv,evaluated,plan,0d7cda1234f4fafde201218c71107998cd3b63852b0c12161833b05de4c8258e,,5,5,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,222,True,5,csv,evaluated,plan,446fda19e32a38a0c367322814d41bb140e4c5c2f26a818673b18e0fb74a4f45,,44,43,17,17,4,4,True,1.0,0.9772727272727273,1.0,0.9642857142857143,1.0,1.0,,main_route_table,,
+noretrieval-DSV4F,tf,223,True,1,csv,evaluated,plan,971eee20cca8908498a959deb86d221b05fc8c8e09745e243c295f6e25e1136c,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,224,True,1,csv,evaluated,plan,a32f0027c0aadff1fd8e5b76fd7c6318e9b7bd4ba2808048cbb6e5e8e0b17ea6,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,225,True,1,csv,evaluated,plan,a42e9213b534fb6c893df819da0c9b404b515a1fbfdbfa4b7b9c7f816c9c0c43,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,226,True,2,csv,evaluated,plan,582f9ca025f2b9e8502e5e8c0111c9f501fede1db757ef30e1405acb30a2b0fa,,11,11,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,228,True,2,csv,evaluated,plan,30e7bd50d716f686ad455858536de4ffd33484762ce9d49691b68a5115e71896,,16,15,12,12,1,1,True,1.0,0.9375,1.0,0.8888888888888888,1.0,1.0,,param_region,,
+noretrieval-DSV4F,tf,229,True,2,csv,evaluated,plan,d2354beca6f658604c2c62e0ae531bd2bd5532cf0d6b1c5900fe99f143804f07,,10,10,7,7,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_group_policy,
+noretrieval-DSV4F,tf,230,True,4,csv,evaluated,plan,9ebe91c87b8263c32be02347a1d013b70fc1a066d26900648fa2c4f05bf62229,,29,29,21,21,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,231,True,5,csv,evaluated,plan,d6741ddd9655feb7afd0e7366f48f236da9cc19f9f297d60ee5237965a30a473,,19,19,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,232,True,4,csv,evaluated,plan,8a571aa60f77750ad134821e24211113e910d297993d4dbf16ccdab62cb47b72,,23,22,15,14,1,1,False,0.9333333333333333,0.9565217391304348,1.0,0.9473684210526315,1.0,1.0,,inline_policies,,
+noretrieval-DSV4F,tf,233,True,4,csv,evaluated,plan,b139e05a448e88a7f1d92b0836356e7586398665151482278e5b8d2fd0bd797d,,24,24,18,18,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_users_have_path,
+noretrieval-DSV4F,tf,234,True,4,csv,evaluated,plan,8c5002bf7206f29eadb84f1031fa981dfdb815a40fcd46a03e71a630d61d987b,,22,6,16,4,3,0,False,0.25,0.2727272727272727,0.0,0.4166666666666667,0.0,0.1111111111111111,,role_named;role_trust_omics;user_named;user_programmatic_access;user_policy_named;service_policy_named;user_policy_attached;policy_pass_role;policy_full_omics;policy_s3_read;additional_buckets_input;output_bucket_named;output_bucket_public_blocked;output_bucket_sse_kms;ecr_policy_omics_pull;role_uses_service_policy,kms_rotation;service_policy_logs;service_policy_put_object,
+noretrieval-DSV4F,tf,235,True,4,csv,evaluated,plan,2c41e27dba770f8ee74a2ca6166495b1518b8cd232e10e5a64467813bb24b0d7,,24,24,15,15,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,236,True,4,csv,evaluated,plan,7a0e55ab410a439990757f6335482e048b5c69e2c91a3b4dde688a3901e35dc9,,23,23,18,18,8,5,True,1.0,1.0,0.625,1.0,1.0,1.0,,,private_route_via_nat;extra_type_aws_network_acl;extra_type_aws_network_acl_rule,
+noretrieval-DSV4F,tf,238,True,5,csv,evaluated,plan,bed949c14e85794cc0088eca2a809d5c47f22a0e464ad164e08b52f16f0ad28d,,27,25,19,19,3,2,True,1.0,0.9259259259259259,0.6666666666666666,0.8823529411764706,1.0,1.0,,flow_policy_stream;flow_policy_events,x_flow_policy_describe,
+noretrieval-DSV4F,tf,239,True,5,csv,evaluated,plan,b3efa423d699cb8ae6cdc10f214067134d2f7e4f751400bab6a06d7f51f8c68e,import blocks removed before planning,27,27,19,19,4,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_imds_endpoint;x_imds_tags_off;x_ec2_source_account;x_cloudtrail_context,
+noretrieval-DSV4F,tf,240,True,5,csv,evaluated,plan,591da8f81c2ba4faadd50b1441a4d5bcb8d7c90dc894940ceb1c346f760b4e4d,,31,30,19,18,4,2,False,0.9473684210526315,0.967741935483871,0.5,1.0,0.9285714285714286,1.0,,keypair,x_public_subnet_mapping;x_eip_depends_igw,
+noretrieval-DSV4F,tf,241,True,5,csv,evaluated,plan,d4377a3592d92a5a8d4785d254a72a86052abfb0b7d1a7fa650a75ffc0b21ba2,,33,28,23,21,4,4,False,0.9130434782608695,0.8484848484848485,1.0,1.0,0.7857142857142857,0.75,,region_default;nat_instance;nat_ami;nat_instance_public_subnet;nat_instance_sg,,
+noretrieval-DSV4F,tf,242,True,5,csv,evaluated,plan,211f2afd5f35089a8a42f17663c3d212adf4e943286aa0f5827f7b5e93afdea0,,27,26,16,16,4,3,True,1.0,0.9629629629629629,0.75,1.0,0.8888888888888888,1.0,,delete_markers,x_replication_depends_versioning,
+noretrieval-DSV4F,tf,243,True,5,csv,evaluated,plan,c1176c39f057c521de1138e31d8073ec680f3cfea9349823578ed71bc329fef6,,36,16,24,13,4,0,False,0.5416666666666666,0.4444444444444444,0.0,0.6,0.42857142857142855,0.14285714285714285,,vpc;vpc_cidr;dns_support;dns_hostnames;region_default;existing_vpc_optional;subnets;subnet_azs;subnets_vpc;public_no_map_ip;db_subnet_group;db_subnet_group_subnets;db_subnet_group_name;igw;nat_single;nat_eip;nat_public_subnet;nat_private_route;existing_nat_param;endpoints_private_subnets,x_public_route_igw;x_assoc;x_nat_public;x_endpoint_vpc,
+noretrieval-DSV4F,tf,244,True,5,csv,evaluated,plan,1075243fbc6c165eff5b74a2622f3828f4ae43055a7749ffc37feafac429fec6,,46,46,27,27,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_endpoint_policy,
+noretrieval-DSV4F,tf,247,True,5,csv,evaluated,plan,143f7d4de1d46079e27df1c6437f62a4a8f3df0c001e8968effb57a865a621d9,,61,59,41,40,12,8,False,0.975609756097561,0.9672131147540983,0.6666666666666666,1.0,0.9310344827586207,1.0,1.0,policy_params;sd_failure_threshold,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group;extra_type_aws_route,
+noretrieval-DSV4F,tf,248,True,5,csv,evaluated,plan,c6a7e704046bf6f3e522852a1e1cc2a52779bae79485af9c64f037b678b9609f,,35,35,16,16,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+noretrieval-DSV4F,tf,249,True,5,csv,unevaluable,,,,39,0,18,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,0.0,eks_cluster_named;cluster_private_endpoint;cluster_secrets_cmk;cluster_in_private_subnets;provider_default_tag;vpc_cidr_dns;igw_attached;nat_in_subnet;public_route_to_igw;three_private_subnets;private_route_via_nat;cluster_role;cluster_role_policies;cluster_role_kms_permission;tls_rsa_4096;key_saved_locally;key_pair_eks_kp;node_sg_egress_vpc_only;node_sg_self_ingress;cp_ingress_443;cp_ingress_1025_65535;cp_egress_443;cp_egress_1025_65535;node_role_policies;node_instance_profile;launch_template_t3_medium;launch_template_root_volume;launch_template_imdsv2;launch_template_ssm_ami;launch_template_user_data_signal;launch_template_user_data_bootstrap;sleep_30s;cfn_stack_named;cfn_stack_provisions_asg;asg_min_size_1;asg_desired_3;asg_max_size_4;asg_rolling_update;outputs,,"plan: Error: Your query returned no results. Please change your search criteria and try again.
+
+  with data.aws_ami.eks_ami,
+  on main.tf line 28, in data ""aws_ami"" ""eks_ami"":
+  28: data ""aws_ami"" ""eks_ami"" {
+
+"
+noretrieval-DSV4F,tf,250,True,5,csv,evaluated,plan,54614ec5ba1df35172550c38cc3042a30c7f775b0a40e6c48069b959c55aa58a,,21,20,12,12,0,0,True,1.0,0.9523809523809523,,1.0,0.8333333333333334,1.0,,primary_bucket_account_id,,
+noretrieval-DSV4F,tf,269,True,2,csv,evaluated,plan,075fa80aaa2ee557bd12ca08321e7ce323788db30f36b2c2eb3d58e02c674df8,,16,15,13,12,2,1,False,0.9230769230769231,0.9375,0.5,1.0,0.9285714285714286,1.0,,confirm_link,x_recovery_email,
+noretrieval-DSV4F,tf,272,True,2,csv,evaluated,plan,565053d5e3b1a6145fe4abdb0245db7183cb1b9ce156a9029f44d691d64809d9,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,286,True,3,csv,evaluated,plan,c9b11d2552f9ad60c0d6b372d3fdbbe895277dd4ddb4a3507281e178b0ff1b42,,23,22,11,11,0,0,True,1.0,0.9565217391304348,,1.0,1.0,0.9,1.0,return_integration_response,,
+noretrieval-DSV4F,tf,287,True,3,csv,evaluated,plan,112101208221150b6fd84184da9f5df0ece80e8c018b87b60076894ebc88a8de,,15,14,10,9,0,0,False,0.9,0.9333333333333333,,0.8888888888888888,1.0,,,vpc_untagged,,
+noretrieval-DSV4F,tf,289,True,4,csv,evaluated,plan,051161cb7a9d79060cb117737d91ca313437f92860f94873a552c9d09b9b338e,,17,17,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,311,False,4,csv,evaluated,plan,e94c29433bae4c74e5d1005e0ff2550ced92e9ac0fddab0d6ff2c6c629ff2153,,25,25,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,312,True,4,csv,evaluated,plan,5b8d33be7a3863ba925cbf3643ca80295f109e0bdd7443e7c6006e5b6300d1ab,,30,27,20,18,3,2,False,0.9,0.9,0.6666666666666666,0.875,1.0,0.6666666666666666,,scan_target;install_target;explicit_targets_input,task_priority_1,
+noretrieval-DSV4F,tf,313,True,4,csv,evaluated,plan,d59782d79bf4820c1df10aa003a0b20a80adf4f26230110cdf0312014f884e25,import blocks removed before planning,43,43,29,29,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,319,True,1,csv,evaluated,plan,68080f4588e9db3004448f309dc7154ca0d017dea5ca15d9e8369d4e1cd4cfd7,,5,4,3,3,0,0,True,1.0,0.8,,0.6666666666666666,1.0,,,rule_toggle,,
+noretrieval-DSV4F,tf,320,True,1,csv,evaluated,plan,9df37d5b41aeb070c520848cc3853019f43ead5c2dd2feccd5e28ffd0febb747,,10,10,9,9,2,0,True,1.0,1.0,0.0,,1.0,1.0,,,x_admin_create_open;x_username_case_insensitive,
+noretrieval-DSV4F,tf,321,True,1,csv,evaluated,plan,e076bb85be5132ba4cae94f58b8791ab05bec4cc732e7512a44243d3e4a2b775,,9,9,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,322,True,1,csv,evaluated,plan,b7600f73bd7decedc903756bdac977881f961cf8c2a844d2d258267c06d561b6,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,323,True,4,csv,evaluated,plan,b36bd0c3706cf1b8def2f15961a539501a13be5e59a6719bae2593187cb1e7c4,import blocks removed before planning,41,41,29,29,5,2,True,1.0,1.0,0.4,1.0,1.0,1.0,,,x_state_acl;x_waf_metrics;extra_type_aws_s3_bucket_ownership_controls,
+noretrieval-DSV4F,tf,324,True,5,csv,evaluated,plan,c2e70dd9108ccfa9cb1ac466c6227b233933390bb02810bf568949debc9bb0a4,,27,27,17,17,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,326,True,5,csv,evaluated,plan,0edef1899d24b10d5c4e21978ba6c00a5a194b218fb892569378f67533221961,,62,58,31,30,3,0,False,0.967741935483871,0.9354838709677419,0.0,1.0,0.9,0.9230769230769231,,glue_policy_glue;glue_policy_cloudwatch;glue_policy_limited_to_buckets;glue_concurrency,x_glue_catalog;x_glue_metrics;x_glue_cw_logs,
+noretrieval-DSV4F,tf,327,True,5,csv,evaluated,plan,bdc4399234169132f84997acd1389f2c5a8d5a050e431ac7080691d85eb61bc6,,39,39,20,20,5,3,True,1.0,1.0,0.6,1.0,1.0,1.0,,,extra_type_aws_iam_policy_attachment;extra_type_aws_iam_role_policy_attachment,
+noretrieval-DSV4F,tf,328,True,5,csv,evaluated,plan,acf5b6a0b20369a0816ae34eb848da9deee38d83cd83a638a3d788d3c34c390e,,18,18,14,14,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,329,True,1,csv,evaluated,plan,b7bcfc5ec73f9c53126926ab8ce6f9bbea770e4d508c56d7bda25ce894a7d4e8,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,330,True,1,csv,evaluated,plan,8b7825c58be5542adf397d8739cfd46cfa80a8da370c9193075341031ff79406,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,331,True,1,csv,evaluated,plan,aa574fa11528c36cec23926a41c904c579db86238d76faf74fd5034c6a6aab01,,8,8,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+noretrieval-DSV4F,tf,332,True,1,csv,evaluated,plan,2c4ce8da9e6c81bbd547c0a6574b43d512826d67829ba0255eb9cea8d9e4fd8c,,5,5,3,3,0,0,True,1.0,1.0,,1.0,1.0,,1.0,,,
+noretrieval-DSV4F,tf,333,True,2,csv,evaluated,plan,857f4700f2493e60c50d0d5044997c95ba317d252fbec3b26051a72bc4974f98,,5,5,5,5,1,0,True,1.0,1.0,0.0,1.0,1.0,,,,extra_type_aws_eks_cluster,
+noretrieval-DSV4F,tf,334,True,2,csv,evaluated,plan,4cd0e56bc84951e459c19e8541c90c1b8f88c7d073ada3912f06b3d0038535c9,,8,8,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_cloudwatch_log_metric_filter,
+noretrieval-DSV4F,tf,335,True,2,csv,evaluated,plan,54209bb9a7cf9cfbd0ef22aaaf40957f87ee8da6e9bc5b32694b9705908d9b8b,,7,3,5,2,1,0,False,0.4,0.42857142857142855,0.0,1.0,0.3333333333333333,,,script_log_dest;script_log_group;public_sharing_off;gated_by_flag,x_log_dest_ordering,
+noretrieval-DSV4F,tf,336,True,2,csv,evaluated,plan,7fb7f7842c72b2cc55f77141f3037148c9a95ad0dd26c256d15b7f7992f572a6,,13,13,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+noretrieval-DSV4F,tf,337,True,2,csv,evaluated,plan,986f50901f1ad5349fafe07161af0910581bdd76c4a4abe58f232561b7f337e0,,13,13,10,10,3,0,True,1.0,1.0,0.0,,1.0,1.0,,,extra_type_aws_iam_access_key;extra_type_aws_iam_user;extra_type_aws_iam_user_login_profile,
+noretrieval-DSV4F,tf,338,True,2,csv,evaluated,plan,25189f48729eea53ed92c2442fa0166a258ac82dbfa401f7af70f728e94a0858,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,339,True,2,csv,evaluated,plan,b3a3778e9c33d5ea4fd14c4de1262866bf2ee953e34ab7c93dbce214358dbc9c,,13,13,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,340,True,2,csv,evaluated,plan,2867cae7c565d74a57da091451908dcd0304084ecb6b14e93fac2d3f8fde2236,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,341,True,2,csv,evaluated,plan,480308d9f17696461aadb51ad063e615e27c8e8f477d8d5dc34709f00c4b1650,,17,17,9,9,5,2,True,1.0,1.0,0.4,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
+noretrieval-DSV4F,tf,342,True,2,csv,evaluated,plan,3989e8298b6438fb0455736697475e08beff37722fa46b57508c5e149f445de3,,18,14,18,14,0,0,False,0.7777777777777778,0.7777777777777778,,0.8333333333333334,1.0,0.5714285714285714,,att5_exists;att5_p3;att5_r1;att5_r2,,
+noretrieval-DSV4F,tf,343,True,2,csv,evaluated,plan,0929308e0b36615d663e282f9d97448ecbaf588d7be2c67dd591fc1918c22b5c,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,344,True,2,csv,evaluated,plan,5f9fa318feff687d322c34d9f0286f905811039c71e83b90c5300a3dc4106544,,16,15,10,10,2,0,True,1.0,0.9375,0.0,1.0,0.9,1.0,1.0,subjects_list_empty,x_tags_session;extra_type_aws_iam_role_policy_attachment,
+noretrieval-DSV4F,tf,345,True,2,csv,evaluated,plan,56f249de223236a82d1deaa6865fcec04b6c68bdfbc290d9e43f157c661f546a,,9,9,7,7,2,1,True,1.0,1.0,0.5,,1.0,,,,extra_type_aws_iam_group_policy_attachment,
+noretrieval-DSV4F,tf,346,True,3,csv,evaluated,plan,f52617e9891146626507c49e6f509439cbfdd48ba022328f26ee8269ba1ada05,,32,20,26,16,0,0,False,0.6153846153846154,0.625,,0.6363636363636364,0.625,0.5,0.6666666666666666,suport_group;suport_user;suport_member;suport_login;suport_pw8;suport_out;suport_policy;suport_attached;suport_ec2;suport_s3;suport_cloudwatch;suport_rds,,
+noretrieval-DSV4F,tf,347,True,3,csv,evaluated,plan,8b77a5a47e22bc29fd4f7600b7b44e6ddd4ab4757ed0d8262a0980eee89bbf94,,11,11,6,6,3,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_efs_file_system_policy;extra_type_aws_efs_mount_target;extra_type_aws_security_group,
+noretrieval-DSV4F,tf,348,True,3,csv,evaluated,plan,47d1f379271f9c6988be79fbddebcde31b5cc92fad59d0758c55749ba7029815,import blocks removed before planning,30,25,25,21,0,0,False,0.84,0.8333333333333334,,1.0,1.0,0.6428571428571429,,glue_inline_s3;comp_inline_s3;lam_inline_s3;lambda_ddb;lambda_sfn_name,,
+noretrieval-DSV4F,tf,349,True,3,csv,evaluated,plan,ce89617a66396d2bbdf556d54ee854bc9441eeec3a855690c87f97d562b0b297,,21,20,13,12,0,0,False,0.9230769230769231,0.9523809523809523,,1.0,0.9230769230769231,1.0,,stack_secrets_manager,,
+noretrieval-DSV4F,tf,350,True,3,csv,evaluated,plan,c5e832f09cd2c9870d3747a0ad1d3d15dbfcc79b44460dfacfa39c8f377eedf7,,11,11,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_getsecret_only_action,
+noretrieval-DSV4F,tf,351,True,3,csv,unevaluable,,,,11,0,7,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,org_exists;org_feature_all;policy_ai_optout;policy_backup;policy_scp;policy_tag;ou_supported;ou_nested;ou_paths_default_empty;ou_five_levels;no_ous_by_default,x_ou_gated,"plan: Error: reading Organizations Organization: couldn't find resource
+
+  with data.aws_organizations_organization.this,
+  on main.tf line 43, in data ""aws_organizations_organization"" ""this"":
+  43: data ""aws_organizations_organization"" ""this"" {}
+
+"
+noretrieval-DSV4F,tf,353,True,3,csv,evaluated,plan,4cf67986b61db387988eb596142b959afadf4bb8360e3c31545af86b3b2e1395,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,354,True,3,csv,evaluated,plan,9fae0e5b8dc2ffa56436a46a3920ca4ca82f0e1f06ebaec319b8aa90d9afbde8,,22,22,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+noretrieval-DSV4F,tf,355,True,3,csv,unevaluable,,,,10,0,7,0,2,0,False,0.0,0.0,0.0,0.0,0.0,,,detector_exists;detector_enabled;detector_region;s3_protection_off;publishing_frequency_default;cloud_posse_label_inputs;eventbridge_rule_declared;eventbridge_rule_optional;sns_notifications_declared;sns_optional,x_target_to_rule;x_sns_publish,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https response error StatusCode: 403, RequestID: e6e506c7-c005-44a1-b044-ff43460e7563, api error UnrecognizedClientException: The security token included in the request is invalid.
+
+  with data.aws_guardduty_detector.existing,
+  on main.tf line 45, in data ""aws_guardduty_detector"" ""existing"":
+  45: data ""aws_guardduty_detector"" ""existing"" {}
+
+"
+noretrieval-DSV4F,tf,356,True,3,csv,evaluated,plan,3abc42afe66eaedb4369b0ead38c3cf393c9fa8230f6849d52cec640e1386af0,,28,28,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,357,True,3,csv,evaluated,plan,0336b2dc4c84b40537fc92057c89e4cb8233e96be01470001a9c357e294481db,,25,11,23,9,2,1,False,0.391304347826087,0.44,0.5,0.2,0.5384615384615384,0.42857142857142855,,domain_prefix;role_auth;role_unauth;attachment_auth_role;attachment_unauth_role;auth_role_trust_cognito;unauth_role_trust_cognito;policy_auth;policy_unauth;auth_policy_attached;unauth_policy_attached;policy_mobileanalytics;policy_cognito_sync;policy_cognito_identity,x_amr_unauthenticated,
+noretrieval-DSV4F,tf,358,True,3,csv,evaluated,plan,4fcd078fcbcff158a788b5a37b913d6096e95805467130f921a703d54d3550d3,,15,15,13,13,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,extra_type_aws_s3_bucket_object,
+noretrieval-DSV4F,tf,359,True,3,csv,evaluated,plan,16bbc6f273f0333e096d213318955882fc11ce9e7c0fee6061d8869f7e58f228,,11,10,7,6,1,1,False,0.8571428571428571,0.9090909090909091,1.0,1.0,0.8888888888888888,1.0,,sse_aes256,,
+noretrieval-DSV4F,tf,360,True,4,csv,evaluated,plan,cd8f69f2282efdccb570640963aab2f8a5ef9cfa995e3f7bbcfd14ae243117c2,,35,34,20,20,0,0,True,1.0,0.9714285714285714,,0.8888888888888888,1.0,1.0,1.0,memberships_configurable,,
+noretrieval-DSV4F,tf,361,True,4,csv,evaluated,plan,8c2700eaafb5b4646031cb19ce07e46ee8ab1c1c5490fcf388088023de6d3ffa,,38,38,20,20,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,362,True,4,csv,evaluated,plan,6abce6ca107a04389611801d9a6104e86d50a9ae22cc6fcfd40f0bd684b4c498,,54,54,31,31,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_nat_igw,
+noretrieval-DSV4F,tf,363,True,4,csv,evaluated,plan,d0b0be5ff0e37af0baa71264ff9bcfc94bcb50f39e8915ee4d454decb61f741b,,18,15,10,9,0,0,False,0.9,0.8333333333333334,,0.8,1.0,0.8,,sse_aes256;compliance_lock_90_days;aws_managed_s3_kms_key,,
+noretrieval-DSV4F,tf,364,True,4,csv,evaluated,plan,f465049b1b6433d098063b516d5749c7a9a1940c874c3b76223c10a9205596c7,,38,34,27,23,3,0,False,0.8518518518518519,0.8947368421052632,0.0,1.0,0.8,1.0,,secret_uds;secret_jh;secret_a2a;secret_dev,x_srp;x_refresh;x_ssm_overwrite,
+noretrieval-DSV4F,tf,366,True,4,csv,evaluated,plan,0e4f8572c7902a847eb5b44b85b8d040d4022a72d671cbacdaca3313d6ad06a3,,30,28,14,14,3,2,True,1.0,0.9333333333333333,0.6666666666666666,0.8461538461538461,1.0,1.0,1.0,tgw_optional;ipv6_egress_optional,x_nat_igw,
+noretrieval-DSV4F,tf,367,True,4,csv,evaluated,plan,53671fa57b2c09dfd1b7b3604eaba85abb242420b1c6888bd8dc04b6e2ac3ae3,,28,28,19,19,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+noretrieval-DSV4F,tf,368,True,5,csv,unevaluable,,,,33,0,18,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_cidr;vpc_dns;subnet_cidr;subnet_no_auto_public_ip;subnet_in_vpc;igw_exists;default_route_to_igw;instance_type;instance_name;ami_ubuntu;instance_in_subnet;instance_monitoring;instance_public_ip;root_volume_encrypted_10_gp2;imdsv2_required;key_pair_named;key_pair_from_supplied_public_key;instance_uses_key_pair;eip_attached;iam_role_ec2_assumable;instance_profile_for_role;instance_uses_profile;sg_exists_for_instance;sg_egress_to_vpc_cidr;sg_egress_only_vpc;sg_no_ingress;alarm_metric;alarm_maximum_60s;alarm_threshold_periods;alarm_reboots_instance;alarm_on_instance;optional_ebs_volumes_declared;optional_enis_with_eips_declared,x_subnet_associated_with_route_table;x_eip_domain_vpc;x_instance_source_dest_check;extra_type_aws_network_interface_attachment;extra_type_aws_volume_attachment,"plan: Error: Your query returned no results. Please change your search criteria and try again.
+
+  with data.aws_ami.ubuntu,
+  on main.tf line 58, in data ""aws_ami"" ""ubuntu"":
+  58: data ""aws_ami"" ""ubuntu"" {
+
+"
+noretrieval-DSV4F,tf,369,True,5,csv,unevaluable,,,,25,0,14,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,primary_source_buckets;secondary_source_buckets;primary_region_us_east_1;replica1_buckets;replica2_buckets;buckets_tagged_env_dev;versioning_all_buckets;public_access_blocked;sse_kms_all_buckets;cmk_keys;bucket_encryption_uses_cmk;kms_aliases;two_enabled_rules_per_source;rules_enabled;replicate_sse_kms_objects;standard_storage_class;replicates_to_replica_buckets;replica_reencryption_key;replication_role_s3_trust;replication_uses_role;customer_managed_policy_attached;policy_scoped_to_buckets_and_keys;policy_reads_object_versions;policy_replicates_objects_and_deletes;policy_kms_decrypt_encrypt,,"plan: Error: reading S3 Bucket (log1a.veerum-000000000000): couldn't find resource
+
+  with data.aws_s3_bucket.src1[""b1""],
+  on main.tf line 467, in data ""aws_s3_bucket"" ""src1"":
+ 467: data ""aws_s3_bucket"" ""src1"" {
+
+
+Error: reading S3 Bucket (log1b.veerum-000000000000): couldn't find resource
+
+  with data.aws_s3_bucket.src1[""b2""],
+  on main.tf line 467, in data ""aws_s3_bucket"" ""src1"":
+ 467: data ""aws_s3_bucket"" ""src1"" {
+
+
+Error: reading S3 Bucket (log2a.veerum-000000000000): couldn't find resource"
+noretrieval-DSV4F,tf,370,True,5,csv,evaluated,plan,9d2fb2fc8988d6af83f82ccc3a2f2602e0109a696347d353808687d404963088,,23,22,12,12,4,3,True,1.0,0.9565217391304348,0.75,0.9375,1.0,,,optional_export_replication,extra_type_aws_iam_service_linked_role,

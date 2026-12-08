@@ -1,4 +1,4 @@
 rows_of,rows,llm_calls_mean,llm_calls_median,tokens_k_mean,input_k_mean,output_k_mean,minutes_mean,minutes_median,usd_per_scenario,shell_calls_mean,aws_calls_mean,deploy_attempts_mean,deploy_attempts_median
 all,250.0,31.616,19.0,138.647,130.146,8.502,9.98,5.641,0.012,23.5,4.676,2.424,1.0
-passed,223.0,29.57,17.0,130.57,122.623,7.947,9.006,5.105,0.012,21.96,4.462,2.35,1.0
-failed,27.0,48.519,36.0,205.36,192.277,13.083,18.025,9.777,0.019,36.222,6.444,3.037,2.0
+passed,227.0,29.581,17.0,131.5,123.548,7.952,9.009,5.351,0.012,22.088,4.515,2.401,1.0
+failed,23.0,51.696,38.0,209.188,195.262,13.926,19.566,10.078,0.02,37.435,6.261,2.652,2.0

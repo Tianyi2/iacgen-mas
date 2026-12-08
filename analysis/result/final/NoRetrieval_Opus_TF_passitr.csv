@@ -1,0 +1,5 @@
+system,1,2,3,5,10,15
+"Claude-Opus-5.5, IaCGen-MAS",76.4,92.4,95.6,98.4,99.6,100.0
+"Claude-Opus-5.5, Without Retriever",75.6,94.8,96.4,97.2,97.6,97.6
+"DeepSeek-V4-Flash, IaCGen-MAS",40.0,61.2,74.0,84.4,95.2,98.4
+"DeepSeek-V4-Flash, Without Retriever",24.0,40.8,51.6,72.8,91.6,96.4

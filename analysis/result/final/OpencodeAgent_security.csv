@@ -1,6 +1,6 @@
 system,templates,policy_pass_pct,clean_pct,with_critical_or_high_pct,critical_pass_pct,high_pass_pct,medium_pass_pct,low_pass_pct
 IaCGen-MAS,250,95.4,40.8,0.8,100.0,99.91,95.79,81.89
-OpenCode + Validator,250,96.25,44.8,1.2,100.0,99.68,96.72,85.51
+OpenCode + Validator,250,96.17,44.0,1.2,100.0,99.68,96.73,84.9
 OpenCode (AWS CLI),250,96.0,43.6,2.4,100.0,98.9,96.83,84.38
 IaCGen,250,94.66,41.2,18.8,96.88,94.33,96.88,82.68
 Zero-shot,250,95.84,49.2,16.4,97.44,95.9,97.37,86.84

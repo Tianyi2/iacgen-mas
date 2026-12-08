@@ -1,6 +1,6 @@
 other,other_criterion,rows,agent_pass,other_pass,only_agent,only_other,p,p_holm
-IaCGen-MAS,deployable and secure,250,214,247,1,34,0.0,0.0
-OpenCode + Validator,deployable and secure,250,214,227,15,28,0.066,0.132
-IaCGen,deployable and secure,250,214,181,54,21,0.0002,0.0005
-IaCGen,deploys,250,214,219,23,28,0.5758,0.5758
-Zero-shot,deployable and secure,250,214,97,122,5,0.0,0.0
+IaCGen-MAS,deployable and secure,250,215,247,1,33,0.0,0.0
+OpenCode + Validator,deployable and secure,250,215,236,7,28,0.0005,0.001
+IaCGen,deployable and secure,250,215,181,54,20,0.0001,0.0003
+IaCGen,deploys,250,215,219,23,27,0.6718,0.6718
+Zero-shot,deployable and secure,250,215,97,123,5,0.0,0.0

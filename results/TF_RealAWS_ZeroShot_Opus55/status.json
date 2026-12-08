@@ -4,13 +4,13 @@
  "expected": 250,
  "rows_with_attempt": 250,
  "valid": 249,
- "valid_pass": 178,
- "valid_fail": 71,
+ "valid_pass": 180,
+ "valid_fail": 69,
  "invalid": 1,
  "missing": 0,
  "fulfilled": false,
- "pass_rate_over_valid": 0.7149,
- "pass_rate_over_expected": 0.712,
+ "pass_rate_over_valid": 0.7229,
+ "pass_rate_over_expected": 0.72,
  "invalid_rows": {
   "188": "deploy_error_message: AlreadyExists"
  },
@@ -18,7 +18,7 @@
  "rerun_rows": [
   188
  ],
- "attempts": 250,
+ "attempts": 252,
  "extra_rows_outside_dataset": 0,
  "organizer": "ZeroShotMAS1_Opus55_TFEvalRealAWS_runs"
 }

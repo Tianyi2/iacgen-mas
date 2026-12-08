@@ -1,0 +1,5 @@
+comparison,mas,other,mas_only,other_only,p
+IaCGen-MAS @15 vs IaCGen + human @15,138,125,20,7,0.0192
+IaCGen-MAS @15 vs IaCGen + human @20,138,138,12,12,1.0
+IaCGen-MAS @15 vs IaCGen + human @25,138,143,8,13,0.3833
+IaCGen-MAS @15 vs IaCGen before human @15,138,110,33,5,0.0

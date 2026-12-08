@@ -1,13 +1,15 @@
 lang,A,B,subset,scenarios,pass_A,pass_B,only_A,only_B,p,p_text
-CFN,IaCGen-MAS DeepSeek-V4-Flash,OpenCode DeepSeek-V4-Flash,all levels,250,247,227,21,1,1.0967254638671875e-05,< 0.001
-CFN,IaCGen-MAS DeepSeek-V4-Flash,OpenCode DeepSeek-V4-Flash,levels 4-5,100,99,83,17,1,0.00014495849609375,< 0.001
+CFN,IaCGen-MAS DeepSeek-V4-Flash,OpenCode DeepSeek-V4-Flash,all levels,250,247,236,12,1,0.00341796875,0.003
+CFN,IaCGen-MAS DeepSeek-V4-Flash,OpenCode DeepSeek-V4-Flash,levels 4-5,100,99,94,6,1,0.125,0.125
 CFN,IaCGen-MAS DeepSeek-V4-Flash (final),zero-shot DeepSeek-V4-Flash,all levels,250,247,97,150,0,1.401298464324817e-45,< 0.001
 CFN,IaCGen-MAS GLM-5.3-Flash (final),zero-shot GLM-5.3-Flash,all levels,250,235,68,169,2,9.82708764783148e-48,< 0.001
 CFN,IaCGen-MAS Gemini-3.8-Flash (final),zero-shot Gemini-3.8-Flash,all levels,250,248,126,122,0,3.76158192263132e-37,< 0.001
-CFN,IaCGen-MAS Claude-Opus-5.5 (final),zero-shot Claude-Opus-5.5,all levels,250,246,159,88,1,2.908056841006738e-25,< 0.001
+CFN,IaCGen-MAS Claude-Opus-5.5 (final),zero-shot Claude-Opus-5.5,all levels,250,248,159,89,0,3.2311742677852644e-27,< 0.001
+CFN,IaCGen-MAS Gemini-3.8-Flash (final),IaCGen-MAS Claude-Opus-5.5 (final),all levels,250,248,248,2,2,1.0,1.000
 TF,IaCGen-MAS DeepSeek-V4-Flash,OpenCode DeepSeek-V4-Flash,all levels,250,246,242,5,1,0.21875,0.219
 TF,IaCGen-MAS DeepSeek-V4-Flash,OpenCode DeepSeek-V4-Flash,levels 4-5,100,96,94,3,1,0.625,0.625
-TF,IaCGen-MAS DeepSeek-V4-Flash (final),zero-shot DeepSeek-V4-Flash,all levels,250,246,111,135,0,4.591774807899561e-41,< 0.001
+TF,IaCGen-MAS DeepSeek-V4-Flash (final),zero-shot DeepSeek-V4-Flash,all levels,250,246,113,133,0,1.8367099231598242e-40,< 0.001
 TF,IaCGen-MAS GLM-5.3-Flash (final),zero-shot GLM-5.3-Flash,all levels,250,246,74,172,0,3.3409558876152446e-52,< 0.001
 TF,IaCGen-MAS Gemini-3.8-Flash (final),zero-shot Gemini-3.8-Flash,all levels,250,249,96,153,0,1.7516230804060213e-46,< 0.001
-TF,IaCGen-MAS Claude-Opus-5.5 (final),zero-shot Claude-Opus-5.5,all levels,250,250,178,72,0,4.235164736271502e-22,< 0.001
+TF,IaCGen-MAS Claude-Opus-5.5 (final),zero-shot Claude-Opus-5.5,all levels,250,250,180,70,0,1.6940658945086007e-21,< 0.001
+TF,IaCGen-MAS Gemini-3.8-Flash (final),IaCGen-MAS Claude-Opus-5.5 (final),all levels,250,249,250,0,1,1.0,1.000

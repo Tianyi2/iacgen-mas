@@ -23,7 +23,7 @@ from baselines.opencode_agent_driver import (
     docker_available,
 )
 from baselines.opencode_driver import OpenCodeDriver, workspace_escapes
-from baselines.sandbox_audit import forbidden_commands, shell_commands, tool_calls
+from baselines.sandbox_audit import CODE_HOSTS, forbidden_commands, named_repos, shell_commands, tool_calls
 from benchmark_common import (
     CSV_RESULT_FIELDS,
     _append_jsonl,
@@ -198,15 +198,17 @@ def run_harness(
         timed_out=timed_out,
         duration=round(time.time() - started, 3),
     )
-    telemetry["workspace_escapes"] = workspace_escapes(stdout, workdir)
+    own_output = (str((state_dir / "data" / "opencode" / "tool-output").resolve()),)
+    telemetry["workspace_escapes"] = workspace_escapes(stdout, workdir, own_output)
     calls = tool_calls(stdout, driver.name)
     shell = shell_commands(calls)
     if shell:
         telemetry["workspace_escapes"] += forbidden_commands(
             calls,
             [str(Path(h).resolve()) for h in config.agent_hide_paths]
-            + [str(REPO_ROOT.resolve()),
-               "github.com", "githubusercontent.com", "gitlab.com", "bitbucket.org"],
+            + [str(REPO_ROOT.resolve())],
+            hosts=CODE_HOSTS,
+            allowed_repos=named_repos(prompt),
         )
     aws = [c for c in shell if "aws " in c.command or c.command.startswith("aws")]
     telemetry["agent_shell_calls"] = len(shell)

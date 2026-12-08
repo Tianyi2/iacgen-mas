@@ -5,6 +5,8 @@ IAC = ".."
 EXPS = {
     "CFN_RealAWS_Opus55": "CFNEvalRealAWS_Opus55_runs",
     "TF_RealAWS_Opus55": "TFEvalRealAWS_Opus55_runs",
+    "CFN_RealAWS_NoRetrieval_Opus55": "CFNEvalRealAWS_NoRetrieval_Opus55_runs",
+    "TF_RealAWS_NoRetrieval_Opus55": "TFEvalRealAWS_NoRetrieval_Opus55_runs",
 }
 NARR = re.compile(
     r"(\bI (?:checked|ran|read|looked at|inspected|listed|opened|searched|grepped|queried|fetched|copied|executed)\b"

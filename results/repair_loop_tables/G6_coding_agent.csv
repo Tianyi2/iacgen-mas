@@ -1,8 +1,8 @@
 run,exp,outcome,runs,matched_pct,verdict_source,status,harness_turns
 OpenCode+Retriever,CFN_Ablation_OpenCodeRetriever,passed,47,100.0,{'recorded': 47},{'ok': 47},15.8
 OpenCode+Retriever,CFN_Ablation_OpenCodeRetriever,failed,3,0.0,"{'revalidated': 2, 'recorded': 1}",{'ok': 3},47.7
-OpenCode+DSV4F,CFN_RealAWS_OpenCode_DSV4F,passed,227,92.1,"{'recorded': 208, 'deployed_at_finalize': 18, 'revalidated': 1}","{'ok': 219, 'harness_timeout': 6, 'harness_error': 2}",11.6
-OpenCode+DSV4F,CFN_RealAWS_OpenCode_DSV4F,failed,23,26.1,"{'deployed_at_finalize': 12, 'recorded': 6, 'revalidated': 5}","{'ok': 20, 'harness_timeout': 2, 'harness_error': 1}",32.0
+OpenCode+DSV4F,CFN_RealAWS_OpenCode_DSV4F,passed,236,97.5,"{'recorded': 230, 'deployed_at_finalize': 4, 'revalidated': 2}","{'ok': 231, 'harness_error': 3, 'harness_timeout': 2}",12.5
+OpenCode+DSV4F,CFN_RealAWS_OpenCode_DSV4F,failed,14,35.7,"{'revalidated': 9, 'recorded': 4, 'deployed_at_finalize': 1}","{'ok': 12, 'harness_error': 1, 'harness_timeout': 1}",46.1
 OpenCode+Retriever,TF_Ablation_OpenCodeRetriever,passed,47,100.0,{'recorded': 47},{'ok': 47},13.7
 OpenCode+Retriever,TF_Ablation_OpenCodeRetriever,failed,3,0.0,"{'recorded': 1, 'revalidated': 1, 'deployed_at_finalize': 1}","{'ok': 2, 'harness_timeout': 1}",12.7
 OpenCode+DSV4F,TF_RealAWS_OpenCode_DSV4F,passed,242,100.0,{'recorded': 242},{'ok': 242},9.4

@@ -9,21 +9,21 @@ CFN,Deployment,Missing value,2,5,80.0,0,200,2.5,72
 CFN,Deployment,Missing value,3,26,100.0,1,200,13.0,72
 CFN,Deployment,Missing value,4,13,76.9,0,200,6.5,72
 CFN,Deployment,Missing value,5,22,54.5,0,200,11.0,72
-CFN,Deployment,No actionable message,1,17,41.2,3,200,8.5,94
-CFN,Deployment,No actionable message,2,19,57.9,1,200,9.5,94
-CFN,Deployment,No actionable message,3,17,58.8,0,200,8.5,94
-CFN,Deployment,No actionable message,4,25,60.0,0,200,12.5,94
-CFN,Deployment,No actionable message,5,16,43.8,2,200,8.0,94
+CFN,Deployment,No actionable message,1,17,41.2,3,200,8.5,93
+CFN,Deployment,No actionable message,2,19,57.9,1,200,9.5,93
+CFN,Deployment,No actionable message,3,17,58.8,0,200,8.5,93
+CFN,Deployment,No actionable message,4,25,60.0,0,200,12.5,93
+CFN,Deployment,No actionable message,5,15,46.7,2,200,7.5,93
 CFN,Deployment,Referenced resource or service not available,1,4,25.0,0,200,2.0,69
 CFN,Deployment,Referenced resource or service not available,2,13,46.2,0,200,6.5,69
 CFN,Deployment,Referenced resource or service not available,3,12,91.7,0,200,6.0,69
 CFN,Deployment,Referenced resource or service not available,4,20,80.0,0,200,10.0,69
 CFN,Deployment,Referenced resource or service not available,5,20,80.0,1,200,10.0,69
-CFN,Deployment,Resource configuration rejected by the provider,1,20,60.0,2,200,10.0,161
-CFN,Deployment,Resource configuration rejected by the provider,2,22,50.0,0,200,11.0,161
-CFN,Deployment,Resource configuration rejected by the provider,3,44,54.5,1,200,22.0,161
-CFN,Deployment,Resource configuration rejected by the provider,4,45,62.2,1,200,22.5,161
-CFN,Deployment,Resource configuration rejected by the provider,5,30,56.7,1,200,15.0,161
+CFN,Deployment,Resource configuration rejected by the provider,1,20,60.0,2,200,10.0,160
+CFN,Deployment,Resource configuration rejected by the provider,2,22,50.0,0,200,11.0,160
+CFN,Deployment,Resource configuration rejected by the provider,3,44,54.5,1,200,22.0,160
+CFN,Deployment,Resource configuration rejected by the provider,4,45,62.2,1,200,22.5,160
+CFN,Deployment,Resource configuration rejected by the provider,5,29,55.2,0,200,14.5,160
 CFN,Deployment,Template creates no resources,2,5,100.0,0,200,2.5,11
 CFN,Deployment,Template creates no resources,3,6,50.0,0,200,3.0,11
 CFN,Schema,Invalid property or argument,1,22,95.5,0,200,11.0,185
@@ -31,11 +31,11 @@ CFN,Schema,Invalid property or argument,2,37,89.2,0,200,18.5,185
 CFN,Schema,Invalid property or argument,3,35,85.7,0,200,17.5,185
 CFN,Schema,Invalid property or argument,4,44,90.9,0,200,22.0,185
 CFN,Schema,Invalid property or argument,5,47,85.1,0,200,23.5,185
-CFN,Schema,Invalid reference or dependency,1,14,85.7,2,200,7.0,150
-CFN,Schema,Invalid reference or dependency,2,15,93.3,0,200,7.5,150
-CFN,Schema,Invalid reference or dependency,3,30,100.0,0,200,15.0,150
-CFN,Schema,Invalid reference or dependency,4,45,88.9,0,200,22.5,150
-CFN,Schema,Invalid reference or dependency,5,46,76.1,0,200,23.0,150
+CFN,Schema,Invalid reference or dependency,1,14,85.7,2,200,7.0,149
+CFN,Schema,Invalid reference or dependency,2,15,93.3,0,200,7.5,149
+CFN,Schema,Invalid reference or dependency,3,30,100.0,0,200,15.0,149
+CFN,Schema,Invalid reference or dependency,4,45,88.9,0,200,22.5,149
+CFN,Schema,Invalid reference or dependency,5,45,75.6,0,200,22.5,149
 CFN,Schema,Invalid value or type,1,23,95.7,0,200,11.5,171
 CFN,Schema,Invalid value or type,2,29,100.0,0,200,14.5,171
 CFN,Schema,Invalid value or type,3,44,95.5,0,200,22.0,171
@@ -58,31 +58,31 @@ CFN,Security,Encryption missing or weak,4,43,81.4,0,200,21.5,132
 CFN,Security,Encryption missing or weak,5,21,71.4,1,200,10.5,132
 CFN,Security,Logging and monitoring,1,1,0.0,0,200,0.5,2
 CFN,Security,Logging and monitoring,3,1,100.0,0,200,0.5,2
-CFN,Security,Network exposure,1,2,50.0,1,200,1.0,120
-CFN,Security,Network exposure,2,6,66.7,0,200,3.0,120
-CFN,Security,Network exposure,3,6,66.7,1,200,3.0,120
-CFN,Security,Network exposure,4,55,96.4,0,200,27.5,120
-CFN,Security,Network exposure,5,51,96.1,0,200,25.5,120
-CFN,Syntax,Malformed template,1,8,100.0,0,200,4.0,101
-CFN,Syntax,Malformed template,2,8,100.0,0,200,4.0,101
-CFN,Syntax,Malformed template,3,10,100.0,0,200,5.0,101
-CFN,Syntax,Malformed template,4,36,86.1,1,200,18.0,101
-CFN,Syntax,Malformed template,5,39,89.7,0,200,19.5,101
+CFN,Security,Network exposure,1,2,50.0,1,200,1.0,119
+CFN,Security,Network exposure,2,6,66.7,0,200,3.0,119
+CFN,Security,Network exposure,3,6,66.7,1,200,3.0,119
+CFN,Security,Network exposure,4,55,96.4,0,200,27.5,119
+CFN,Security,Network exposure,5,50,96.0,0,200,25.0,119
+CFN,Syntax,Malformed template,1,8,100.0,0,200,4.0,100
+CFN,Syntax,Malformed template,2,8,100.0,0,200,4.0,100
+CFN,Syntax,Malformed template,3,10,100.0,0,200,5.0,100
+CFN,Syntax,Malformed template,4,36,86.1,1,200,18.0,100
+CFN,Syntax,Malformed template,5,38,89.5,0,200,19.0,100
 CFN,Syntax,YAML formatting (yamllint),1,1,100.0,0,200,0.5,39
 CFN,Syntax,YAML formatting (yamllint),2,2,100.0,0,200,1.0,39
 CFN,Syntax,YAML formatting (yamllint),3,8,62.5,0,200,4.0,39
 CFN,Syntax,YAML formatting (yamllint),4,8,87.5,0,200,4.0,39
 CFN,Syntax,YAML formatting (yamllint),5,20,80.0,0,200,10.0,39
-TF,Deployment,IAM and permission errors,1,9,100.0,0,200,4.5,48
-TF,Deployment,IAM and permission errors,2,14,57.1,1,200,7.0,48
-TF,Deployment,IAM and permission errors,3,8,50.0,0,200,4.0,48
-TF,Deployment,IAM and permission errors,4,9,66.7,0,200,4.5,48
-TF,Deployment,IAM and permission errors,5,8,87.5,0,200,4.0,48
-TF,Deployment,Missing provider configuration,1,60,91.7,0,200,30.0,305
-TF,Deployment,Missing provider configuration,2,62,93.5,0,200,31.0,305
-TF,Deployment,Missing provider configuration,3,70,88.6,0,200,35.0,305
-TF,Deployment,Missing provider configuration,4,55,96.4,0,200,27.5,305
-TF,Deployment,Missing provider configuration,5,58,94.8,0,200,29.0,305
+TF,Deployment,IAM and permission errors,1,7,100.0,0,200,3.5,47
+TF,Deployment,IAM and permission errors,2,13,53.8,1,200,6.5,47
+TF,Deployment,IAM and permission errors,3,9,44.4,0,200,4.5,47
+TF,Deployment,IAM and permission errors,4,9,66.7,0,200,4.5,47
+TF,Deployment,IAM and permission errors,5,9,88.9,0,200,4.5,47
+TF,Deployment,Missing provider configuration,1,16,100.0,0,200,8.0,121
+TF,Deployment,Missing provider configuration,2,21,90.5,0,200,10.5,121
+TF,Deployment,Missing provider configuration,3,23,91.3,0,200,11.5,121
+TF,Deployment,Missing provider configuration,4,26,92.3,0,200,13.0,121
+TF,Deployment,Missing provider configuration,5,35,100.0,0,200,17.5,121
 TF,Deployment,Missing value,1,1,100.0,0,200,0.5,18
 TF,Deployment,Missing value,2,2,100.0,0,200,1.0,18
 TF,Deployment,Missing value,3,1,100.0,0,200,0.5,18
@@ -93,56 +93,56 @@ TF,Deployment,No actionable message,2,2,50.0,0,200,1.0,23
 TF,Deployment,No actionable message,3,4,75.0,0,200,2.0,23
 TF,Deployment,No actionable message,4,7,42.9,0,200,3.5,23
 TF,Deployment,No actionable message,5,9,55.6,0,200,4.5,23
-TF,Deployment,Referenced resource or service not available,1,2,0.0,0,200,1.0,42
-TF,Deployment,Referenced resource or service not available,2,5,60.0,0,200,2.5,42
-TF,Deployment,Referenced resource or service not available,3,6,66.7,0,200,3.0,42
-TF,Deployment,Referenced resource or service not available,4,9,66.7,0,200,4.5,42
-TF,Deployment,Referenced resource or service not available,5,20,85.0,1,200,10.0,42
-TF,Deployment,Resource configuration rejected by the provider,1,13,84.6,0,200,6.5,110
-TF,Deployment,Resource configuration rejected by the provider,2,16,93.8,0,200,8.0,110
-TF,Deployment,Resource configuration rejected by the provider,3,10,60.0,0,200,5.0,110
-TF,Deployment,Resource configuration rejected by the provider,4,16,87.5,0,200,8.0,110
-TF,Deployment,Resource configuration rejected by the provider,5,55,74.5,1,200,27.5,110
+TF,Deployment,Referenced resource or service not available,1,1,0.0,0,200,0.5,40
+TF,Deployment,Referenced resource or service not available,2,5,60.0,0,200,2.5,40
+TF,Deployment,Referenced resource or service not available,3,5,60.0,0,200,2.5,40
+TF,Deployment,Referenced resource or service not available,4,9,66.7,0,200,4.5,40
+TF,Deployment,Referenced resource or service not available,5,20,85.0,1,200,10.0,40
+TF,Deployment,Resource configuration rejected by the provider,1,13,76.9,0,200,6.5,111
+TF,Deployment,Resource configuration rejected by the provider,2,17,94.1,0,200,8.5,111
+TF,Deployment,Resource configuration rejected by the provider,3,10,60.0,0,200,5.0,111
+TF,Deployment,Resource configuration rejected by the provider,4,16,87.5,0,200,8.0,111
+TF,Deployment,Resource configuration rejected by the provider,5,55,76.4,1,200,27.5,111
 TF,Deployment,Template creates no resources,3,3,100.0,0,200,1.5,5
 TF,Deployment,Template creates no resources,5,2,100.0,0,200,1.0,5
-TF,Schema,Invalid property or argument,1,17,94.1,0,200,8.5,152
-TF,Schema,Invalid property or argument,2,23,78.3,0,200,11.5,152
-TF,Schema,Invalid property or argument,3,23,60.9,0,200,11.5,152
-TF,Schema,Invalid property or argument,4,33,87.9,1,200,16.5,152
-TF,Schema,Invalid property or argument,5,56,78.6,0,200,28.0,152
-TF,Schema,Invalid reference or dependency,1,5,100.0,0,200,2.5,68
-TF,Schema,Invalid reference or dependency,2,7,100.0,0,200,3.5,68
-TF,Schema,Invalid reference or dependency,3,6,100.0,0,200,3.0,68
-TF,Schema,Invalid reference or dependency,4,17,64.7,1,200,8.5,68
-TF,Schema,Invalid reference or dependency,5,33,87.9,1,200,16.5,68
-TF,Schema,Invalid value or type,1,3,100.0,0,200,1.5,73
+TF,Schema,Invalid property or argument,1,18,94.4,0,200,9.0,154
+TF,Schema,Invalid property or argument,2,23,78.3,0,200,11.5,154
+TF,Schema,Invalid property or argument,3,24,62.5,0,200,12.0,154
+TF,Schema,Invalid property or argument,4,34,88.2,1,200,17.0,154
+TF,Schema,Invalid property or argument,5,55,78.2,0,200,27.5,154
+TF,Schema,Invalid reference or dependency,1,5,100.0,0,200,2.5,77
+TF,Schema,Invalid reference or dependency,2,8,100.0,0,200,4.0,77
+TF,Schema,Invalid reference or dependency,3,8,100.0,0,200,4.0,77
+TF,Schema,Invalid reference or dependency,4,21,71.4,1,200,10.5,77
+TF,Schema,Invalid reference or dependency,5,35,85.7,1,200,17.5,77
+TF,Schema,Invalid value or type,1,4,100.0,0,200,2.0,73
 TF,Schema,Invalid value or type,2,6,100.0,0,200,3.0,73
-TF,Schema,Invalid value or type,3,16,100.0,0,200,8.0,73
+TF,Schema,Invalid value or type,3,15,100.0,0,200,7.5,73
 TF,Schema,Invalid value or type,4,13,76.9,0,200,6.5,73
 TF,Schema,Invalid value or type,5,35,88.6,1,200,17.5,73
-TF,Schema,Missing required property,1,3,100.0,0,200,1.5,51
-TF,Schema,Missing required property,2,5,100.0,0,200,2.5,51
-TF,Schema,Missing required property,3,9,100.0,0,200,4.5,51
-TF,Schema,Missing required property,4,13,76.9,1,200,6.5,51
-TF,Schema,Missing required property,5,21,81.0,0,200,10.5,51
+TF,Schema,Missing required property,1,3,100.0,0,200,1.5,53
+TF,Schema,Missing required property,2,6,100.0,0,200,3.0,53
+TF,Schema,Missing required property,3,9,100.0,0,200,4.5,53
+TF,Schema,Missing required property,4,13,76.9,1,200,6.5,53
+TF,Schema,Missing required property,5,22,81.8,0,200,11.0,53
 TF,Security,Access control and public access,1,2,100.0,0,200,1.0,29
 TF,Security,Access control and public access,2,3,100.0,0,200,1.5,29
 TF,Security,Access control and public access,3,1,100.0,0,200,0.5,29
 TF,Security,Access control and public access,4,3,100.0,0,200,1.5,29
 TF,Security,Access control and public access,5,20,85.0,0,200,10.0,29
-TF,Security,Encryption missing or weak,1,7,85.7,0,200,3.5,57
-TF,Security,Encryption missing or weak,2,3,66.7,0,200,1.5,57
-TF,Security,Encryption missing or weak,3,7,85.7,0,200,3.5,57
-TF,Security,Encryption missing or weak,4,14,78.6,0,200,7.0,57
-TF,Security,Encryption missing or weak,5,26,84.6,1,200,13.0,57
+TF,Security,Encryption missing or weak,1,7,85.7,0,200,3.5,58
+TF,Security,Encryption missing or weak,2,3,66.7,0,200,1.5,58
+TF,Security,Encryption missing or weak,3,7,85.7,0,200,3.5,58
+TF,Security,Encryption missing or weak,4,14,78.6,0,200,7.0,58
+TF,Security,Encryption missing or weak,5,27,85.2,1,200,13.5,58
 TF,Security,Logging and monitoring,5,1,100.0,0,200,0.5,1
-TF,Security,Network exposure,1,27,88.9,0,200,13.5,162
-TF,Security,Network exposure,2,36,91.7,0,200,18.0,162
-TF,Security,Network exposure,3,17,94.1,0,200,8.5,162
-TF,Security,Network exposure,4,30,96.7,0,200,15.0,162
-TF,Security,Network exposure,5,52,92.3,1,200,26.0,162
-TF,Syntax,Malformed template,1,4,100.0,0,200,2.0,49
-TF,Syntax,Malformed template,2,3,66.7,0,200,1.5,49
-TF,Syntax,Malformed template,3,6,100.0,0,200,3.0,49
-TF,Syntax,Malformed template,4,11,90.9,0,200,5.5,49
-TF,Syntax,Malformed template,5,25,96.0,0,200,12.5,49
+TF,Security,Network exposure,1,27,88.9,0,200,13.5,164
+TF,Security,Network exposure,2,35,94.3,0,200,17.5,164
+TF,Security,Network exposure,3,18,94.4,0,200,9.0,164
+TF,Security,Network exposure,4,30,96.7,0,200,15.0,164
+TF,Security,Network exposure,5,54,92.6,1,200,27.0,164
+TF,Syntax,Malformed template,1,4,100.0,0,200,2.0,51
+TF,Syntax,Malformed template,2,3,66.7,0,200,1.5,51
+TF,Syntax,Malformed template,3,7,100.0,0,200,3.5,51
+TF,Syntax,Malformed template,4,11,90.9,0,200,5.5,51
+TF,Syntax,Malformed template,5,26,92.3,0,200,13.0,51

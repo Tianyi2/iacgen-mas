@@ -1,0 +1,13 @@
+model,arm,cls,turns,fixed,fix_pct
+Claude-Opus-5.5,IaCGen-MAS,deploy,40,14,35.0
+Claude-Opus-5.5,IaCGen-MAS,security,39,38,97.4
+Claude-Opus-5.5,IaCGen-MAS,syntax,27,17,63.0
+Claude-Opus-5.5,Without Retriever,deploy,32,20,62.5
+Claude-Opus-5.5,Without Retriever,security,79,36,45.6
+Claude-Opus-5.5,Without Retriever,syntax,2,2,100.0
+DeepSeek-V4-Flash,IaCGen-MAS,deploy,241,76,31.5
+DeepSeek-V4-Flash,IaCGen-MAS,security,81,62,76.5
+DeepSeek-V4-Flash,IaCGen-MAS,syntax,203,107,52.7
+DeepSeek-V4-Flash,Without Retriever,deploy,220,70,31.8
+DeepSeek-V4-Flash,Without Retriever,security,71,48,67.6
+DeepSeek-V4-Flash,Without Retriever,syntax,501,171,34.1

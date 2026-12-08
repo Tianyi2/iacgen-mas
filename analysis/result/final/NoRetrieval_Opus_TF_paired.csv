@@ -1,0 +1,3 @@
+model,rows,mas,without_retriever,only_mas,only_without,p,both_passed,iters_mas,iters_without,fewer_with_mas,fewer_without,wilcoxon_p
+Claude-Opus-5.5,250,250,244,6,0,0.03125,244,1.42,1.29,24,31,0.07922012064657409
+DeepSeek-V4-Flash,250,246,241,8,3,0.2265625,238,2.74,3.92,120,48,3.0048630542921104e-09

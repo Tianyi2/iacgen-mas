@@ -1,0 +1,7 @@
+arm,row_number,difficulty,iterations_used,validity,stage,message
+Without Retriever,13,1,15.0,invalid_environment,deployment,aws_s3_bucket.terraform_state: creating S3 Bucket (terraform-remote-state-storage-s3-kjg-000000000000): BucketAlreadyExists — with aws_s3_bucket.terra
+Without Retriever,67,2,15.0,invalid_environment,deployment,"aws_dynamodb_table.raw_metrics: creating AWS DynamoDB Table (raw_metrics): operation error DynamoDB: CreateTable, https response error StatusCode: 400"
+Without Retriever,127,3,15.0,valid_fail,security,Skipped: static validation failed
+Without Retriever,338,2,15.0,invalid_environment,deployment,"aws_iam_openid_connect_provider.github: creating IAM OIDC Provider: operation error IAM: CreateOpenIDConnectProvider, https response error StatusCode:"
+Without Retriever,359,3,15.0,valid_fail,security,Skipped: static validation failed
+Without Retriever,363,4,15.0,valid_fail,security,Skipped: static validation failed

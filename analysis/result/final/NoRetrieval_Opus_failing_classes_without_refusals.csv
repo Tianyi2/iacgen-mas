@@ -1,0 +1,5 @@
+model,arm,failing_iterations,syntax,schema,security,deploy
+Claude-Opus-5.5,IaCGen-MAS,167,20,32,72,63
+Claude-Opus-5.5,Without Retriever,195,15,30,81,84
+DeepSeek-V4-Flash,IaCGen-MAS,714,65,225,97,379
+DeepSeek-V4-Flash,Without Retriever,795,37,245,88,457

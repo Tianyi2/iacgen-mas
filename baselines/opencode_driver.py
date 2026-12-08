@@ -87,7 +87,7 @@ def _tool_paths(tool: str, inp: dict[str, Any]) -> list[str]:
     return out
 
 
-def workspace_escapes(stdout: str, workdir: Path) -> list[str]:
+def workspace_escapes(stdout: str, workdir: Path, allowed: tuple[str, ...] = ()) -> list[str]:
     workspace = str(workdir.resolve())
     found = []
     for event in _events(stdout):
@@ -99,7 +99,9 @@ def workspace_escapes(stdout: str, workdir: Path) -> list[str]:
         if tool.startswith(_OWN_TOOL_PREFIX) or state.get("status") != "completed":
             continue
         for path in _tool_paths(tool, state.get("input") or {}):
-            if not _is_inside(path, workspace):
+            if not _is_inside(path, workspace) and not any(
+                os.path.isabs(path) and _is_inside(path, root) for root in allowed
+            ):
                 found.append(f"{tool}:{path}")
     return found
 

@@ -1,5 +1,5 @@
 model,arm,rows,passed,pass_pct,first_attempt,first_attempt_pct,iters_mean_passed,iters_median_passed,repaired_runs,L1,L2,L3,L4,L5
-Claude-Opus-5.5,IaCGen-MAS,250,246,98.4,154,61.6,1.55,1.0,96,96.0,100.0,98.0,100.0,98.0
+Claude-Opus-5.5,IaCGen-MAS,250,248,99.2,155,62.0,1.55,1.0,95,98.0,100.0,98.0,100.0,100.0
 Claude-Opus-5.5,Without Retriever,250,244,97.6,159,63.6,1.55,1.0,91,96.0,100.0,94.0,100.0,98.0
 DeepSeek-V4-Flash,IaCGen-MAS,250,247,98.8,48,19.2,3.71,3.0,202,96.0,100.0,100.0,100.0,98.0
 DeepSeek-V4-Flash,Without Retriever,250,234,93.6,56,22.4,3.37,3.0,194,90.0,94.0,98.0,90.0,96.0

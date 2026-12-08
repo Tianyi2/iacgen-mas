@@ -1,7 +1,5 @@
 arm,row_number,difficulty,iterations_used,validity,stage,message
-IaCGen-MAS,1,1,15.0,valid_fail,deployment,VPC: VPC_QUOTA_EXHAUSTED: 5/5 VPCs in use in us-east-1 — free VPC quota before deploying
 IaCGen-MAS,99,3,15.0,valid_fail,security,Skipped: static validation failed
-IaCGen-MAS,174,5,15.0,valid_fail,deployment,template: validate_template failed: An error occurred (ValidationError) when calling the ValidateTemplate operation: 1 validation error detected: Valu
 IaCGen-MAS,210,1,15.0,valid_fail,deployment,App: Required parameter has no Default value | Env: Required parameter has no Default value | Name: Required parameter has no Default value
 Without Retriever,34,1,15.0,valid_fail,deployment,"HelloAppRunnerService: Resource handler returned message: ""Account 000000000000 can't create new App Runner services. (Service: AppRunner, Status Code"
 Without Retriever,77,3,15.0,valid_fail,deployment,"AppRunnerService: Resource handler returned message: ""Account 000000000000 can't create new App Runner services. (Service: AppRunner, Status Code: 400"

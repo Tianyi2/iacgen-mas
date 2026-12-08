@@ -1,0 +1,261 @@
+lang_,system,model,row_number,intent_status,reason
+CFN,Zero-shot,DeepSeek-V4-Flash,28,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,29,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,45,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,48,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,77,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 1
+CFN,Zero-shot,DeepSeek-V4-Flash,82,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,105,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,DeepSeek-V4-Flash,112,unevaluable,not a CloudFormation template (no Resources mapping)
+CFN,Zero-shot,DeepSeek-V4-Flash,117,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,124,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,143,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,177,unevaluable,not a CloudFormation template (no Resources mapping)
+CFN,Zero-shot,DeepSeek-V4-Flash,198,unevaluable,"CFN parse error: [[E0000: Parsing error found when parsing the template] (Unhashable type ""{'Fn::Sub': '${OIDC"
+CFN,Zero-shot,DeepSeek-V4-Flash,242,unevaluable,not a CloudFormation template (no Resources mapping)
+CFN,Zero-shot,DeepSeek-V4-Flash,244,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,DeepSeek-V4-Flash,251,unevaluable,"CFN parse error: [[E0000: Parsing error found when parsing the template] (Unhashable type ""{'Fn::Sub': '${Pool"
+CFN,IaCGen-MAS,GLM-5.3-Flash,155,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,21,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,53,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,85,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,124,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 1
+CFN,Zero-shot,GLM-5.3-Flash,128,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,GLM-5.3-Flash,155,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (Duplicate found 'AllowedOAuthFlows' 
+CFN,Zero-shot,GLM-5.3-Flash,209,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 2
+CFN,Zero-shot,GLM-5.3-Flash,211,unevaluable,cannot use 'dict' as a dict key (unhashable type: 'dict')
+CFN,Zero-shot,GLM-5.3-Flash,215,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,247,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (could not find expected ':') matched
+CFN,Zero-shot,GLM-5.3-Flash,266,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (Duplicate found 'NoEcho' (line 16)) 
+CFN,Zero-shot,Gemini-3.8-Flash,7,unevaluable,"CFN parse error: [[E0000: Parsing error found when parsing the template] (Unhashable type ""{'Ref': 'AttributeK"
+CFN,Zero-shot,Gemini-3.8-Flash,36,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,Gemini-3.8-Flash,158,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (mapping values are not allowed in th
+CFN,Zero-shot,Gemini-3.8-Flash,247,unevaluable,CFN parse error: [[E0000: Parsing error found when parsing the template] (did not find expected key) matched 1
+TF,IaCGen-MAS,DeepSeek-V4-Flash,144,unevaluable,"plan: Error: Missing required argument on main.tf line 146, in data ""aws_iam_policy_document"" ""kms_key"": 146: "
+TF,IaCGen-MAS,DeepSeek-V4-Flash,208,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,IaCGen-MAS,DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,Zero-shot,DeepSeek-V4-Flash,56,unevaluable,"init: Initializing provider plugins... - Finding hashicorp/aws versions matching "">= 5.81.0""... - Installing h"
+TF,Zero-shot,DeepSeek-V4-Flash,60,unevaluable,"plan: Error: No value for required variable on main.tf line 33: 33: variable ""bucket_name"" { The root module i"
+TF,Zero-shot,DeepSeek-V4-Flash,61,unevaluable,"plan: Error: Value for unconfigurable attribute with aws_sns_topic.this, on main.tf line 98, in resource ""aws_"
+TF,Zero-shot,DeepSeek-V4-Flash,84,unevaluable,"plan: Error: Unsupported attribute on main.tf line 684, in locals: 684: aws_kms_external_key.this[0].key_id, T"
+TF,Zero-shot,DeepSeek-V4-Flash,85,unevaluable,"plan: Error: Unsupported argument on main.tf line 315, in resource ""aws_sns_topic"" ""this"": 315: application_fa"
+TF,Zero-shot,DeepSeek-V4-Flash,104,unevaluable,"plan: Error: Unsupported argument on main.tf line 195, in resource ""aws_backup_plan"" ""bronze"": 195: iam_role_a"
+TF,Zero-shot,DeepSeek-V4-Flash,111,unevaluable,"plan: Error: Unsupported block type on main.tf line 293, in resource ""aws_sns_topic"" ""this"": 293: dynamic ""app"
+TF,Zero-shot,DeepSeek-V4-Flash,114,unevaluable,"plan: Error: Unsupported argument on main.tf line 424, in resource ""aws_s3_bucket_acl"" ""this"": 424: type = gra"
+TF,Zero-shot,DeepSeek-V4-Flash,120,unevaluable,"plan: Error: Unsupported argument on main.tf line 556, in resource ""aws_s3_bucket_lifecycle_configuration"" ""th"
+TF,Zero-shot,DeepSeek-V4-Flash,124,unevaluable,"plan: Error: Error in function call on main.tf line 120, in locals: 120: clean_namespace = trimspace(coalesce("
+TF,Zero-shot,DeepSeek-V4-Flash,131,unevaluable,"plan: Error: Unsupported argument on main.tf line 185, in resource ""aws_network_acl"" ""private"": 185: rule_numb"
+TF,Zero-shot,DeepSeek-V4-Flash,132,unevaluable,"plan: Error: Unsupported attribute on main.tf line 339, in output ""vpc_ipv4_cidr_blocks"": 339: value = aws_vpc"
+TF,Zero-shot,DeepSeek-V4-Flash,155,unevaluable,"plan: Error: Missing required argument on main.tf line 132, in resource ""aws_default_network_acl"" ""external"": "
+TF,Zero-shot,DeepSeek-V4-Flash,161,unevaluable,"init: Initializing provider plugins... - Finding hashicorp/local versions matching "">= 2.0.0""... - Finding has"
+TF,Zero-shot,DeepSeek-V4-Flash,163,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,DeepSeek-V4-Flash,167,unevaluable,"plan: Error: Unsupported argument on main.tf line 433, in resource ""aws_s3_bucket_acl"" ""this"": 433: type = gra"
+TF,Zero-shot,DeepSeek-V4-Flash,168,unevaluable,"plan: Error: Unsupported argument on main.tf line 588, in resource ""aws_s3_bucket_replication_configuration"" """
+TF,Zero-shot,DeepSeek-V4-Flash,173,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,DeepSeek-V4-Flash,175,unevaluable,"plan: Error: Missing required argument on main.tf line 488, in resource ""aws_transfer_ssh_key"" ""this"": 488: re"
+TF,Zero-shot,DeepSeek-V4-Flash,177,unevaluable,"plan: Error: Unsupported block type on main.tf line 907, in resource ""aws_s3_bucket_intelligent_tiering_config"
+TF,Zero-shot,DeepSeek-V4-Flash,179,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,DeepSeek-V4-Flash,185,unevaluable,"plan: Error: Unsupported argument on main.tf line 302, in resource ""aws_vpc"" ""this"": 302: assign_ipv6_cidr_blo"
+TF,Zero-shot,DeepSeek-V4-Flash,186,unevaluable,"plan: Error: Unsupported argument on main.tf line 409, in resource ""aws_transfer_server"" ""this"": 409: executio"
+TF,Zero-shot,DeepSeek-V4-Flash,188,unevaluable,"plan: Error: Unsupported argument on main.tf line 252, in resource ""aws_s3_bucket_lifecycle_configuration"" ""th"
+TF,Zero-shot,DeepSeek-V4-Flash,194,unevaluable,"plan: Error: Unsupported argument on main.tf line 340, in resource ""aws_lb_target_group"" ""nlb_tg"": 340: health"
+TF,Zero-shot,DeepSeek-V4-Flash,205,unevaluable,"plan: Error: Unsupported argument on main.tf line 87, in resource ""aws_vpc"" ""main"": 87: enable_classiclink = f"
+TF,Zero-shot,DeepSeek-V4-Flash,209,unevaluable,"plan: Error: Unsupported argument on main.tf line 240, in resource ""aws_iam_instance_profile"" ""emr_ec2"": 240: "
+TF,Zero-shot,DeepSeek-V4-Flash,229,unevaluable,"plan: Error: Value for unconfigurable attribute with aws_iam_user_login_profile.console_user, on main.tf line "
+TF,Zero-shot,DeepSeek-V4-Flash,231,unevaluable,"plan: Error: Unsupported argument on main.tf line 219, in module ""labels_prefix"": 219: tags = var.tags An argu"
+TF,Zero-shot,DeepSeek-V4-Flash,236,unevaluable,"plan: Error: Unsupported argument on main.tf line 109, in module ""subnets"": 109: cidr_block = module.vpc.vpc_c"
+TF,Zero-shot,DeepSeek-V4-Flash,243,unevaluable,"plan: Error: Unsupported attribute on main.tf line 189, in locals: 189: public_subnet_ids = length(var.existin"
+TF,Zero-shot,DeepSeek-V4-Flash,247,unevaluable,"plan: Error: expected type to be one of [""HTTP""], got DNS_HTTP with aws_service_discovery_service.nginx, on ma"
+TF,Zero-shot,DeepSeek-V4-Flash,272,unevaluable,"plan: Error: Unsupported argument on main.tf line 86, in resource ""aws_iam_group"" ""devel"": 86: tags = { An arg"
+TF,Zero-shot,DeepSeek-V4-Flash,312,unevaluable,"plan: Error: Unsupported argument on main.tf line 287, in resource ""aws_ssm_maintenance_window_task"" ""scan"": 2"
+TF,Zero-shot,DeepSeek-V4-Flash,344,unevaluable,plan: Error: finding IAM OIDC Provider by url (https://token.actions.githubusercontent.com): not found with da
+TF,Zero-shot,DeepSeek-V4-Flash,346,unevaluable,"plan: Error: Value for unconfigurable attribute with aws_iam_user_login_profile.billing_login, on main.tf line"
+TF,Zero-shot,DeepSeek-V4-Flash,355,unevaluable,"plan: Error: Unsupported attribute on .terraform/modules/this/main.tf line 57, in locals: 57: attributes = com"
+TF,Zero-shot,DeepSeek-V4-Flash,362,unevaluable,"plan: Error: Unsupported argument on main.tf line 424, in resource ""aws_batch_compute_environment"" ""batch"": 42"
+TF,Zero-shot,DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,Zero-shot,DeepSeek-V4-Flash,370,unevaluable,"plan: Error: Unsupported block type on main.tf line 156, in resource ""aws_guardduty_detector"" ""this"": 156: fea"
+TF,IaCGen-MAS,GLM-5.3-Flash,185,unevaluable,"plan: Error: Insufficient operating_regions blocks on main.tf line 261, in resource ""aws_vpc_ipam"" ""main"": 261"
+TF,IaCGen-MAS,GLM-5.3-Flash,192,unevaluable,"plan: Error: Invalid resource type on main.tf line 375, in resource ""aws_cloudwatch_synthetics_canary"" ""vpc_ca"
+TF,IaCGen-MAS,GLM-5.3-Flash,197,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,IaCGen-MAS,GLM-5.3-Flash,208,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,IaCGen-MAS,GLM-5.3-Flash,249,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,IaCGen-MAS,GLM-5.3-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS,GLM-5.3-Flash,370,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,Zero-shot,GLM-5.3-Flash,12,unevaluable,"plan: Error: Unsupported argument on main.tf line 22, in resource ""aws_efs_file_system"" ""not_secure"": 22: poli"
+TF,Zero-shot,GLM-5.3-Flash,34,unevaluable,"plan: Error: Self-referential block on main.tf line 38, in resource ""aws_sns_topic"" ""incident_response"": 38: R"
+TF,Zero-shot,GLM-5.3-Flash,48,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,52,unevaluable,"plan: Error: Unsupported argument on main.tf line 23, in resource ""aws_vpc"" ""main"": 23: name = ""trade-tariff-d"
+TF,Zero-shot,GLM-5.3-Flash,54,unevaluable,init: Initializing modules... - naming_tagging in - naming_tagging_files in Error: Unreadable module directory
+TF,Zero-shot,GLM-5.3-Flash,56,unevaluable,"plan: Error: Missing required argument on main.tf line 101, in resource ""aws_dsql_cluster_peering"" ""this"": 101"
+TF,Zero-shot,GLM-5.3-Flash,61,unevaluable,"plan: Error: Unsupported argument on main.tf line 219, in resource ""aws_sns_topic"" ""this"": 219: lambda_failure"
+TF,Zero-shot,GLM-5.3-Flash,63,unevaluable,"plan: Error: Unsupported argument on main.tf line 80, in resource ""aws_ec2_transit_gateway"" ""this"": 80: enable"
+TF,Zero-shot,GLM-5.3-Flash,84,unevaluable,"plan: Error: Unsupported attribute on main.tf line 384, in output ""key_id"": 384: aws_kms_external_key.this[0]."
+TF,Zero-shot,GLM-5.3-Flash,85,unevaluable,"plan: Error: Unsupported argument on main.tf line 202, in resource ""aws_sns_topic"" ""this"": 202: application_fe"
+TF,Zero-shot,GLM-5.3-Flash,90,unevaluable,"plan: Error: Unsupported block type on main.tf line 415, in resource ""aws_cognito_user_pool"" ""this"": 415: dyna"
+TF,Zero-shot,GLM-5.3-Flash,92,unevaluable,"plan: Error: Unsupported argument on main.tf line 165, in resource ""aws_backup_plan"" ""daily"": 165: delete_afte"
+TF,Zero-shot,GLM-5.3-Flash,94,unevaluable,"plan: Error: Unsupported argument on main.tf line 87, in resource ""aws_eks_cluster"" ""this"": 87: bootstrap_clus"
+TF,Zero-shot,GLM-5.3-Flash,97,unevaluable,"plan: Error: Unsupported argument on main.tf line 129, in resource ""aws_cloudwatch_event_target"" ""this"": 129: "
+TF,Zero-shot,GLM-5.3-Flash,103,unevaluable,"plan: Error: Value for unconfigurable attribute with data.aws_ec2_transit_gateway_route_table.existing, on mai"
+TF,Zero-shot,GLM-5.3-Flash,111,unevaluable,"plan: Error: Unsupported block type on main.tf line 280, in resource ""aws_sns_topic"" ""this"": 280: dynamic ""app"
+TF,Zero-shot,GLM-5.3-Flash,114,unevaluable,init: Initializing modules... - s3_bucket in Error: Unreadable module directory Unable to evaluate directory s
+TF,Zero-shot,GLM-5.3-Flash,120,unevaluable,"plan: Error: Unsupported block type on main.tf line 341, in resource ""aws_s3_bucket_acl"" ""this"": 341: dynamic "
+TF,Zero-shot,GLM-5.3-Flash,129,unevaluable,"plan: Error: Missing required argument on main.tf line 262, in resource ""aws_backup_selection"" ""rds"": 262: res"
+TF,Zero-shot,GLM-5.3-Flash,131,unevaluable,"plan: Error: Unsupported argument on main.tf line 157, in resource ""aws_network_acl"" ""private"": 157: rule_numb"
+TF,Zero-shot,GLM-5.3-Flash,132,unevaluable,"plan: Error: Unsupported block type on main.tf line 256, in resource ""aws_vpc"" ""default"": 256: timeouts { Bloc"
+TF,Zero-shot,GLM-5.3-Flash,137,unevaluable,"plan: Error: Unsupported argument on main.tf line 63, in resource ""aws_iam_user_group_membership"" ""membership"""
+TF,Zero-shot,GLM-5.3-Flash,138,unevaluable,"plan: Error: Value for unconfigurable attribute with aws_eip.nat, on main.tf line 117, in resource ""aws_eip"" """
+TF,Zero-shot,GLM-5.3-Flash,139,unevaluable,"plan: Error: Cycle: aws_sqs_queue.dlq, aws_sqs_queue.this "
+TF,Zero-shot,GLM-5.3-Flash,143,unevaluable,"plan: Error: No value for required variable on main.tf line 14: 14: variable ""backup_name"" { The root module i"
+TF,Zero-shot,GLM-5.3-Flash,149,unevaluable,"plan: Error: Missing required argument on main.tf line 203, in resource ""aws_s3_bucket_logging"" ""main"": 203: r"
+TF,Zero-shot,GLM-5.3-Flash,155,unevaluable,"plan: Error: Missing required argument on main.tf line 92, in resource ""aws_default_network_acl"" ""external_def"
+TF,Zero-shot,GLM-5.3-Flash,156,unevaluable,"plan: Error: Unsupported argument on main.tf line 223, in resource ""tls_self_signed_cert"" ""self_signed"": 223: "
+TF,Zero-shot,GLM-5.3-Flash,158,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,160,unevaluable,"plan: Error: Cycle: local.redrive_allow_policy (expand), aws_sqs_queue.dlq, local.redrive_policy (expand), aws"
+TF,Zero-shot,GLM-5.3-Flash,161,unevaluable,"plan: Error: Invalid data source on main.tf line 344, in data ""aws_codedeploy_app"" ""existing"": 344: data ""aws_"
+TF,Zero-shot,GLM-5.3-Flash,164,unevaluable,"plan: Error: Unsupported argument on main.tf line 120, in resource ""aws_subnet"" ""reserved"": 120: route_table_i"
+TF,Zero-shot,GLM-5.3-Flash,166,unevaluable,"plan: Error: Invalid resource type on main.tf line 217, in resource ""aws_s3_bucket_transition_default_minimum_"
+TF,Zero-shot,GLM-5.3-Flash,167,unevaluable,"plan: Error: Unsupported argument on main.tf line 237, in resource ""aws_s3_bucket_versioning"" ""this"": 237: mfa"
+TF,Zero-shot,GLM-5.3-Flash,168,unevaluable,"plan: Error: Missing required argument on main.tf line 440, in resource ""aws_s3_bucket_inventory"" ""this"": 440:"
+TF,Zero-shot,GLM-5.3-Flash,172,unevaluable,"plan: Error: Unsupported argument on main.tf line 228, in module ""labels"": 228: tags = var.tags An argument na"
+TF,Zero-shot,GLM-5.3-Flash,174,unevaluable,"init: "", provider_type = ""GitHub"" } 28: ] 29: pipelines = [ 30: { 31: name = ""example-app"" 32: role_arn = null"
+TF,Zero-shot,GLM-5.3-Flash,175,unevaluable,"plan: Error: Unsupported argument on main.tf line 312, in resource ""aws_transfer_user"" ""users"": 312: ssh_publi"
+TF,Zero-shot,GLM-5.3-Flash,177,unevaluable,init: Initializing modules... - s3_bucket in Error: Unreadable module directory Unable to evaluate directory s
+TF,Zero-shot,GLM-5.3-Flash,178,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,179,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,183,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,184,unevaluable,"plan: Error: Unsupported argument on main.tf line 367, in resource ""aws_fis_experiment_template"" ""api_internal"
+TF,Zero-shot,GLM-5.3-Flash,185,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,186,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,188,unevaluable,"plan: Error: Missing required argument on main.tf line 253, in resource ""aws_s3_bucket"" ""this"": 253: content {"
+TF,Zero-shot,GLM-5.3-Flash,190,unevaluable,"plan: Error: Cycle: aws_security_group.db_sg, aws_security_group.app_sg, aws_security_group.web_sg "
+TF,Zero-shot,GLM-5.3-Flash,192,unevaluable,"plan: Error: Unsupported attribute on main.tf line 301, in resource ""aws_synthetics_canary"" ""vpc"": 301: artifa"
+TF,Zero-shot,GLM-5.3-Flash,194,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,GLM-5.3-Flash,195,unevaluable,"plan: Error: Unsupported argument on main.tf line 445, in resource ""aws_cloudtrail"" ""main"": 445: s3_kms_key_id"
+TF,Zero-shot,GLM-5.3-Flash,199,unevaluable,"plan: Error: Cycle: data.aws_iam_policy_document.kms_key, aws_kms_key_policy.bucket_key_policy, aws_cloudfront"
+TF,Zero-shot,GLM-5.3-Flash,201,unevaluable,"plan: Error: Incorrect attribute value type on main.tf line 131, in resource ""tls_self_signed_cert"" ""self_sign"
+TF,Zero-shot,GLM-5.3-Flash,205,unevaluable,"plan: Error: Unsupported argument on main.tf line 42, in resource ""aws_vpc"" ""main"": 42: enable_classiclink = f"
+TF,Zero-shot,GLM-5.3-Flash,208,unevaluable,"plan: Error: Missing required argument on main.tf line 175, in resource ""aws_guardduty_detector"" ""primary"": 17"
+TF,Zero-shot,GLM-5.3-Flash,220,unevaluable,"plan: Error: Missing required argument on main.tf line 26, in resource ""aws_config_configuration_aggregator"" """
+TF,Zero-shot,GLM-5.3-Flash,231,unevaluable,"plan: Error: Unsupported argument on main.tf line 256, in module ""pl_label"": 256: labels = local.pl_labels An "
+TF,Zero-shot,GLM-5.3-Flash,236,unevaluable,init: Initializing modules... Downloading registry.terraform.io/cloudposse/dynamic-subnets/aws 2.4.0 for subne
+TF,Zero-shot,GLM-5.3-Flash,239,unevaluable,"plan: Error: Unsupported argument on main.tf line 409, in resource ""aws_ec2_instance_metadata_defaults"" ""defau"
+TF,Zero-shot,GLM-5.3-Flash,240,unevaluable,"init: 0.0/0 → IGW), per-subnet Elastic IPs + NAT Gateways, and private route tables routing 0.0.0.0/0 → NAT.\n"
+TF,Zero-shot,GLM-5.3-Flash,242,unevaluable,"plan: Error: Missing required argument on main.tf line 74, in resource ""aws_s3_bucket_logging"" ""state"": 74: re"
+TF,Zero-shot,GLM-5.3-Flash,243,unevaluable,plan: Error: multiple EC2 VPC Endpoint Services matched; use additional constraints to reduce matches to a sin
+TF,Zero-shot,GLM-5.3-Flash,248,unevaluable,init: providers need to be installed. Error: Unsupported block type on main.tf line 1: 1: This Terraform templ
+TF,Zero-shot,GLM-5.3-Flash,249,unevaluable,"plan: Error: Unsupported attribute on main.tf line 346, in locals: 346: --b64-cluster-ca ${aws_eks_cluster.mai"
+TF,Zero-shot,GLM-5.3-Flash,250,unevaluable,"plan: Error: Invalid function argument on main.tf line 343, in resource ""local_file"" ""backend_config"": 343: co"
+TF,Zero-shot,GLM-5.3-Flash,269,unevaluable,"plan: Error: Unsupported argument on main.tf line 34, in resource ""aws_cognito_user_pool"" ""box_things"": 34: de"
+TF,Zero-shot,GLM-5.3-Flash,286,unevaluable,"plan: Error: Unsupported argument on main.tf line 125, in resource ""aws_apigatewayv2_integration"" ""default_sqs"
+TF,Zero-shot,GLM-5.3-Flash,311,unevaluable,"plan: Error: Insufficient details blocks on main.tf line 291, in resource ""aws_s3control_multi_region_access_p"
+TF,Zero-shot,GLM-5.3-Flash,312,unevaluable,"plan: Error: Missing required argument on main.tf line 330, in resource ""aws_ssm_maintenance_window_task"" ""sca"
+TF,Zero-shot,GLM-5.3-Flash,313,unevaluable,"plan: Error: Unsupported argument on main.tf line 158, in resource ""aws_cloudtrail"" ""monitor_account_activitie"
+TF,Zero-shot,GLM-5.3-Flash,319,unevaluable,"plan: Error: Unsupported argument on main.tf line 146, in resource ""aws_config_config_rule"" ""acm_expiration"": "
+TF,Zero-shot,GLM-5.3-Flash,323,unevaluable,"plan: Error: Invalid resource type on main.tf line 37, in resource ""aws_kms_key_alias"" ""frontend"": 37: resourc"
+TF,Zero-shot,GLM-5.3-Flash,326,unevaluable,"plan: Error: Unsupported argument on main.tf line 93, in resource ""aws_athena_database"" ""silver"": 93: kms_key_"
+TF,Zero-shot,GLM-5.3-Flash,327,unevaluable,"plan: Error: Missing required argument on main.tf line 328, in resource ""aws_codebuild_project"" ""build"": 328: "
+TF,Zero-shot,GLM-5.3-Flash,345,unevaluable,"plan: Error: Unsupported attribute on main.tf line 22, in data ""aws_iam_policy_document"" ""managed_force_mfa"": "
+TF,Zero-shot,GLM-5.3-Flash,357,unevaluable,"plan: Error: Unsupported argument on main.tf line 134, in resource ""aws_cognito_identity_pool"" ""identity_pool"""
+TF,Zero-shot,GLM-5.3-Flash,358,unevaluable,"plan: Error: Insufficient scan_ec2_instance_with_findings blocks on main.tf line 34, in resource ""aws_guarddut"
+TF,Zero-shot,GLM-5.3-Flash,362,unevaluable,"plan: Error: Unsupported argument on main.tf line 279, in resource ""aws_batch_compute_environment"" ""compute_en"
+TF,Zero-shot,GLM-5.3-Flash,367,unevaluable,"plan: Error: Invalid resource type on main.tf line 70, in resource ""aws_iam_ssh_public_key"" ""gitops"": 70: reso"
+TF,Zero-shot,GLM-5.3-Flash,368,unevaluable,init: Initializing modules... - benchmark_instance in Error: Unreadable module directory Unable to evaluate di
+TF,Zero-shot,GLM-5.3-Flash,370,unevaluable,"plan: Error: Unsupported block type on main.tf line 141, in resource ""aws_guardduty_detector"" ""main"": 141: fea"
+TF,IaCGen-MAS,Gemini-3.8-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,Zero-shot,Gemini-3.8-Flash,14,unevaluable,"plan: Error: invalid AWS Region: var_aws_region with provider[""registry.terraform.io/hashicorp/aws""], on main."
+TF,Zero-shot,Gemini-3.8-Flash,35,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,Gemini-3.8-Flash,51,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 40, in resource ""aws_vpc"" ""main"": 40: cidr_block"
+TF,Zero-shot,Gemini-3.8-Flash,56,unevaluable,"plan: Error: Unsupported argument on main.tf line 76, in resource ""aws_dsql_cluster"" ""primary"": 76: kms_key_ar"
+TF,Zero-shot,Gemini-3.8-Flash,91,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,Gemini-3.8-Flash,128,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 125, in resource ""aws_vpc"" ""main"": 125: cidr_blo"
+TF,Zero-shot,Gemini-3.8-Flash,129,unevaluable,"plan: Error: Reference to undeclared resource on localstack_providers_override.tf line 7, in provider ""aws"": 7"
+TF,Zero-shot,Gemini-3.8-Flash,131,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 112, in resource ""aws_vpc"" ""main"": 112: cidr_blo"
+TF,Zero-shot,Gemini-3.8-Flash,132,unevaluable,"plan: Error: Unsupported argument on main.tf line 259, in resource ""aws_default_security_group"" ""this"": 259: d"
+TF,Zero-shot,Gemini-3.8-Flash,142,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,Gemini-3.8-Flash,148,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,Gemini-3.8-Flash,159,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 90, in resource ""aws_security_group"" ""bastion"": "
+TF,Zero-shot,Gemini-3.8-Flash,160,unevaluable,"plan: Error: Cycle: aws_sqs_queue.this, aws_sqs_queue.dlq "
+TF,Zero-shot,Gemini-3.8-Flash,166,unevaluable,"plan: Error: reading IAM Account Alias: empty result with data.aws_iam_account_alias.current, on main.tf line "
+TF,Zero-shot,Gemini-3.8-Flash,167,unevaluable,"plan: Error: Unsupported argument on main.tf line 505, in resource ""aws_s3_bucket_lifecycle_configuration"" ""th"
+TF,Zero-shot,Gemini-3.8-Flash,170,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 146, in resource ""aws_route_table_association"" """
+TF,Zero-shot,Gemini-3.8-Flash,172,unevaluable,"plan: Error: Invalid count argument on main.tf line 323, in resource ""aws_security_group_rule"" ""egress_cidr"": "
+TF,Zero-shot,Gemini-3.8-Flash,179,unevaluable,"plan: Error: Invalid for_each argument on main.tf line 246, in resource ""aws_vpc_security_group_egress_rule"" """
+TF,Zero-shot,Gemini-3.8-Flash,184,unevaluable,"plan: Error: Insufficient stop_condition blocks on main.tf line 472, in resource ""aws_fis_experiment_template"""
+TF,Zero-shot,Gemini-3.8-Flash,186,unevaluable,"plan: Error: Unsupported argument on main.tf line 325, in resource ""aws_transfer_server"" ""this"": 325: post_log"
+TF,Zero-shot,Gemini-3.8-Flash,188,unevaluable,"plan: Error: Unsupported argument on main.tf line 433, in resource ""aws_s3_bucket_lifecycle_configuration"" ""th"
+TF,Zero-shot,Gemini-3.8-Flash,197,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,Gemini-3.8-Flash,199,unevaluable,"plan: Error: Invalid reference on main.tf line 89, in locals: 89: (var.domain_name != """" ? var.domain_name : """
+TF,Zero-shot,Gemini-3.8-Flash,204,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 62, in resource ""aws_secretsmanager_secret"" ""has"
+TF,Zero-shot,Gemini-3.8-Flash,208,unevaluable,"plan: Error: expected ""finding_criteria.0.criterion.1.less_than_or_equal"" to be a valid RFC3339 date, got ""3.9"
+TF,Zero-shot,Gemini-3.8-Flash,220,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,Gemini-3.8-Flash,228,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 53, in resource ""aws_vpc"" ""main"": 53: cidr_block"
+TF,Zero-shot,Gemini-3.8-Flash,229,unevaluable,"plan: Error: Value for unconfigurable attribute with aws_iam_user_login_profile.sc_user_profile, on main.tf li"
+TF,Zero-shot,Gemini-3.8-Flash,230,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 81, in resource ""aws_subnet"" ""public"": 81: count"
+TF,Zero-shot,Gemini-3.8-Flash,243,unevaluable,"plan: Error: Invalid count argument on main.tf line 304, in resource ""aws_route"" ""private_nat"": 304: count = l"
+TF,Zero-shot,Gemini-3.8-Flash,244,unevaluable,"plan: Error: Reference to undeclared resource on main.tf line 151, in resource ""aws_vpc_endpoint"" ""interfaces"""
+TF,Zero-shot,Gemini-3.8-Flash,312,unevaluable,"plan: Error: Unsupported argument on main.tf line 140, in resource ""aws_ssm_patch_baseline"" ""amazon_linux_2"": "
+TF,Zero-shot,Gemini-3.8-Flash,320,unevaluable,"init: Error: Terraform encountered problems during initialisation, including problems with the configuration, "
+TF,Zero-shot,Gemini-3.8-Flash,326,unevaluable,"init: rce ""aws_s3_object"" ""lib_zip"": 160: content = ""PK\x05\x06\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x0"
+TF,Zero-shot,Gemini-3.8-Flash,341,unevaluable,"plan: Error: Unsupported argument on main.tf line 278, in resource ""aws_vpc_peering_connection_options"" ""dev_t"
+TF,Zero-shot,Gemini-3.8-Flash,346,unevaluable,"plan: Error: Unsupported argument on main.tf line 183, in resource ""aws_iam_user_login_profile"" ""billing_login"
+TF,Zero-shot,Gemini-3.8-Flash,362,unevaluable,"plan: Error: Unsupported argument on main.tf line 356, in resource ""aws_batch_compute_environment"" ""compute_en"
+TF,Zero-shot,Gemini-3.8-Flash,364,unevaluable,"plan: Error: Unsupported argument on main.tf line 152, in resource ""aws_cognito_user_group"" ""admin"": 152: prio"
+TF,Zero-shot,Gemini-3.8-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,Zero-shot,Gemini-3.8-Flash,370,unevaluable,"plan: Error: expected ""finding_criteria.0.criterion.0.greater_than_or_equal"" to be a valid RFC3339 date, got """
+TF,IaCGen-MAS,Claude-Opus-5.5,249,unevaluable,plan: Error: getting Default Service Quota for (ec2/L-1216C47A): operation error Service Quotas: GetAWSDefault
+TF,IaCGen-MAS,Claude-Opus-5.5,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS,Claude-Opus-5.5,369,unevaluable,plan: Error: Retrieving AWS account details: validating provider credentials: retrieving caller identity from 
+TF,Zero-shot,Claude-Opus-5.5,33,unevaluable,"plan: Error: No value for required variable on main.tf line 22: 22: variable ""state_bucket_name"" { The root mo"
+TF,Zero-shot,Claude-Opus-5.5,43,unevaluable,"plan: Error: No value for required variable on main.tf line 22: 22: variable ""state_bucket_name"" { The root mo"
+TF,Zero-shot,Claude-Opus-5.5,48,unevaluable,"plan: Error: No value for required variable on main.tf line 12: 12: variable ""name"" { The root module input va"
+TF,Zero-shot,Claude-Opus-5.5,50,unevaluable,"plan: Error: No value for required variable on main.tf line 28: 28: variable ""monitoring_account_ids"" { The ro"
+TF,Zero-shot,Claude-Opus-5.5,53,unevaluable,"plan: Error: No value for required variable on main.tf line 12: 12: variable ""repository_name"" { The root modu"
+TF,Zero-shot,Claude-Opus-5.5,54,unevaluable,"plan: Error: No value for required variable on main.tf line 40: 40: variable ""name"" { The root module input va"
+TF,Zero-shot,Claude-Opus-5.5,60,unevaluable,"plan: Error: No value for required variable on main.tf line 12: 12: variable ""bucket_name"" { The root module i"
+TF,Zero-shot,Claude-Opus-5.5,85,unevaluable,"plan: Error: No value for required variable on main.tf line 26: 26: variable ""name"" { The root module input va"
+TF,Zero-shot,Claude-Opus-5.5,98,unevaluable,"plan: Error: No value for required variable on main.tf line 12: 12: variable ""name"" { The root module input va"
+TF,Zero-shot,Claude-Opus-5.5,143,unevaluable,"plan: Error: No value for required variable on main.tf line 12: 12: variable ""backup_name"" { The root module i"
+TF,Zero-shot,Claude-Opus-5.5,144,unevaluable,init: Initializing modules... - naming in Error: Unreadable module directory Unable to evaluate directory syml
+TF,Zero-shot,Claude-Opus-5.5,174,unevaluable,init: Initializing modules... - approval in - codebuild in - lambda in Error: Unreadable module directory Unab
+TF,Zero-shot,Claude-Opus-5.5,184,unevaluable,"plan: Error: No value for required variable on main.tf line 56: 56: variable ""admin_cidr"" { The root module in"
+TF,Zero-shot,Claude-Opus-5.5,201,unevaluable,"plan: Error: No value for required variable on main.tf line 84: 84: variable ""github_org"" { The root module in"
+TF,Zero-shot,Claude-Opus-5.5,226,unevaluable,"plan: Error: No value for required variable on main.tf line 1: 1: variable ""resource_prefix"" { The root module"
+TF,Zero-shot,Claude-Opus-5.5,236,unevaluable,"plan: Error: Unsupported attribute on main.tf line 179, in output ""gateway_vpc_endpoints"": 179: value = module"
+TF,Zero-shot,Claude-Opus-5.5,239,unevaluable,"plan: Error: No value for required variable on main.tf line 12: 12: variable ""project_name"" { The root module "
+TF,Zero-shot,Claude-Opus-5.5,327,unevaluable,"plan: Error: No value for required variable on main.tf line 38: 38: variable ""github_owner"" { The root module "
+TF,Zero-shot,Claude-Opus-5.5,343,unevaluable,"plan: Error: No value for required variable on main.tf line 7: 7: variable ""external_id"" { The root module inp"
+TF,Zero-shot,Claude-Opus-5.5,361,unevaluable,init: Initializing modules... - aws_context in Error: Unreadable module directory Unable to evaluate directory
+TF,Zero-shot,Claude-Opus-5.5,362,unevaluable,"plan: Error: Unsupported argument on main.tf line 286, in resource ""aws_batch_compute_environment"" ""this"": 286"
+TF,Zero-shot,Claude-Opus-5.5,368,unevaluable,"plan: Error: No value for required variable on main.tf line 82: 82: variable ""public_key"" { The root module in"
+TF,OpenCode + Validator,DeepSeek-V4-Flash,249,unevaluable,"plan: Error: no matching EC2 VPC found with data.aws_vpc.existing, on main.tf line 45, in data ""aws_vpc"" ""exis"
+TF,OpenCode + Validator,DeepSeek-V4-Flash,335,unevaluable,"plan: Error: Incorrect attribute value type on main.tf line 45, in resource ""aws_ssm_document"" ""private_docume"
+TF,OpenCode + Validator,DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,53,unevaluable,"plan: Error: No value for required variable on main.tf line 5: 5: variable ""repository_name"" { The root module"
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,84,unevaluable,"plan: Error: Invalid index on main.tf line 580, in locals: 580: aws_kms_key.this[0].key_id ├──────────────── │"
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,85,unevaluable,"plan: Error: No value for required variable on main.tf line 41: 41: variable ""topic_name"" { The root module in"
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,160,unevaluable,"plan: Error: No value for required variable on main.tf line 7: 7: variable ""name"" { The root module input vari"
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,201,unevaluable,"plan: Error: No value for required variable on main.tf line 1: 1: variable ""github_organization"" { The root mo"
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,249,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,326,unevaluable,"plan: Error: Error in function call on main.tf line 146, in resource ""aws_s3_object"" ""extrai_dados_script"": 14"
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,338,unevaluable,"plan: Error: External Program Lookup Failed with data.external.ca_thumbprints, on main.tf line 65, in data ""ex"
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,351,unevaluable,plan: Error: reading Organizations Organization: couldn't find resource with data.aws_organizations_organizati
+TF,OpenCode (AWS CLI),DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,35,unevaluable,plan: Error: reading IAM Role (AWSServiceRoleForAmazonElasticsearchService): couldn't find resource with data.
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,120,unevaluable,"plan: Error: Unsupported block type on main.tf line 289, in resource ""aws_s3_bucket"" ""this"": 289: dynamic ""blo"
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,161,unevaluable,"plan: Error: No value for required variable on main.tf line 30: 30: variable ""function_name"" { The root module"
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,168,unevaluable,"plan: Error: Unsupported argument on main.tf line 554, in resource ""aws_s3_bucket_replication_configuration"" """
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,184,unevaluable,"plan: Error: Insufficient stop_condition blocks on main.tf line 581, in resource ""aws_fis_experiment_template"""
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,208,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,249,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,351,unevaluable,plan: Error: reading Organizations Organization: couldn't find resource with data.aws_organizations_organizati
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,355,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS without Retriever,DeepSeek-V4-Flash,369,unevaluable,plan: Error: reading S3 Bucket (log1a.veerum-000000000000): couldn't find resource with data.aws_s3_bucket.src
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,8,unevaluable,"plan: Error: reading Budget (000000000000:budget): operation error Budgets: DescribeBudget, https response err"
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,168,unevaluable,"plan: Error: Invalid reference on localstack_providers_override.tf line 8, in provider ""aws"": 8: region = ""${l"
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,208,unevaluable,"plan: Error: reading this account's single GuardDuty Detector: operation error GuardDuty: ListDetectors, https"
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,238,unevaluable,plan: Error: reading CloudWatch Logs Log Group (/aws/vpc-flow-logs/benchmark-vpc): empty result with data.aws_
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,249,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,351,unevaluable,plan: Error: reading Organizations Organization: couldn't find resource with data.aws_organizations_organizati
+TF,"IaCGen-MAS, all-severity gate",DeepSeek-V4-Flash,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a
+TF,IaCGen-MAS without Retriever,Claude-Opus-5.5,368,unevaluable,plan: Error: Your query returned no results. Please change your search criteria and try again. with data.aws_a

@@ -44,7 +44,8 @@ EXPERIMENTS = [
     dict(name="CFN_RealAWS_OpenCode_DSV4F",
          dirs=["baseline_opencode_cloudformation_20260917_232736_DSV4F_Full",
                "baseline_opencode_cloudformation_20261002_212629", "baseline_opencode_cloudformation_20261002_213054",
-               "baseline_opencode_cloudformation_20261005_222720", "baseline_opencode_cloudformation_20261006_112454"],
+               "baseline_opencode_cloudformation_20261005_222720", "baseline_opencode_cloudformation_20261006_112454",
+               "baseline_opencode_cloudformation_20260912_125915_DSV4F/rerun_20261202_194929"],
          dataset=CFN_REAL, organizer="OpencodeDSV4F_CFNEvalRealAWS_Full_runs",
          rerun_cmd=OC_CFN_CMD, rerun_out="baseline_opencode_cloudformation_20260917_232736_DSV4F_Full/batch4"),
     dict(name="CFN_RealAWS_Opus55", dirs=["cloudformation_20260925_001704_Opus55", "cloudformation_20260925_202548"],
@@ -59,7 +60,7 @@ EXPERIMENTS = [
          organizer="TFEvalRealAWS_DeepseekV4Flash_sec_runs"),
     dict(name="TF_RealAWS_GLM53F", dirs=["terraform_20260925_102452_GLM53F", "terraform_20260927_143840", "terraform_20260928_120051"],
          dataset=TF_REAL, organizer="TFEvalRealAWS_GLM53Flash_sec_runs"),
-    dict(name="TF_RealAWS_Gemini38F", dirs=["terraform_20260929_151853_Gemini38F"], dataset=TF_REAL,
+    dict(name="TF_RealAWS_Gemini38F", dirs=["terraform_20260929_151853_Gemini38F", "terraform_20261007_215643_Gemini38F"], dataset=TF_REAL,
          organizer="TFEvalRealAWS_Gemini38Flash_runs"),
     dict(name="TF_RealAWS_OpenCode_DSV4F", dirs=sorted(os.path.basename(p) for p in glob.glob(os.path.join(BENCH, "baseline_opencode_terraform_2026*"))
                     if not p.endswith("_20261003_201836")),
@@ -85,8 +86,6 @@ EXPERIMENTS = [
          organizer="ZeroShotMAS1_Opus55_CFNEvalRealAWS_runs"),
     dict(name="TF_RealAWS_ZeroShot_Opus55", dirs=["opus_mas1_terraform_20261009_105856"], dataset=TF_REAL,
          organizer="ZeroShotMAS1_Opus55_TFEvalRealAWS_runs"),
-    dict(name="TF_RealAWS_Gemini38F_FirstAttempt", dirs=["firstattempt_gemini38f_terraform_20261007_215643"], dataset=TF_REAL,
-         organizer="FirstAttempt_Gemini38F_TFEvalRealAWS_runs"),
     dict(name="CFN_Ablation_IaCGOD", dirs=["cloudformation_20260921_132308_Ablation_DSV4F", "cloudformation_20260928_223453_Ablation_Normal"],
          dataset=CFN_ABL, organizer="Ablation_IaCGOD_CFN_runs"),
     dict(name="CFN_Ablation_NoDenseRAG", dirs=["cloudformation_20260926_150304_Ablation_NoDenseRAG_DSV4F", "cloudformation_20260928_213100_Ablation_NoDenseRAG"],
@@ -134,6 +133,9 @@ EXPERIMENTS = [
          organizer="CFNEvalRealAWS_TrivyAll_DSFlash_sec_runs"),
     dict(name="CFN_RealAWS_NoRetrieval_Opus55", dirs=["cloudformation_20261108_123410_NoRetrieval_CFN_Opus55_Proxy_LiveAWS", "cloudformation_20261108_225100_NoRetrieval_CFN_Opus55_Proxy_LiveAWS", "cloudformation_20261110_004057_NoRetrieval_CFN_Opus55_Proxy_LiveAWS"], dataset=CFN_REAL,
          organizer="CFNEvalRealAWS_NoRetrieval_Opus55_runs"),
+    dict(name="TF_RealAWS_NoRetrieval_Opus55", dirs=["terraform_20261203_021058_NoRetrieval_TF_Opus55_Proxy_LiveAWS", "terraform_20261204_091911_NoRetrieval_TF_Opus55_Proxy_LiveAWS", "terraform_20261205_001902_NoRetrieval_TF_Opus55_Proxy_LiveAWS",
+                                                     "terraform_20261205_053853_NoRetrieval_TF_Opus55_Proxy_LiveAWS", "terraform_20261205_101446_NoRetrieval_TF_Opus55_Proxy_LiveAWS", "terraform_20261205_151200_NoRetrieval_TF_Opus55_Proxy_LiveAWS"],
+         dataset=TF_REAL, organizer="TFEvalRealAWS_NoRetrieval_Opus55_runs"),
     dict(name="TF_RealAWS_NoRetrieval_DSV4Flash", dirs=["terraform_20261025_000158_NoRetrieval_TF_DSV4Flash_OR_LiveAWS", "terraform_20261027_144811_NoRetrieval_TF_DSV4Flash_OR_LiveAWS"], dataset=TF_REAL,
          organizer="TFEvalRealAWS_NoRetrieval_DSV4Flash_sec_runs"),
     dict(name="TF_RealAWS_TrivyAll_DSV4Flash", dirs=["terraform_20261026_000244_TrivyAll_TF_DSV4Flash_OR_LiveAWS", "terraform_20261026_113713_TrivyAll_TF_DSV4Flash_OR_LiveAWS", "terraform_20261028_113744_TrivyAll_TF_DSV4Flash_OR_LiveAWS", "terraform_20261030_130228_TrivyAll_TF_DSV4Flash_OR_LiveAWS"], dataset=TF_REAL,
@@ -179,6 +181,17 @@ def _load_superseded() -> dict:
 
 
 SUPERSEDED = _load_superseded()
+
+
+def _load_rescored() -> dict:
+    path = os.path.join(ROOT, "analysis", "audit", "rescored_escape_runs.csv")
+    if not os.path.exists(path):
+        return {}
+    t = pd.read_csv(path)
+    return dict(zip(t.run_id.astype(str), t.final_passed.astype(bool)))
+
+
+RESCORED = _load_rescored()
 
 
 def classify(row) -> tuple[str, str]:
@@ -237,6 +250,13 @@ def load_attempts(exp) -> pd.DataFrame:
         _m = {"true": True, "1": True, "1.0": True, "false": False, "0": False, "0.0": False}
         a["final_validation_passed"] = a["final_validation_passed"].map(
             lambda v: _m.get(str(v).strip().lower(), float("nan")) if not (isinstance(v, float) and pd.isna(v)) else float("nan"))
+    if RESCORED and "run_id" in a:
+        hit = a["run_id"].astype(str).isin(RESCORED)
+        if hit.any():
+            a["final_validation_passed"] = a["final_validation_passed"].astype(object)
+            a.loc[hit, "final_validation_passed"] = a.loc[hit, "run_id"].astype(str).map(RESCORED)
+            a.loc[hit, "status"] = "ok"
+            a.loc[hit, "error_message"] = "workspace_escape cleared by scripts/reaudit_agent_escapes.py"
     has_id = a["run_id"].notna()
     a = pd.concat([a[has_id].drop_duplicates("run_id", keep="last"), a[~has_id]], ignore_index=True)
     return a

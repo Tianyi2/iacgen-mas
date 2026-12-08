@@ -1,6 +1,6 @@
 system,templates,recall_pct,precision_pct,extra_mean,missing_mean
 IaCGen-MAS,250,86.02,81.34,2.42,1.42
-OpenCode + Validator,250,86.34,84.69,2.13,1.46
+OpenCode + Validator,250,87.16,83.43,2.36,1.34
 OpenCode (AWS CLI),250,88.11,84.22,2.22,1.38
 IaCGen,250,85.38,87.12,1.74,1.54
 Zero-shot,250,83.11,84.65,1.48,1.82

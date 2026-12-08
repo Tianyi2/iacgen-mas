@@ -1,7 +1,5 @@
 exp,category,runs,claims_success,in_30_iteration_batch
-CFN_RealAWS_OpenCode_DSV4F,budget,5,3,0
-CFN_RealAWS_OpenCode_DSV4F,edited_after_pass,2,1,0
+CFN_RealAWS_OpenCode_DSV4F,budget,9,7,0
+CFN_RealAWS_OpenCode_DSV4F,edited_after_pass,3,2,0
 CFN_RealAWS_OpenCode_DSV4F,harness,2,0,0
-CFN_RealAWS_OpenCode_DSV4F,no_deploy_result,13,11,13
-CFN_RealAWS_OpenCode_DSV4F,over_budget,1,0,1
 TF_RealAWS_OpenCode_DSV4F,budget,8,8,0

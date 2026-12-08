@@ -494,6 +494,68 @@ def _hcl_locals(files: dict[str, str]) -> dict[str, list[str]]:
     return out
 
 
+_REF_VALUE = re.compile(r'^\$\{[\w.\[\]*-]+\}$')
+
+
+def _hcl_local_values(files: dict[str, str]) -> dict:
+    raw = {}
+    for t in files.values():
+        try:
+            d = _hcl_loads(t)
+        except Exception:
+            continue
+        for blk in d.get('locals', []):
+            for k, v in _hcl_unwrap(blk).items():
+                raw[k] = v
+    vals = {}
+    for k, v in raw.items():
+        if isinstance(v, bool) or isinstance(v, (int, float)):
+            vals[k] = v
+        elif isinstance(v, str):
+            whole_expr = v.startswith('${') and v.endswith('}') and v.count('${') == 1
+            if not whole_expr or _REF_VALUE.match(v):
+                vals[k] = v
+    for _ in range(6):
+        changed = False
+        for k, v in list(vals.items()):
+            if isinstance(v, str) and 'local.' in v:
+                nv = _subst_locals(v, {x: y for x, y in vals.items() if x != k})
+                if nv != v:
+                    vals[k], changed = nv, True
+        if not changed:
+            break
+    return {k: v for k, v in vals.items() if not (isinstance(v, str) and v.count('${') > 1)}
+
+
+_LOCAL_REF = re.compile(r'\$\{local\.([\w-]+)\}|(?<![\w.$])local\.([\w-]+)\b')
+
+
+def _subst_locals(v, vals: dict):
+    if isinstance(v, str):
+        if 'local.' not in v:
+            return v
+        m = re.fullmatch(r'\$\{local\.([\w-]+)\}', v.strip())
+        if m and m.group(1) in vals:
+            return vals[m.group(1)]
+
+        def one(mm):
+            name = mm.group(1) or mm.group(2)
+            if name not in vals:
+                return mm.group(0)
+            x = vals[name]
+            if isinstance(x, bool):
+                return 'true' if x else 'false'
+            if mm.group(1) is None and isinstance(x, str):
+                return repr(x)
+            return str(x)
+        return _LOCAL_REF.sub(one, v)
+    if isinstance(v, list):
+        return [_subst_locals(x, vals) for x in v]
+    if isinstance(v, dict):
+        return {k: _subst_locals(x, vals) for k, x in v.items()}
+    return v
+
+
 def tf_declared(files: dict[str, str]) -> list[dict]:
     try:
         doc, _, _ = _tf_static_doc(files)
@@ -504,6 +566,7 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
         bodies = {}
     out = []
     locals_ = _hcl_locals(files)
+    local_vals = _hcl_local_values(files)
     for t in files.values():
         for m in re.finditer(r'^\s*(resource|data)\s+"([^"]+)"\s+"([^"]+)"\s*\{', t, re.M):
             i, depth = m.end(), 1
@@ -512,7 +575,7 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
                 i += 1
             gate = re.search(r'^\s*(count|for_each)\s*=\s*(.+)$', t[m.end():i], re.M)
             rtype = m.group(2) if m.group(1) == 'resource' else f'data.{m.group(2)}'
-            body = bodies.get((rtype, m.group(3)), {})
+            body = _subst_locals(bodies.get((rtype, m.group(3)), {}), local_vals)
             cfgaddr = f'{rtype}.{m.group(3)}'
             refs = _static_refs(body, locals_) if body else set(
                 '.'.join(x.split('.')[:3 if x.startswith('data.') else 2])
@@ -520,6 +583,98 @@ def tf_declared(files: dict[str, str]) -> list[dict]:
             out.append(declared(rtype, m.group(3), bool(gate), gate.group(2).strip()[:200] if gate else None,
                                 body, cfg=cfgaddr, refs=refs - {cfgaddr}))
     return out
+
+
+_NO_FILL = {'count', 'for_each', 'depends_on', 'provider', 'lifecycle', 'dynamic', 'timeouts', 'tags', 'tags_all'}
+
+
+def _is_text_template(v) -> bool:
+    if not (isinstance(v, str) and '${' in v):
+        return False
+    literal = re.sub(r'\$\{[^{}]*\}', '', v)
+    return bool(literal.strip()) and '?' not in v and '(' not in v
+
+
+def tf_fill_unknown(inp: dict) -> dict:
+    decl = {r['cfg']: (r.get('values') or {}).get('properties') for r in inp['resources'] if r['type'] == '__declared__'}
+    for r in inp['resources']:
+        if r['type'].startswith(('__', 'data.')):
+            continue
+        props = decl.get(r.get('cfg'))
+        if not isinstance(props, dict):
+            continue
+        vals = r.setdefault('values', {})
+        for k, v in props.items():
+            if k not in vals and k not in _NO_FILL and _is_text_template(v):
+                vals[k] = v
+    return inp
+
+
+_SG_RULE_DIRECTION = {'aws_vpc_security_group_ingress_rule': 'ingress', 'aws_vpc_security_group_egress_rule': 'egress'}
+
+
+def _inline_sg_rule(v: dict, vpc_style: bool) -> dict:
+    if vpc_style:
+        c4 = [v['cidr_ipv4']] if v.get('cidr_ipv4') else []
+        c6 = [v['cidr_ipv6']] if v.get('cidr_ipv6') else []
+        pl = [v['prefix_list_id']] if v.get('prefix_list_id') else []
+        ref = [v['referenced_security_group_id']] if v.get('referenced_security_group_id') else []
+        proto, self_ = v.get('ip_protocol'), False
+    else:
+        c4, c6, pl = list(v.get('cidr_blocks') or []), list(v.get('ipv6_cidr_blocks') or []), list(v.get('prefix_list_ids') or [])
+        ref = [v['source_security_group_id']] if v.get('source_security_group_id') else []
+        proto, self_ = v.get('protocol'), bool(v.get('self'))
+    fp, tp = v.get('from_port'), v.get('to_port')
+    if str(proto) == '-1':
+        fp, tp = 0 if fp is None else fp, 0 if tp is None else tp
+    return {'cidr_blocks': c4, 'description': v.get('description') or '', 'from_port': fp, 'ipv6_cidr_blocks': c6,
+            'prefix_list_ids': pl, 'protocol': proto, 'security_groups': ref, 'self': self_, 'to_port': tp}
+
+
+def tf_sg_rule_equivalence(inp: dict) -> dict:
+    decl = {r['cfg']: (r.get('values') or {}).get('properties') or {} for r in inp['resources'] if r['type'] == '__declared__'}
+    found: dict[tuple[str, str], list] = {}
+    for r in inp['resources']:
+        t = r['type']
+        if t not in _SG_RULE_DIRECTION and t != 'aws_security_group_rule':
+            continue
+        direction = _SG_RULE_DIRECTION.get(t) or (r.get('values') or {}).get('type')
+        if direction not in ('ingress', 'egress'):
+            continue
+        sgid = decl.get(r.get('cfg'), {}).get('security_group_id') or (r.get('values') or {}).get('security_group_id')
+        m = re.search(r'aws_security_group\.([\w-]+)\.id', str(sgid or ''))
+        if not m:
+            continue
+        found.setdefault((f'aws_security_group.{m.group(1)}', direction), []).append(
+            _inline_sg_rule(r.get('values') or {}, t in _SG_RULE_DIRECTION))
+    for r in inp['resources']:
+        if r['type'] != 'aws_security_group':
+            continue
+        vals = r.setdefault('values', {})
+        for direction in ('ingress', 'egress'):
+            rules = found.get((r.get('cfg'), direction))
+            if rules and not vals.get(direction):
+                vals[direction] = rules
+    return inp
+
+
+def tf_declared_refs(inp: dict) -> dict:
+    decl = {r['cfg']: set(r.get('refs') or []) for r in inp['resources'] if r['type'] == '__declared__'}
+    for r in inp['resources']:
+        if r['type'].startswith(('__', 'data.')) or r.get('cfg') not in decl:
+            continue
+        extra = decl[r['cfg']] - {r['cfg']} - set(r.get('refs') or [])
+        if extra:
+            r['refs'] = sorted(set(r.get('refs') or []) | extra)
+    return inp
+
+
+def tf_postprocess(inp: dict) -> dict:
+    if inp.get('meta', {}).get('mode') == 'plan':
+        tf_declared_refs(inp)
+        tf_fill_unknown(inp)
+        tf_sg_rule_equivalence(inp)
+    return inp
 
 
 def _collect_refs(expr) -> list[str]:
@@ -639,7 +794,7 @@ def normalize_tf_plan(plan: dict, files: dict[str, str]) -> dict:
                           'values': {'name': name, 'value': (planned_out.get(name) or {}).get('value'),
                                      'description': o.get('description')},
                           'refs': sorted(refs)})
-    return {'meta': {'lang': 'tf', 'mode': 'plan', 'warnings': []}, 'resources': resources + tf_declared(files)}
+    return tf_postprocess({'meta': {'lang': 'tf', 'mode': 'plan', 'warnings': []}, 'resources': resources + tf_declared(files)})
 
 
 def _hcl_unwrap(d: dict) -> dict:
@@ -662,13 +817,166 @@ def _hcl_unwrap(d: dict) -> dict:
     return out
 
 
-def _tf_static_doc(files: dict[str, str]):
+_HCL_REF = re.compile(r'[A-Za-z_][\w-]*(?:\.[\w-]+|\[[^\]]*\])*')
+
+
+def _hcl_expr_to_repr(text: str) -> str:
+    out, stack, i, n = [], [], 0, len(text)
+    lit = lambda: bool(stack) and stack[-1] in '{['
+    while i < n:
+        c = text[i]
+        if c == '"':
+            j, depth = i + 1, 0
+            while j < n and not (text[j] == '"' and depth == 0):
+                if text[j] == '\\':
+                    j += 2
+                    continue
+                if text.startswith('${', j):
+                    depth += 1
+                elif text[j] == '}' and depth:
+                    depth -= 1
+                j += 1
+            raw = text[i:j + 1]
+            k = j + 1
+            while k < n and text[k] in ' \t\r\n':
+                k += 1
+            if lit():
+                body = raw[1:-1].replace("'", "\\'")
+                if stack[-1] == '{' and k < n and text[k] == '=' and text[k + 1:k + 2] != '=':
+                    out.append(f"'{body}': ")
+                    i = k + 1
+                    while i < n and text[i] in ' \t':
+                        i += 1
+                    continue
+                out.append(f"'{body}'")
+            else:
+                out.append(raw)
+            i = j + 1
+        elif c.isalpha() or c == '_':
+            m = _HCL_REF.match(text, i)
+            tok, k = m.group(0), m.end()
+            kk = k
+            while kk < n and text[kk] in ' \t\r\n':
+                kk += 1
+            if stack and stack[-1] == '{' and kk < n and text[kk] == '=' and text[kk + 1:kk + 2] != '=' and '.' not in tok:
+                out.append(f"'{tok}': ")
+                i = kk + 1
+                while i < n and text[i] in ' \t':
+                    i += 1
+            elif tok in ('true', 'false', 'null'):
+                out.append({'true': 'True', 'false': 'False', 'null': 'None'}[tok])
+                i = k
+            elif tok in ('for', 'in', 'if', 'else') or (kk < n and text[kk] == '('):
+                out.append(tok)
+                i = k
+            elif lit():
+                out.append("'${" + tok + "}'")
+                i = k
+            else:
+                out.append(tok)
+                i = k
+        else:
+            if c in '{[(':
+                stack.append(c)
+            elif c in '}])' and stack:
+                stack.pop()
+            out.append(c)
+            i += 1
+    return ''.join(out)
+
+
+def _hcl_whole_interp(v: str):
+    if not (v.startswith('${') and v.endswith('}')):
+        return None
+    depth, i = 0, 0
+    while i < len(v):
+        if v.startswith('${', i):
+            depth += 1
+            i += 2
+            continue
+        ch = v[i]
+        if ch == '"':
+            j = i + 1
+            while j < len(v) and v[j] != '"':
+                j += 2 if v[j] == '\\' else 1
+            i = j + 1
+            continue
+        if ch == '{':
+            depth += 1
+        elif ch == '}':
+            depth -= 1
+            if depth == 0:
+                return v[2:i] if i == len(v) - 1 else None
+        i += 1
+    return None
+
+
+def _hcl8_dq(v):
+    if isinstance(v, str):
+        if len(v) >= 2 and v[0] == '"' and v[-1] == '"':
+            return v[1:-1].replace('\\"', '"')
+        inner = _hcl_whole_interp(v)
+        if inner is not None:
+            return '${' + _hcl_expr_to_repr(inner) + '}'
+        return v
+    if isinstance(v, list):
+        return [_hcl8_dq(x) for x in v]
+    if isinstance(v, dict):
+        out = {}
+        for k, x in v.items():
+            if str(k).startswith('__'):
+                continue
+            km = re.fullmatch(r'\$\{\((.*)\)\}', k, re.S) if isinstance(k, str) else None
+            out[km.group(1) if km else _hcl8_dq(k)] = _hcl8_dq(x)
+        return out
+    return v
+
+
+def _hcl8_body(body: dict) -> dict:
+    out = {}
+    for k, v in body.items():
+        if str(k).startswith('__'):
+            continue
+        if k == 'dynamic' and isinstance(v, list):
+            out[k] = [{_hcl8_dq(lbl): _hcl8_body(b) for lbl, b in e.items() if isinstance(b, dict)}
+                      for e in v if isinstance(e, dict)]
+        elif isinstance(v, list) and v and all(isinstance(e, dict) and '__is_block__' in e for e in v):
+            out[k] = [_hcl8_body(e) for e in v]
+        else:
+            out[k] = [_hcl8_dq(v)]
+    return out
+
+
+def _hcl8_to_04(d: dict) -> dict:
+    out = {}
+    for kind, blocks in d.items():
+        if kind in ('resource', 'data'):
+            out[kind] = [{_hcl8_dq(t): {_hcl8_dq(nm): _hcl8_body(b) for nm, b in named.items()}
+                          for t, named in blk.items()} for blk in blocks]
+        elif kind in ('variable', 'output', 'provider'):
+            out[kind] = [{_hcl8_dq(nm): _hcl8_body(b) for nm, b in blk.items() if isinstance(b, dict)}
+                         for blk in blocks]
+        elif kind == 'locals':
+            out[kind] = [{k: _hcl8_dq(v) for k, v in blk.items() if not str(k).startswith('__')} for blk in blocks]
+        else:
+            out[kind] = blocks
+    return out
+
+
+def _hcl_loads(t: str) -> dict:
     import hcl2
+    d = hcl2.loads(t)
+    if '__is_block__' in repr(d):
+        d = _hcl8_to_04(d)
+    return d
+
+
+def _tf_static_doc(files: dict[str, str]):
     doc = {'resource': [], 'data': [], 'variable': [], 'output': []}
     warnings = []
     for n, t in files.items():
         try:
-            d = hcl2.loads(t)
+            d = _hcl_loads(t)
         except Exception as e:
             warnings.append(f'hcl2 parse failed for {n}: {str(e)[:200]}')
             continue
@@ -824,7 +1132,8 @@ def compile_spec(spec: dict) -> dict:
 def generate_policy(lang: str, row: int) -> Path:
     spec = json.loads(spec_path(lang, row).read_text())
     compiled = compile_spec(spec)
-    body = (f'package {package_name(lang, row)}\n\nimport rego.v1\n\nimport data.intent.lib\n\n'
+    body = (f'# GENERATED from specs/{tag(lang, row)}.json by intent_checks/build.py -- do not edit.\n'
+            f'package {package_name(lang, row)}\n\nimport rego.v1\n\nimport data.intent.lib\n\n'
             f'spec := {json.dumps(compiled, indent=1, ensure_ascii=True)}\n\n'
             f'results := lib.evaluate(spec)\n\ntargets := lib.targets(spec)\n')
     p = policy_path(lang, row)
@@ -1234,6 +1543,12 @@ def strip_fences(text: str) -> str:
     return m.group(1) if m else text
 
 
+def refresh_tf_declared(inp: dict, template: str) -> dict:
+    inp['resources'] = [r for r in inp['resources'] if r.get('type') != '__declared__'] + \
+        tf_declared({'main.tf': strip_fences(str(template)).strip()})
+    return tf_postprocess(inp)
+
+
 def normalize_candidate(lang: str, template: str) -> dict:
     if template is None or (isinstance(template, float) and template != template):
         raise ValueError('empty template')
@@ -1243,7 +1558,8 @@ def normalize_candidate(lang: str, template: str) -> dict:
     key = sha(f'{lang}\nv{ADAPTER_VERSION}\n{template}')
     cp = CACHE / 'candidates' / lang / f'{key}.json'
     if cp.exists():
-        return json.loads(cp.read_text())
+        inp = json.loads(cp.read_text())
+        return refresh_tf_declared(inp, template) if lang == 'tf' else inp
     inp = normalize_cfn(template) if lang == 'cfn' else normalize_tf({'main.tf': template})
     inp['meta']['cache_key'] = key
     cp.parent.mkdir(parents=True, exist_ok=True)

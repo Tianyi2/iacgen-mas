@@ -1,0 +1,693 @@
+condition,lang,row_number,final_validation_passed,difficulty,template_source,intent_status,eval_mode,candidate_key,eval_warnings,n_checks,n_pass,n_core,n_core_pass,n_extra,n_extra_pass,intent_strict,core_score,intent_score,extra_score,resource_score,attribute_score,relationship_score,output_score,failed_checks,failed_extra,error
+zeroshot-DSV4F,tf,0,True,1,csv,evaluated,plan,7d7d3ed0f917894631e95afc2c99362ab2a30cebbc5e5a6cded314412b222708,,13,13,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,1,False,1,csv,evaluated,plan,783e652ea6c2d4d3d73f454ef4303a953700051a843adc91b2b57b49beaab6be,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,2,True,1,csv,evaluated,plan,a87953e683bc0c8f668f3c2879da7f9c285f427cb5bc88eef9cf846b19596cc8,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,3,False,1,csv,evaluated,plan,243519e103445d1f65eb407162f8a506d46be50b132fa5cc46fb228f2409be9c,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,4,True,1,csv,evaluated,plan,eb69e28734246c12af234afc2244fbb59da8877f9d28263746cf9671aa5552da,,4,4,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,5,False,1,csv,evaluated,plan,abce305f6929bdf48fe26a8de5774bae88367645d1a045ad8d45db7a8c0d45ed,,10,10,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,6,False,1,csv,evaluated,plan,14da19e1f140d3a01c06093dd064c1452871e0e64cdd3d2205546a140ca7338a,,7,7,7,7,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-DSV4F,tf,7,True,3,csv,evaluated,plan,843ca14bbcb58ebb842a1f5ad55b3f5597330f72c799a59a7497344033b66bfd,,12,12,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,8,False,1,csv,evaluated,plan,26b4e784b08a51b03bd29b051319d0f3e30370d5b085ca1e34566a3134e539a7,,19,19,19,19,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,kms_rotation,
+zeroshot-DSV4F,tf,10,True,1,csv,evaluated,plan,1b2709b0d0bc5f87648595a30656e0c8494faacf579ede005cce1a8d5d155d5e,,6,6,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,11,True,1,csv,evaluated,plan,9b6e803fbb62fccdf2fca9ccc30aba37fd18f3d07412c9094e981c2d9980b79e,,11,11,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,12,True,1,csv,evaluated,plan,97a469b1300fa7ac8d78c25f2bfbb3acf7aacc756b97dcc7c10d20c2456dee4a,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,13,True,1,csv,evaluated,plan,85706f96ce460de7997d0972e2e9d2597a4545ac32479db9b929cf7c0c583e31,,14,14,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,14,False,1,csv,evaluated,plan,9ac4d67f53f9d5b1c0f9e111972a11abe9d23fd58cebefd557f27ecfeb0efcb0,,5,4,5,4,0,0,False,0.8,0.8,,1.0,0.5,1.0,,log_group_prefix,,
+zeroshot-DSV4F,tf,15,True,1,csv,evaluated,plan,36dadbd4aaab2363c5cce9584870e8372e77fc0f3309b89ab41c5cf77597b66a,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,16,True,1,csv,evaluated,plan,95211be225d7493b990594fce273a2797e4567e3ea3a1983af269518cc50712f,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,17,True,1,csv,evaluated,plan,c6c91e53c0f3050cdc9321beb58204f1696d0da105bcf0d189be0fd84011b829,,14,14,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,18,True,1,csv,evaluated,plan,db3b0a79b08ba6a50f12ecc60cc76c5a711e846ee26178621f4c6f8d2ed3b134,,14,13,4,4,0,0,True,1.0,0.9285714285714286,,1.0,0.8333333333333334,,,tag_app,,
+zeroshot-DSV4F,tf,19,False,1,csv,evaluated,plan,abf75f98afcb0e561e6b9ddf34bc0ff4414f00ef76dded4471eeaafc0047fda5,,20,20,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,20,False,1,csv,evaluated,plan,f01f31c1c64bd9f24b2b228248ce36632c2d3778cecc635d5c9ea54305dff313,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,21,True,1,csv,evaluated,plan,51ecbc3999f9a0f0916c2178a50887daf0dd1fbae9284c595310f6ba195cf7b9,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,22,False,1,csv,evaluated,plan,e4f99fd1899afc0bc885502d424f2065594854f1ce55d6c3f04cd3b1c8e00c77,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,23,False,1,csv,evaluated,plan,8b929cb9e74c120f0eb23e9e0b2b93c3cde04038e190fc6108e6bf5ef54c4bdd,,15,15,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,24,True,1,csv,evaluated,plan,0d5d7795a48e75c9af9c7f674a86be0183a32353fd361e9f47674312321a337b,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,25,True,1,csv,evaluated,plan,f8177255cc3557b62dcc217245ae0d018f7b6283cea2e2359670d703c630362b,,21,21,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,26,True,1,csv,evaluated,plan,3b9a8783b25c2fcbdc4e44671f6b53593ac87681f52985cd8dbbb5b6d351cddd,,10,10,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,28,False,1,csv,evaluated,plan,86ee395a5a5ada352e5566da4fece65ef5cb23c4302ec6491872f945f4191810,,8,8,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,30,True,1,csv,evaluated,plan,e058896504b14bc15082e5b02159a115fac47884e4519f06856b52c1a3b9bb4d,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,31,False,1,csv,evaluated,plan,a4f42536b195bb8d2a373c215e28225ff80b5a01fd33b522b8b55f7b6b4aecbc,,16,16,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,33,False,1,csv,evaluated,plan,4ef9345b248304f162501dfd28890910f575715e7669e1470c1363b95433f148,,8,8,8,8,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,34,True,2,csv,evaluated,plan,b2e123fa8358a52b666f6280e11a71e6e60fdebccb293c2fd0a36ed243bc6d66,,13,13,12,12,2,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,policy_doc_refs_topic;policy_attached_to_topic_via_doc,
+zeroshot-DSV4F,tf,35,True,1,csv,evaluated,plan,14611a2e0dbb6bb18f99210c551dd8854557eae6bd560285f0b536f8aa3ebb37,,7,7,6,6,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,36,True,1,csv,evaluated,plan,33dde236297434bde581f43e73d012d36e9acdedc7ef9b0626189dbb2fc104fa,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,37,True,1,csv,evaluated,plan,fc6358ecbfd17863c91a8bbce15afac09937dc0b020137890bd590b2638a2c64,,7,7,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,38,True,1,csv,evaluated,plan,1e9b64b93f746c11e86d2b0671b5c0e82fabf56fa7103798a57d6d0d0a0d58d9,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,39,False,1,csv,evaluated,plan,cf3d9215a78e3a243af121ad99cb39949f17c3c992dfae7757978f6a9c822689,,8,8,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,40,True,1,csv,evaluated,plan,52a550b4fcfb544269cdc00b64c8060c16ac3a0c6f65fac238f545175e6ffe86,,11,11,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,41,False,1,csv,evaluated,plan,84c56709469ee8b1b4f318f9bc1a9cdbd1207ad2ed3260100addfcb19450f1ec,,13,12,8,8,0,0,True,1.0,0.9230769230769231,,1.0,0.8888888888888888,,,sg_icmp_egress_port,,
+zeroshot-DSV4F,tf,43,True,2,csv,evaluated,plan,1875484d992bb93642e6f0ea7032792779edf0bccd63faffe338da5d74d18d5a,,11,11,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,45,True,2,csv,evaluated,plan,ca81c56611f7c2c5c2ad3ad5bf02d76924c75d7039fefe265e34db5c2792e35d,,10,10,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,46,False,2,csv,evaluated,plan,bc925af179b84217da63f92d01d6a134017e26d0fba88367927821eb26e958c8,,12,12,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,47,True,2,csv,evaluated,plan,3068d2d6d552b103b4ebeb16ad4ab7e78f88ff6ac8a1a0bb25152318cef52481,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,48,False,2,csv,evaluated,plan,b700fddaae53c123c61fea2fe98b4c43c355934bb8432d05f4ab6ead72340c07,,9,8,6,6,0,0,True,1.0,0.8888888888888888,,1.0,1.0,0.75,,trust_partition_aware,,
+zeroshot-DSV4F,tf,49,False,2,csv,evaluated,plan,77c292528d255364131c40edf3e0d7cb4fc27646304fe9421e49b4fe12cc50a2,,12,12,8,8,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,public_no_auto_ip,
+zeroshot-DSV4F,tf,50,True,2,csv,evaluated,plan,e7fa3a11b455d77721f9e7790d0aceb40e9458ab96952be8ea8b3361624be07c,,5,5,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,51,True,2,csv,evaluated,plan,bf98ac641d3e249d4c18f209f3b625478394ed72f46559fb308807e6f89b61db,,12,12,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,52,False,2,csv,evaluated,plan,9a526b10b2c030f3ecac6b7a101fe1a1bafbbc78c2650fbbd0318cb7521d5e73,,10,10,9,9,8,5,True,1.0,1.0,0.625,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
+zeroshot-DSV4F,tf,53,False,2,csv,evaluated,plan,023428a43ebd8978ea8c825777972bdd7ee97c0f65c823a6bfa2f00594cc7206,,8,8,5,5,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,immutable_tags,
+zeroshot-DSV4F,tf,54,False,2,csv,evaluated,plan,5c1167862b683089f4f643c0ec9725df201f3d67e13def16070121887fe05dff,,5,5,4,4,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-DSV4F,tf,56,False,2,csv,unevaluable,,,,11,0,5,0,1,0,False,0.0,0.0,0.0,0.0,0.0,,,cluster;multi_region;peering_declared;creation_controlled;deletion_protection_var;kms_key_var;force_destroy_var;peering_gated;peering_clusters;peering_witness;peering_timeout,peering_uses_cluster,"init: Initializing provider plugins...
+- Finding hashicorp/aws versions matching "">= 5.81.0""...
+- Installing hashicorp/aws v6.73.0...
+
+Error: Failed to install provider
+
+Error while installing hashicorp/aws v6.73.0: releases.hashicorp.com: read
+tcp
+[2405:6e00:c3e:2fc7:19:fad3:c5f8:22f7]:60422->[2600:9000:2774:3400:5:e2b6:b380:93a1]:443:
+read: no route to host
+"
+zeroshot-DSV4F,tf,60,False,2,csv,unevaluable,,,,22,0,11,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket;bucket_name_param;object_lock_param;tags_param;force_destroy_default;block_public_access;pab_on_bucket;kms_key;default_encryption_kms;encryption_uses_cmk;encryption_on_bucket;bucket_policy_declared;policy_document;policy_conditional;policy_on_bucket;policy_uses_document;stmt_sid;stmt_actions;stmt_effect;stmt_resources;stmt_principals;policy_id_version,kms_rotation,"plan: Error: No value for required variable
+
+  on main.tf line 33:
+  33: variable ""bucket_name"" {
+
+The root module input variable ""bucket_name"" is not set, and has no default
+value. Use a -var or -var-file command line argument to provide a value for
+this variable.
+"
+zeroshot-DSV4F,tf,61,False,2,csv,unevaluable,,,,18,0,8,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,topic;topic_gated;policy_gated;name_or_prefix;display_name;fifo;fifo_dedup;kms;feedback;topic_policy;policy_on_topic;policy_document;owner_access;policy_source_override;subscription;subscription_dynamic;subscription_on_topic;subscription_fields,,"plan: Error: Value for unconfigurable attribute
+
+  with aws_sns_topic.this,
+  on main.tf line 98, in resource ""aws_sns_topic"" ""this"":
+  98:   beginning_archive_time = var.fifo_topic ? var.beginning_archive_time : null
+
+Can't configure a value for ""beginning_archive_time"": its value will be
+decided automatically based on the result of applying this configuration.
+"
+zeroshot-DSV4F,tf,62,True,2,csv,evaluated,plan,2786229b49597496025cb8a1361a5d77f752d206c59b1ae22becfb36243f0f0d,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,63,True,2,csv,evaluated,plan,5a0c4476adfa46efa065f1d86c51b57c154d57b58d131d89db6e3b34b87a16e5,,7,7,4,4,4,2,True,1.0,1.0,0.5,1.0,1.0,1.0,,,tgw_default_assoc;tgw_default_prop,
+zeroshot-DSV4F,tf,66,True,2,csv,evaluated,plan,ab6a2f81317056151ea1522322b3c6ae3cfd63d52af711e5f50483d17b5a302d,,12,12,9,9,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,67,True,2,csv,evaluated,plan,f89f5bccdf2b00ea86d3bfb1ace13edb669bd4bad8f84b30db26d8f81428281c,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,72,True,2,csv,evaluated,plan,3963cbc572b1f29a653f318d8475a21645d55bfc1a2fd01b510153961d1585e2,,22,22,15,15,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,74,False,2,csv,evaluated,plan,802baa1cbb308e6e7fd93d561f024bf3abe79cd16b600c0db474b8e7a2b7bec8,,18,18,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,75,False,2,csv,evaluated,plan,af34516ebefb3d661f80be2a67b3d1b2e3af032508f34950a44e4a2444024730,,9,9,6,6,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,76,False,2,csv,evaluated,plan,546791c0433b939e4e2cbaf602019ac671248acb4e86643313dd50e406e69d99,,16,16,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,77,True,2,csv,evaluated,plan,bda2119e57eb5979ab692e760730218c7a371ef5d89ebfb4761b9b5b3393183d,,13,13,12,12,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,79,False,2,csv,evaluated,plan,0fecc1638887bf9354cb1d9aaf813a76d28b9e4b2932037e62cee72d8ce4d637,,8,8,6,6,0,0,True,1.0,1.0,,1.0,,1.0,,,,
+zeroshot-DSV4F,tf,80,True,2,csv,evaluated,plan,05d60c46899f2d9a0a38dd370145a50f00b5f431a249377c935a47c7233abddf,,20,20,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,81,True,2,csv,evaluated,plan,3e8a94695ed3555cbe64980a2f460b859d6b2475bdc87275a2c0d6c3aa87b1e1,,14,14,13,13,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,82,False,2,csv,evaluated,plan,351b8be0028bfe4c6fb059e2a50f99e55d5b051b5fbfc37a2e6475d47806bc96,,16,16,8,8,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,83,False,2,csv,evaluated,plan,c12b68201b5d25cc6b658b64da3a5755da6b7c2bde6ffd9aacfada7267128a21,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,84,False,3,csv,unevaluable,,,,8,0,4,0,0,0,False,0.0,0.0,,0.0,0.0,,,standard_cmk_created;default_root_policy;external_key_supported;replica_key_supported;replica_external_key_supported;aliases_supported;grants_supported;grant_encryption_context_subset,,"plan: Error: Unsupported attribute
+
+  on main.tf line 684, in locals:
+ 684:       aws_kms_external_key.this[0].key_id,
+
+This object has no argument, nested block, or exported attribute named
+""key_id"".
+"
+zeroshot-DSV4F,tf,85,False,3,csv,unevaluable,,,,21,0,9,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,topic;subscription;kms_key_declared;key_deletion_7;key_rotation;key_policy_logs;key_policy_root;alias_prefix;alias_target_key;topic_uses_created_key;topic_kms_configured;topic_provided_key_input;topic_policy_optional;feedback_application;feedback_http;feedback_lambda;feedback_sqs;feedback_firehose;fifo_settings;subscription_params;subscription_dynamic,subscription_refs_topic,"plan: Error: Unsupported argument
+
+  on main.tf line 315, in resource ""aws_sns_topic"" ""this"":
+ 315:   application_failure_feedback_sample_rate = local.app_feedback_enabled ? var.application_feedback_sample_rate : null
+
+An argument named ""application_failure_feedback_sample_rate"" is not expected
+here.
+
+Error: Unsupported argument
+
+  on main.tf line 323, in resource ""aws_sns_topic"" ""this"":
+ 323:   http_failure_feedback_sample_rate = local.http_feedback_enabled ? var.http_feedback_sample_rate : nul"
+zeroshot-DSV4F,tf,86,True,3,csv,evaluated,plan,fc3520088be305eeac6ef8be4e809d5db0664bb0365d20d8d4b44288b0087766,,18,18,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,89,True,3,csv,evaluated,plan,90f36d399851282be08b988c05185e10e871b426b46fad09edd8dc38f1c158da,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,90,False,3,csv,evaluated,plan,c4518bf510845049927bfd5e14bcfb3134150656b528c630a0980ff6fb416249,,33,33,13,13,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,91,True,3,csv,evaluated,plan,6e5017a8cfb2b37ed2145d90b1e54f41b7fac5546eae2582c65a36667cb20578,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,92,False,3,csv,evaluated,plan,1fe5a78fb5f7b8ed3e0c5346ec1f9265d1bdc95c33d9a2d0b3fa8b3b89f312b9,,23,20,11,11,1,1,True,1.0,0.8695652173913043,1.0,1.0,0.8125,1.0,,daily_tag;weekly_tag;monthly_tag,,
+zeroshot-DSV4F,tf,93,True,3,csv,evaluated,plan,f0fc3e6f70840f40611d2c4602e98a07c4671c6ed305144a66a365f7af7e4b80,,24,24,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,94,True,3,csv,evaluated,plan,efadca653a2b2b1ca5e22a6591085ff94cc6adba34c96de206679720f80ec146,,15,15,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,95,True,3,csv,evaluated,plan,1c04635b0c6013f12b81fd24394a249de5c7823cf5a4ace2301f0efe779fff12,,14,14,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,97,True,3,csv,evaluated,plan,c58c2795489e351fdcc3f58b27c1c97000a7e756f56a73485a5cec0046de9d47,,18,17,7,7,0,0,True,1.0,0.9444444444444444,,0.75,1.0,1.0,,collection_inputs_empty,,
+zeroshot-DSV4F,tf,98,True,3,csv,evaluated,plan,da8e274d19d9b4a4e073c8f3e0659f9b76141658b91b6ef92ebe2e7a9704ed84,,28,28,22,22,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,101,False,3,csv,evaluated,plan,5cd20adcea2a3ddbc12a5112e3696cc4ad71140b7e73ec1fc996e641aa417dfe,,33,33,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,103,False,3,csv,evaluated,plan,caaa108a90534807bea668ddcee640898fffa4a097f4296232d60c7e7ca5e2f8,,15,15,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,104,False,3,csv,unevaluable,,,,28,0,24,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,kms_key;kms_deletion;kms_rotation;role_name;role_principal;attach_backup;attach_restores;vaults;vaults_kms;plans;plan_vault_bronze;plan_vault_silver;plan_vault_gold;plan_vault_premium;selections;selections_plan;selection_tag_bronze;selection_tag_silver;selection_tag_gold;selection_tag_premium;bronze_rule;bronze_ret;silver_rule;silver_ret;gold_rules;gold_ret;premium_rules;premium_ret,,"plan: Error: Unsupported argument
+
+  on main.tf line 195, in resource ""aws_backup_plan"" ""bronze"":
+ 195:     iam_role_arn      = aws_iam_role.bronze_backup_role.arn
+
+An argument named ""iam_role_arn"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 233, in resource ""aws_backup_plan"" ""silver"":
+ 233:     iam_role_arn      = aws_iam_role.bronze_backup_role.arn
+
+An argument named ""iam_role_arn"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 271, in resource "
+zeroshot-DSV4F,tf,106,True,3,csv,evaluated,plan,98112820ebd9cda478989c56b909df664140222ae4ced38f1a3cde252bf43309,,23,23,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,109,True,3,csv,evaluated,plan,efd21b6ff75618bdef086279e2f13e502cb7c8435303eb8f334db37bf020b27c,,28,28,21,21,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,111,False,3,csv,unevaluable,,,,38,0,17,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,topic;create_toggle;params_true;params_false;name_or_prefix;name_var_null;topic_name;dedup;delivery_policy;display_name;kms;signature_version;tracing;fifo;fb_application;fb_firehose;fb_http;fb_lambda;fb_sqs;topic_policy;topic_policy_flag;topic_policy_topic;topic_policy_fallback;policy_doc;policy_doc_source;policy_doc_override;policy_doc_statements;policy_doc_attached;default_stmt;default_stmt_actions;subscription;subscription_gate;subscription_topic;subscription_attrs_a;subscription_attrs_b;data_protection;data_protection_gate;data_protection_topic,,"plan: Error: Unsupported block type
+
+  on main.tf line 293, in resource ""aws_sns_topic"" ""this"":
+ 293:   dynamic ""application_feedback"" {
+
+Blocks of type ""application_feedback"" are not expected here.
+
+Error: Unsupported block type
+
+  on main.tf line 303, in resource ""aws_sns_topic"" ""this"":
+ 303:   dynamic ""firehose_feedback"" {
+
+Blocks of type ""firehose_feedback"" are not expected here.
+
+Error: Unsupported block type
+
+  on main.tf line 313, in resource ""aws_sns_topic"" ""this"":
+ 313:   dynamic ""http_"
+zeroshot-DSV4F,tf,112,True,3,csv,evaluated,plan,420ff65effd6470633641a6b22f557918e153d14ca0fc0a07516d9598e6159bd,,24,24,19,19,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,114,False,3,csv,unevaluable,,,,20,0,7,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,bucket_exists;sse_kms_default;module_kms_key_rotating;module_kms_key_used_by_bucket;public_access_blocked;random_hex_suffix;var_bucket_name;var_request_payer_default;var_encryption_defaults;var_false_defaults;website_supported;cors_supported;lifecycle_supported;logging_supported;object_lock_supported;replication_supported;replication_role_named;replication_role_trust_s3;replication_policy_attached;replication_policy_actions,,"plan: Error: Unsupported argument
+
+  on main.tf line 424, in resource ""aws_s3_bucket_acl"" ""this"":
+ 424:           type          = grant.value.type
+
+An argument named ""type"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 425, in resource ""aws_s3_bucket_acl"" ""this"":
+ 425:           id            = try(grant.value.id, null)
+
+An argument named ""id"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 426, in resource ""aws_s3_bucket_acl"" ""this"":
+ 426:          "
+zeroshot-DSV4F,tf,115,True,4,csv,evaluated,plan,9f32c97c82f0e4a8dc9055e51fb4fd5de1e619e37143bd08a48a1e8d5b4a3fbd,,41,41,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,119,False,3,csv,evaluated,plan,90d3b92940ad552ab506105fe6aff3db648b64f0c17e92072392682914ce99a1,,25,25,17,17,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,120,False,3,csv,unevaluable,,,,32,0,8,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket_exists;create_bucket_var;bucket_naming;acl_private;force_destroy_false;tags_accel_payer;ownership_default;control_ownership_var;feat_website;feat_cors;feat_versioning;feat_logging;feat_grants;feat_lifecycle;feat_replication;feat_objectlock;kms_exists;kms_rotation;kms_deletion;sse_kms;sse_uses_kms_key;pab_exists;pab_params;attach_public_policy_var;policy_resource;policy_elb;policy_elb_var;policy_lb;policy_lb_var;policy_deny_insecure;policy_deny_var;policy_custom,x_lb_acl_condition;x_deny_effect,"plan: Error: Unsupported argument
+
+  on main.tf line 556, in resource ""aws_s3_bucket_lifecycle_configuration"" ""this"":
+ 556:           tags                     = try(filter.value.tags, null)
+
+An argument named ""tags"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 723, in resource ""aws_s3_bucket_replication_configuration"" ""this"":
+ 723:           tags   = try(filter.value.tags, null)
+
+An argument named ""tags"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf li"
+zeroshot-DSV4F,tf,121,True,3,csv,evaluated,plan,08d0d5839caa09b2758f3e8f1b59701ec623df173d78977bac7eeac67c6bb2a5,,16,16,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,122,True,3,csv,evaluated,plan,cb97aa7bc53abd060dd52f4c6e51f5f7f18c789065d28afa63ded2e5a9f7284d,,21,21,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,123,True,3,csv,evaluated,plan,3d3661888e365b09099ca093d415802783992c77062976e417226554aa66f0e8,,41,41,24,24,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_kms_context,
+zeroshot-DSV4F,tf,124,False,3,csv,unevaluable,,,,19,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,repo_exists;namespace_var;petname;mutability_immutable;scan_on_push;lifecycle_declared;lifecycle_var;read_policy_named;read_policy_actions;write_policy_named;write_policy_actions;policies_on_repo_arn;repo_policy_exists;repo_policy_sid;repo_policy_read;repo_policy_caller;trusted_accounts_var;repo_policy_trusted_accounts;repo_policy_on_repo,,"plan: Error: Error in function call
+
+  on main.tf line 120, in locals:
+ 120:   clean_namespace = trimspace(coalesce(var.namespace, """"))
+    ├────────────────
+    │ while calling coalesce(vals...)
+    │ var.namespace is """"
+
+Call to function ""coalesce"" failed: no non-null, non-empty-string arguments.
+"
+zeroshot-DSV4F,tf,127,False,3,csv,evaluated,plan,ea6a24f421c360a0a581cbabc9937d4cb9367179f75159913beef1f0c72ca8c9,,17,17,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,128,False,3,csv,evaluated,plan,671b60d8b2af8713185654aa903131089e40fd721334d21b1996a535946abd47,,22,22,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,129,True,4,csv,evaluated,plan,dc849accde961d095c58d5fbbdb1afba0be762a531527c1acbb0087bcc31d28f,,21,21,14,14,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,extra_type_aws_kms_key_policy,
+zeroshot-DSV4F,tf,130,False,4,csv,evaluated,plan,ef623aca5eeb1f81b71af065c4c3018e4bb61a809e4cc249e49e4eac78517988,,25,25,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,131,False,4,csv,unevaluable,,,,19,0,9,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vpc_cidr;vpc_dns;vpc_tenancy_default;region_us_east_1;name_prefix_var;private_subnets;subnets_first_two_azs;subnets_private;private_subnets_var;two_route_tables;subnet_rt_associations;s3_gateway_endpoint;endpoint_route_tables;endpoint_both_route_tables;nacl_on_private_subnets;nacl_inbound_return_traffic;nacl_outbound_https;nacl_outbound_only_443;acl_rule_vars,,"plan: Error: Unsupported argument
+
+  on main.tf line 185, in resource ""aws_network_acl"" ""private"":
+ 185:       rule_number = ingress.value.rule_number
+
+An argument named ""rule_number"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 186, in resource ""aws_network_acl"" ""private"":
+ 186:       rule_action = ingress.value.rule_action
+
+An argument named ""rule_action"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 197, in resource ""aws_network_acl"" ""private"":"
+zeroshot-DSV4F,tf,132,False,4,csv,unevaluable,,,,26,0,13,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,vpc_exists;vpc_cidr;vpc_tenancy;vpc_dns_hostnames;vpc_dns_support;vpc_ipv6_generated;vpc_ipam_primary_v4;vpc_ipam_primary_v6;additional_v4_associations;additional_v6_associations;association_ipam_netmask;association_timeouts;default_sg_adopted;default_sg_param;default_sg_strips_rules;default_route_table_flag;default_nacl_flag;igw_enabled;igw_param;igw_vpc;egress_igw_gated;egress_igw_param;null_label_context;default_rt_vpc;default_nacl_vpc;default_sg_vpc,,"plan: Error: Unsupported attribute
+
+  on main.tf line 339, in output ""vpc_ipv4_cidr_blocks"":
+ 339:   value       = aws_vpc.this.cidr_block_associations[*].cidr_block
+
+This object has no argument, nested block, or exported attribute named
+""cidr_block_associations"".
+
+Error: Unsupported attribute
+
+  on main.tf line 344, in output ""vpc_ipv6_cidr_blocks"":
+ 344:   value       = aws_vpc.this.ipv6_cidr_block_associations[*].ipv6_cidr_block
+
+This object has no argument, nested block, or exported attribut"
+zeroshot-DSV4F,tf,137,True,4,csv,evaluated,plan,f52967adc4efb694506925ea1d38b148c02402a5888767788ae9b5edbff66ef1,,26,26,11,11,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,138,False,4,csv,evaluated,plan,3dee5246a5ad426e91579649a32410ac371cc957c3a944e5206e9f3343b70759,,25,24,12,12,2,2,True,1.0,0.96,1.0,0.9230769230769231,1.0,1.0,,private_subnets_two_azs,,
+zeroshot-DSV4F,tf,139,True,4,csv,evaluated,plan,111dd4080c4f0b78f54c3ff7649c00e5d3adc101e979863e9b28fe4eaf6414ee,,17,17,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,142,True,4,csv,evaluated,plan,48e8b72f9b55cd3a459970bf73e0dcdd2d972915cba935d14d283cd710b6fc1e,,10,10,7,7,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,143,False,4,csv,evaluated,plan,a73b87729cb4078c8a62cd74d7599536daa0be50ea7da949cc6da8295e379fb6,,20,20,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,144,False,4,csv,evaluated,plan,25f565368960851bee165c57f2e42286c9991d8c458101f6902808f8387966d0,,18,18,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,145,True,4,csv,evaluated,plan,ef02454121fa24ec5310c1aa8fa87022ad9f59af9e9675df06ec68d7b537bc46,,28,27,23,22,2,2,False,0.9565217391304348,0.9642857142857143,1.0,1.0,0.9411764705882353,1.0,,alb_http_https_anywhere,,
+zeroshot-DSV4F,tf,146,False,4,csv,evaluated,plan,9aaa3dc208bf208e2f8590f65dc70fc6966cbb0d29f717a54da4cd2aef8f7dc2,,28,28,18,18,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,147,False,4,csv,evaluated,plan,12ca75e13835467301ae6e7bb807907397cb60e628c8e3b166aac4dfcf5cf7fc,,36,36,33,33,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,148,True,4,csv,evaluated,plan,0d33072a3c080fdc9ae6a9beb653913bd70e72da4b3c23f59e30af0827dad805,,41,41,30,30,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,149,True,4,csv,evaluated,plan,1fb2647da51475bec51e7dcbb9e60e480f65c3e9039297bbb6420c5e29d3496b,,39,39,22,22,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,150,False,4,csv,evaluated,plan,dc8bfdefb273641f30a00af0ed6edb1d5eb9a58a95940d8fd4b74c96c47efb3a,,23,21,11,11,0,0,True,1.0,0.9130434782608695,,0.9090909090909091,,1.0,,agent_role_trust_conditions;failback_role_trust_conditions,,
+zeroshot-DSV4F,tf,152,True,4,csv,evaluated,plan,579de97fd9a5a25cf6ca9b83dbcf65e45182c58a82acd5f700e3271c83eb4fcb,,28,28,21,21,8,4,True,1.0,1.0,0.5,1.0,1.0,1.0,,,extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_nat_gateway;extra_type_aws_route,
+zeroshot-DSV4F,tf,154,False,4,csv,evaluated,plan,7f712c12c4cb648d8c0e29051b6e7060722d13584abc75953016501d1929c476,,31,31,24,24,5,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_svc_register;x_svc_sg;x_exec_ecr;x_cd_taskset;x_cd_lambda,
+zeroshot-DSV4F,tf,155,False,4,csv,unevaluable,,,,24,0,14,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,ext_vpc_cidr;ext_vpc_dns;ext_vpc_tags;ext_default_sg_no_rules;ext_subnets;ext_subnet_names;subnets_first_four_azs;igw_external_gw;route_to_igw;rtb_main_association;rtb_subnet_associations;ext_nacl_icmp_egress;ext_nacl_all_egress;ext_nacl_all_ingress;int_vpc_cidr_tenancy;int_vpc_tags;int_default_sg_no_rules;int_subnets;int_subnet_names;int_nacl_icmp_egress;int_nacl_all_egress;int_nacl_icmp_ingress;int_nacl_no_all_ingress;int_subnets_bound_to_nacl,,"plan: Error: Missing required argument
+
+  on main.tf line 132, in resource ""aws_default_network_acl"" ""external"":
+ 132:   egress {
+
+The argument ""to_port"" is required, but no definition was found.
+
+Error: Missing required argument
+
+  on main.tf line 132, in resource ""aws_default_network_acl"" ""external"":
+ 132:   egress {
+
+The argument ""from_port"" is required, but no definition was found.
+
+Error: Missing required argument
+
+  on main.tf line 218, in resource ""aws_default_network_acl"" ""internal"":
+ 21"
+zeroshot-DSV4F,tf,156,False,4,csv,evaluated,plan,8cf204d21983c9878fc645b004457fb7b17a10d244cc605c48ef1faa23bad82b,,43,43,20,20,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,158,True,3,csv,evaluated,plan,2cc66c0f2502586e24f5171c7e30010585c88205be8888093a762e7138ff1997,,32,32,26,26,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,159,True,4,csv,evaluated,plan,322c37ff4e9eb8f25903ae75f73c3d3e22867fb66c8b74ec9dbcd46f9b7b7069,,23,23,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,160,True,4,csv,evaluated,plan,7a24d3b1b089ee44b59b5e2d119fb3f6b6ae97eea8e73ec8af8739c465bcd5b6,,30,29,13,13,3,3,True,1.0,0.9666666666666667,1.0,0.8888888888888888,1.0,1.0,,create_gates_queue,,
+zeroshot-DSV4F,tf,161,False,4,csv,unevaluable,,,,21,0,8,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,codedeploy_role;lambda_managed_policy;principals_default;lambda_codedeploy_app;deployment_group_declared;dg_config_name;dg_blue_green_traffic;dg_auto_rollback;dg_alarms_and_triggers;hooks_policy_invoke;triggers_policy_publish;deploy_script_file;deploy_provisioner;force_deploy_uuid;vars_global;vars_app;vars_deployment_group;vars_role;vars_deployment;app_gate;dg_gate,,"init: Initializing provider plugins...
+- Finding hashicorp/local versions matching "">= 2.0.0""...
+- Finding hashicorp/uuid versions matching "">= 3.0.0""...
+- Finding hashicorp/aws versions matching "">= 4.0.0""...
+- Finding hashicorp/null versions matching "">= 3.0.0""...
+- Using hashicorp/local v2.9.1 from the shared cache directory
+- Using hashicorp/aws v6.73.0 from the shared cache directory
+- Using hashicorp/null v3.3.2 from the shared cache directory
+
+Error: Failed to query available provider pac"
+zeroshot-DSV4F,tf,163,False,4,csv,unevaluable,,,,28,0,19,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;vpc_cidr;vpc_dns_hostnames;vpc_dns_support;random_int;random_int_max;random_in_name;name_prefix_default;az_shuffle;az_data;shuffle_uses_az_data;subnets_declared;subnets_four_tiers;subnet_cidr_lists;subnets_on_shuffle;web_public_ip;igw;public_rt_igw;public_assoc;route_tables;private_rt_gated;private_assoc;interface_endpoint;two_endpoints;gateway_endpoint;gateway_assoc;gateway_assoc_rt;gateway_assoc_gated,x_lifecycle;x_iface_dns,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Argument or block definition required
+
+  on main.tf line 410, in resource ""aws_vpc_endpoint"" ""interface"":
+ 410:     ? local.tier_subnet_ids[each.value.subnet_tier]
+
+An argument or block definition is required here.
+"
+zeroshot-DSV4F,tf,164,False,5,csv,evaluated,plan,31b72bffa27f02a3d6636c2640d12a00fddb0153948acb681a911c01459fd45e,,26,26,15,15,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,165,True,5,csv,evaluated,plan,72ba0e9141a146d038a0a69f00a182652e4970ba7c1d3434bb1a07d4c74f7575,,24,24,18,18,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,166,True,5,csv,evaluated,plan,d51d911b15da822f872749d757793053712cefd71f48dccb914a86cd476ff0d8,,22,22,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,167,False,5,csv,unevaluable,,,,26,0,14,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket_default_name;tag_environment;tag_service_provider;sse_default_aes256;sse_none_disables;sse_kms_options;pab_all_true;pab_flag_gated;acl_supported;acl_canonical_user_fallback;ownership_controls;ownership_var;ownership_default_writer;logging_supported;logging_var;object_lock_supported;object_lock_governance;object_lock_var;website_supported;tiering_supported;metrics_supported;cors_supported;lifecycle_supported;lifecycle_abort_multipart;lifecycle_expiration;lifecycle_transition,x_force_destroy_off;x_bucket_key_off;x_object_lock_off;extra_type_aws_s3_bucket_versioning,"plan: Error: Unsupported argument
+
+  on main.tf line 433, in resource ""aws_s3_bucket_acl"" ""this"":
+ 433:           type         = grant.value.type
+
+An argument named ""type"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 435, in resource ""aws_s3_bucket_acl"" ""this"":
+ 435:           id           = try(grant.value.id, null)
+
+An argument named ""id"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 436, in resource ""aws_s3_bucket_acl"" ""this"":
+ 436:           u"
+zeroshot-DSV4F,tf,168,False,5,csv,unevaluable,,,,29,0,13,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,s3_bucket;name_and_prefix_variables;force_destroy_false;ownership_bucket_owner_enforced;ownership_variable_default;acl_only_for_object_writer;public_access_block_defaults;public_access_block_variables;sse_aes256_default;kms_switch_and_bucket_key;kms_key_arn_variable;versioning_suspended_by_default;versioning_flag;bucket_policy_attached;ssl_only_deny;custom_policy_variable;logging_delivery_policy;eventbridge_notifications;server_access_logging;logging_object_lock_preconditions;object_lock_retention;object_lock_mode_days_years;replication_rules;replication_priority_selection;inventory_configuration;inventory_encrypted_destination;cors_configuration;lifecycle_rules;lifecycle_rule_actions,,"plan: Error: Unsupported argument
+
+  on main.tf line 588, in resource ""aws_s3_bucket_replication_configuration"" ""this"":
+ 588:         account_id    = try(rule.value.destination.account_id, null)
+
+An argument named ""account_id"" is not expected here.
+"
+zeroshot-DSV4F,tf,169,True,5,csv,evaluated,plan,403ea4400ef8ae066f578e4c1c72d6cf13d246c5305b0f4f06890c3d0f8f10be,,21,20,11,10,0,0,False,0.9090909090909091,0.9523809523809523,,1.0,1.0,0.9166666666666666,,admin_role_full_access_mfa,,
+zeroshot-DSV4F,tf,170,True,5,csv,evaluated,plan,cf2dfc04049ec391b33335a5ae78071e18dfc6f3101e1990ae374beafd402bec,,43,43,36,36,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,172,False,5,csv,evaluated,plan,2e528ff35a682f876b0d075c22692b0dab2a7b0f53f79a38ffe1eb23c6793205,,29,28,13,13,1,1,True,1.0,0.9655172413793104,1.0,1.0,1.0,0.0,,prefix_list_rules_default,,
+zeroshot-DSV4F,tf,173,False,5,csv,unevaluable,,,,59,0,38,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,pp_exists;pp_min_length;pp_lower;pp_upper;pp_numbers;pp_allow_change;pp_max_age;pp_reuse;pp_no_symbols;env_name_default;role_task_name;role_exec_name;role_events_name;role_events_trust;task_secrets_managed;task_s3_managed;task_ssm_inline;exec_ecs_managed;exec_ec2_managed;exec_secrets_inline;exec_kms_inline;events_ecs_managed;events_ec2_managed;lambda_two_roles;lambda_logs;lambda_vpc_eni_create;lambda_vpc_eni_delete;lambda_vpc_eni_describe;lambda_vpc_invoke;sfn_role_trust;sfn_log_delivery;sfn_log_resource_policies;sfn_alarms;eventbridge_role;eventbridge_start_execution;eventbridge_current_account;dev_policy_exists;dev_s3_get;dev_s3_put;dev_s3_delete;dev_s3_list;dev_secrets_read;dev_mfa_condition;dev_cloudwatch_read;dev_ecs_read;dev_self_password;dev_self_mfa;dev_self_access_keys;dev_self_ssh;dev_mfa_deny;bill_policy_exists;bill_billing;bill_budgets;bill_cost_explorer;bill_payments;bill_tax;bill_mfa_condition;bill_self_mfa;bill_self_password,x_task_role_trust_session,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Extra characters after interpolation expression
+
+  on main.tf line 531, in resource ""aws_iam_policy"" ""developers_policy_limited_mfa"":
+ 531:           ""arn:${local.partition}:iam::${local.account_id}:user/${aws:userna"
+zeroshot-DSV4F,tf,174,False,5,csv,evaluated,plan,6241af94130c37ca27d39a0741609e55a624823c0d6627b3eaae83a068ebf9e6,,12,12,9,9,0,0,True,1.0,1.0,,1.0,,,,,,
+zeroshot-DSV4F,tf,175,False,5,csv,unevaluable,,,,35,0,18,0,6,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,efs_exists;efs_encrypted;efs_perf_default;efs_bursting;efs_kms_optional;efs_mount_targets;no_mount_targets_by_default;user_access_points;access_point_0755;access_point_posix;srv_exists;srv_sftp;srv_domain;srv_idp;srv_policy;srv_public_default;srv_vpc_when_vpc_id;eip_when_public;is_public_var;security_groups;security_group_rules;transfer_users;user_posix;ssh_keys;home_mappings;restricted_flag;iam_role_suffix;user_role_link;role_efs_perms;user_role_provided_option;logging_role;logging_policy;logging_enabled_var;sftp_users_var;additional_ap_var,x_srv_force;x_user_to_server;x_key_to_user;x_mount_to_efs;x_ap_to_efs;extra_type_aws_iam_role_policy_attachment,"plan: Error: Missing required argument
+
+  on main.tf line 488, in resource ""aws_transfer_ssh_key"" ""this"":
+ 488: resource ""aws_transfer_ssh_key"" ""this"" {
+
+The argument ""body"" is required, but no definition was found.
+
+Error: Unsupported argument
+
+  on main.tf line 493, in resource ""aws_transfer_ssh_key"" ""this"":
+ 493:   ssh_public_key = each.value.public_key
+
+An argument named ""ssh_public_key"" is not expected here.
+"
+zeroshot-DSV4F,tf,177,False,5,csv,unevaluable,,,,39,0,16,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,bucket;auto_generated_name;kms_key;kms_rotation;kms_deletion_window;sse_kms;sse_uses_key;pab_block_public_acls;pab_block_public_policy;pab_ignore_public_acls;pab_restrict_public_buckets;two_toggles_default_true;opt_object_lock;opt_acl;opt_website;opt_cors;opt_versioning;opt_logging;opt_accel;opt_payer;opt_lifecycle;opt_replication;opt_tiering;opt_ownership;ownership_objectwriter;opt_custom_sse;opt_force_destroy;opt_bucket_name_prefix;bucket_policy;policy_elb_logs;policy_classic_elb;policy_alb_nlb;policy_secure_transport;policy_tls12;policy_user_json;pab_after_policy;ownership_after_policy;force_destroy_off;object_lock_off,x_pab_bucket;x_sse_bucket;x_ownership_pab,"plan: Error: Unsupported block type
+
+  on main.tf line 907, in resource ""aws_s3_bucket_intelligent_tiering_configuration"" ""this"":
+ 907:       dynamic ""tag"" {
+
+Blocks of type ""tag"" are not expected here.
+"
+zeroshot-DSV4F,tf,178,True,5,csv,evaluated,plan,26840e8b80c31d59ce542f9e2619776ebcad2f6f5744653e5f8260c9c265e09f,,28,28,16,16,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,179,False,5,csv,unevaluable,,,,13,0,5,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,new_sg_created_by_default;default_allow_all_ipv4_egress;sg_creation_toggled;separate_ingress_rule_resources;separate_egress_rule_resources;rules_support_cidr;rules_support_source_sg;rules_support_prefix_list;sg_create_before_destroy;sg_revoke_rules_on_delete;prefix_list_capability;prefix_list_config;prefix_list_entries,,"init: 
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Variables not allowed
+
+  on main.tf line 261, in resource ""aws_security_group"" ""this"":
+ 261:     create_before_destroy = var.security_group_create_before_destroy
+
+Variables may not be used here.
+
+Error: Unsuitable va"
+zeroshot-DSV4F,tf,182,False,5,csv,evaluated,plan,6e92bf1854e924160eec04f691708fa4e468af3e20a859a15cd3b89c1ca656a0,,24,23,19,18,1,1,False,0.9473684210526315,0.9583333333333334,1.0,1.0,1.0,0.8888888888888888,,ec2cd_codedeploy_ec2_policy,,
+zeroshot-DSV4F,tf,183,True,5,csv,evaluated,plan,186298902a42226731473cf11b4d03dfac0aa39f9a531d91215edcb0cd1a0425,,14,14,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,184,False,5,csv,evaluated,plan,b8e4fd83b45eef90f959f784dd777e7ff6e8f60c3d5289b50bb9c3bd0234c921,,42,42,35,35,6,5,True,1.0,1.0,0.8333333333333334,1.0,1.0,1.0,,,x_sg_ssh_tcp,
+zeroshot-DSV4F,tf,185,False,5,csv,unevaluable,,,,36,0,24,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_exists;create_vpc_var;vpc_cidr_default;vpc_cidr_var_default;ipam_support;ipam_netmask;secondary_cidr;dns_hostnames;dns_support;public_subnets;subnet_az_declared;subnet_ipv6_declared;route_tables;public_route;private_nat_route;igw;create_igw_var;nat_gateway;nat_eip;egress_only_igw;network_acl;private_acl_allow_inbound;private_acl_allow_outbound;dhcp_options;dhcp_assoc;flow_log;flow_log_format;flow_log_interval;flow_log_destination;default_sg;manage_default_sg_var;default_nacl;manage_default_nacl_var;default_rt;manage_default_rt_var;default_nacl_allow_rules,x_tenancy;extra_type_aws_route_table_association,"plan: Error: Unsupported argument
+
+  on main.tf line 302, in resource ""aws_vpc"" ""this"":
+ 302:   assign_ipv6_cidr_block = var.assign_ipv6_cidr_block
+
+An argument named ""assign_ipv6_cidr_block"" is not expected here.
+
+Error: Invalid resource type
+
+  on main.tf line 516, in resource ""aws_dhcp_options"" ""this"":
+ 516: resource ""aws_dhcp_options"" ""this"" {
+
+The provider hashicorp/aws does not support resource type ""aws_dhcp_options"".
+"
+zeroshot-DSV4F,tf,186,False,5,csv,unevaluable,,,,24,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,transfer_server;default_public_endpoint;default_s3_storage;default_sftp_protocol;default_security_policy;endpoint_type_options;pet_name_fallback;logging_role_managed_policy;server_uses_logging_role;apigw_auth_role;apigw_auth_role_logs;cert_and_host_key;login_banners;structured_log_destinations;protocol_details;vpc_sg_port22_anywhere;eip_per_subnet;route53_cname;subdomain_default_sftp;transfer_user_per_map_entry;user_role;user_policy_s3_access;user_home_directory;ssh_keys,,"plan: Error: Unsupported argument
+
+  on main.tf line 409, in resource ""aws_transfer_server"" ""this"":
+ 409:   execution_role  = var.api_gateway.enabled ? local.api_gateway_execution_role : null
+
+An argument named ""execution_role"" is not expected here.
+"
+zeroshot-DSV4F,tf,187,True,5,csv,evaluated,plan,d3d5c998a24f0770f2f9961eda6c0a3db524f4184cbfb8f85cc0a0701741c6e8,,35,35,28,28,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,188,False,5,csv,unevaluable,,,,32,0,20,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,bucket;pab_all;pab_policy;pab_ignore;pab_restrict;pab_ref;versioning_enabled;sse_kms_default;kms_key;kms_rotation;sse_uses_key;kms_key_conditional;sse_aes256_fallback;lifecycle;lifecycle_standard_ia;lifecycle_glacier;lifecycle_deep_archive;lifecycle_expiration;lifecycle_noncurrent;logging;website;website_index;website_error;website_routing;cors;object_lock;object_lock_retention;bucket_policy;acceleration;requester_pays;acl;outputs,x_kms_deletion;x_force_destroy,"plan: Error: Unsupported argument
+
+  on main.tf line 252, in resource ""aws_s3_bucket_lifecycle_configuration"" ""this"":
+ 252:           tags   = rule.value.tags
+
+An argument named ""tags"" is not expected here.
+"
+zeroshot-DSV4F,tf,189,False,5,csv,evaluated,plan,9e8f5f1b2aa231ff34302b59e00d3c44e7363dfabc41e377e743afdcdf989702,,15,15,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,190,False,5,csv,evaluated,plan,fceaf520d0451735941f7456894b394c2575b83e1d0d7af466aa64699609925e,,23,21,14,12,0,0,False,0.8571428571428571,0.9130434782608695,,1.0,1.0,0.7777777777777778,,web_egress_443_to_app;app_egress_443_to_db,,
+zeroshot-DSV4F,tf,192,False,5,csv,evaluated,plan,9363b6c737b82e32c9220226363d3244fecd8b44197c4101998d296ed2f1af4f,,55,55,37,37,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,extra_type_aws_iam_role_policy_attachment,
+zeroshot-DSV4F,tf,193,True,5,csv,evaluated,plan,68a5351a1c0bba076cab3d43ba230dd785fd0dc022428a90634f77c26a64fd65,,13,13,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,194,False,5,csv,unevaluable,,,,23,0,9,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,default_http_api;api_name_default;api_type_variable;http_stage_auto_deploy;stage_name_suffix;rest_api_supported;http_routes;http_custom_domain_tls12;route53_alias_a;http_vpc_link;rest_resources_methods;rest_ip_policy;rest_redeploy_triggers;usage_plan_api_key;api_key_ssm_securestring;authorizer_lambda_node16;authorizer_roles_policies;rest_vpc_link_nlb;nlb_target_group;nlb_target_group_alb_https_hc;tg_attachment_listener;rest_vpc_link_to_nlb;authorizer_invocation_grant,,"plan: Error: Unsupported argument
+
+  on main.tf line 340, in resource ""aws_lb_target_group"" ""nlb_tg"":
+ 340:   health_check_protocol = ""HTTPS""
+
+An argument named ""health_check_protocol"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 341, in resource ""aws_lb_target_group"" ""nlb_tg"":
+ 341:   health_check_port     = ""traffic-port""
+
+An argument named ""health_check_port"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 342, in resource ""aws_lb_target_group"" """
+zeroshot-DSV4F,tf,195,True,5,csv,evaluated,plan,e36d16cd1d8a0d0b49dc723e0dbf3864728e14d9d7df931131fb2eeae68110ec,,24,23,13,13,0,0,True,1.0,0.9583333333333334,,1.0,1.0,0.875,,bucket_name_account_region,,
+zeroshot-DSV4F,tf,197,False,2,csv,evaluated,plan,cb71d5e0fb53e02d3ca841410dc74b65a167f221fca11a53907294298daa4132,,8,8,4,4,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,198,True,2,csv,evaluated,plan,2907f21268de4ab61892282f242f7e1e38c9938917c3ac46493fbb24a093edfe,,7,7,2,2,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,199,True,4,csv,evaluated,plan,568c22bb4a3d13c0cd4399fb01d090e20445f6b1a4d4059b5ccb202fd72e8e1d,,49,47,37,36,4,4,False,0.972972972972973,0.9591836734693877,1.0,1.0,1.0,0.8333333333333334,,dist_origin_bucket;validation_records,,
+zeroshot-DSV4F,tf,200,False,5,csv,evaluated,plan,9e9729833588bcda19ad1ac48b8d84fc9b50ebe6eaf3cf47e2f2274dd8e0b382,,34,32,26,26,2,1,True,1.0,0.9411764705882353,0.5,1.0,0.8333333333333334,1.0,,tag_author;tag_managed_by,x_subnet_no_public_ip,
+zeroshot-DSV4F,tf,201,False,5,csv,evaluated,plan,2ac1d6b9cb4c6d5e771a612fbda58edb1ab8eeb45ba1a3977441802831404ec7,,53,52,35,34,7,6,False,0.9714285714285714,0.9811320754716981,0.8571428571428571,1.0,0.96,1.0,,nginx_image,extra_type_aws_db_parameter_group,
+zeroshot-DSV4F,tf,204,False,4,csv,evaluated,plan,c4b8cf01e1c3f3d8c4ec8bf3d602759a21ebce248df8836ef358f6dcd6f96a4c,,35,31,22,18,1,1,False,0.8181818181818182,0.8857142857142857,1.0,1.0,0.8095238095238095,1.0,1.0,keys_client;keys_nomad;keys_consul;keys_vault,,
+zeroshot-DSV4F,tf,205,False,4,csv,unevaluable,,,,22,0,16,0,1,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;vpc_cidr;vpc_tenancy;vpc_dns_support;vpc_dns_hostnames;vpc_classiclink_off;env_prefix_default;subnets_public_private;subnets_three_azs;subnets_no_public_ip;subnet_offsets;subnets_distinct_ranges;igw;igw_attached;public_default_route;eip_per_az;nat_per_az;nat_in_subnet;nat_uses_eip;private_route_tables;private_default_route_nat;route_ignore_changes,x_assoc,"plan: Error: Unsupported argument
+
+  on main.tf line 87, in resource ""aws_vpc"" ""main"":
+  87:   enable_classiclink   = false
+
+An argument named ""enable_classiclink"" is not expected here.
+"
+zeroshot-DSV4F,tf,206,False,1,csv,evaluated,plan,b03c86cc80fae5a1e14c6c3fa7f9b4565573417fe0d2b23fd677602a7d39cff9,,14,14,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,207,True,2,csv,evaluated,plan,4ffb3ba59a54df0f216d84e194c091d839d01cf6ee3d1c532b9c083439c0892a,,16,16,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,208,False,5,csv,evaluated,plan,68fa77f8f6fe9e5f749bb9b9c9603aac57e146ca862221bdc23d7c59bc19760e,,18,15,10,10,5,3,True,1.0,0.8333333333333334,0.6,1.0,0.5714285714285714,1.0,,ds_s3;ds_k8s;ds_malware,x_replica_key_rotation;extra_type_aws_s3_object,
+zeroshot-DSV4F,tf,209,False,3,csv,unevaluable,,,,16,0,8,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,roles_count;emr_role;ec2_role;asg_role;ec2_cloudwatch;ec2_ssm;instance_profile;profile_role;prefix_default;prefix_var;tags_var;outputs_count;outputs_emr;outputs_ec2;outputs_asg;outputs_profile,x_emr_policy;x_ec2_policy;x_asg_policy,"plan: Error: Unsupported argument
+
+  on main.tf line 240, in resource ""aws_iam_instance_profile"" ""emr_ec2"":
+ 240:   description = ""Instance profile attached to EMR cluster EC2 instances.""
+
+An argument named ""description"" is not expected here.
+"
+zeroshot-DSV4F,tf,210,True,3,csv,evaluated,plan,beb0f1865236e858d84dc7f9b9197e84cea8d20fdac23dc337d719d47fba29fc,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,211,True,3,csv,evaluated,plan,b027d77bf6e0a01913b64ff6367c8752ce5c6ba2b41c0fbbd597633077484127,,14,14,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,212,False,3,csv,evaluated,plan,89154925fe7d8072664ab4ad793d0f137c86623347a95e96989151c006f90cff,,23,23,13,13,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,213,False,3,csv,evaluated,plan,c01127b2b96c554c08c13907fa9ef02e82b2d35fe46751ff5eb3cf2d252c8984,,20,20,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,214,True,4,csv,evaluated,plan,fee4930f47a5d62015667fdecfe98bf5addf60b7058f39f9d7fa293885635d5d,,20,18,17,16,1,1,False,0.9411764705882353,0.9,1.0,1.0,1.0,0.5,,assume_policy_attached_to_superadmins;assume_policy_targets_role,,
+zeroshot-DSV4F,tf,216,False,4,csv,evaluated,plan,1edc4c2ea9fc029f034c8aee8cc77afb7b1dd876fa71731af266377f895704e4,,20,20,13,13,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,217,False,4,csv,evaluated,plan,f2123682b843788340f98f8a26bad678dfaefdd70b655767692228a501fb42f0,,12,12,8,8,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,218,True,4,csv,evaluated,plan,8dc1f6f2ea5d2e288904c05d4b511baf4a60dc6985e93cb5d8d5440fd95d0f80,,18,18,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,219,False,1,csv,evaluated,plan,f4cd9cc3aa4f55e59c0e5bdebccbde82ae672a333c0124b97ffa35a131c55d92,,15,15,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,220,True,1,csv,evaluated,plan,0f88743acbc29db3e5b3da6068beb42ef95391c59977888a6b3329299b56c12e,,5,5,4,4,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,222,False,5,csv,evaluated,plan,43585ed94e1f4d78ac16e6dfca674b22a88626e627638f5c2349dcde76a394ee,,44,44,17,17,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,x_nacl_allow,
+zeroshot-DSV4F,tf,223,False,1,csv,evaluated,plan,5df10443f32e0ae5a42433462174791e2912a58af4c8174b4593b64edf136f00,,8,7,7,6,0,0,False,0.8571428571428571,0.875,,1.0,1.0,0.5,,imagebuilder_policy_attached,,
+zeroshot-DSV4F,tf,224,True,1,csv,evaluated,plan,39b4d8960219b194e64894155d4d0040ee10198c33b507d113f73cf8fba7c420,,8,8,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,225,True,1,csv,evaluated,plan,df97b81964c2eeeea0845ed4e10e3c9ae96559a856f3bd81f888f10e614663c3,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,226,False,2,csv,evaluated,plan,9db5916eba3d6eefab85f9c00c996e3d647ed1e83d9a799ab75ea8df236abf42,,11,11,6,6,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,228,False,2,csv,evaluated,plan,f3fbda8b449b637d863dc518e70ad671adc091fdaa30c2d1f75b005a275e8ec3,,16,16,12,12,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,229,False,2,csv,unevaluable,,,,10,0,7,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,role_named;role_trust_sc;launch_policy;policy_on_role;group_exists;user_exists;console_login;login_for_user;member_of_group;member_of_user,x_group_policy;x_launch_sc_actions;x_user_force_destroy,"plan: Error: Value for unconfigurable attribute
+
+  with aws_iam_user_login_profile.console_user,
+  on main.tf line 378, in resource ""aws_iam_user_login_profile"" ""console_user"":
+ 378:   password                = random_password.console_user.result
+
+Can't configure a value for ""password"": its value will be decided
+automatically based on the result of applying this configuration.
+"
+zeroshot-DSV4F,tf,230,False,4,csv,evaluated,plan,85ce65e1fd335ab0e6ae7c8e11e7838e79fee008f214deb3875d5b4951cee06c,,29,29,21,21,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,231,False,5,csv,unevaluable,,,,19,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,,new_sg_by_default;fallback_vpc_cidr;sg_in_fallback_vpc;fallback_vpc_conditional;sg_creation_toggle;existing_sg_rules;enable_toggle;sg_name_suffix;sg_tagged_by_label;prefix_list_optional;prefix_list_name_suffix;prefix_list_ipv4;prefix_list_max_5;rules_ingress_inputs;rules_egress_inputs;rules_cidr_category;rules_self_category;rules_source_sg_category;rules_prefix_list_default_new,,"plan: Error: Unsupported argument
+
+  on main.tf line 219, in module ""labels_prefix"":
+ 219:   tags       = var.tags
+
+An argument named ""tags"" is not expected here.
+"
+zeroshot-DSV4F,tf,232,True,4,csv,evaluated,plan,db34a35e33a7bf56fa09b2e65af08fadee402be38cbf11c4ca9bafa36bc0626a,,23,23,15,15,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_max_session,
+zeroshot-DSV4F,tf,233,True,4,csv,evaluated,plan,d8cca78de81905407802887527dff70235c142a558334da1b79cb782e0ba769d,,24,24,18,18,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_users_have_path,
+zeroshot-DSV4F,tf,234,False,4,csv,evaluated,plan,c258f9255b3e14e7ad930fa321a93bb5ddc1073d17178aa06a23bb5489bec37a,,22,22,16,16,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,service_policy_logs,
+zeroshot-DSV4F,tf,235,False,4,csv,evaluated,plan,9cd6e18d76f4df8b528d87b1067317ed92f8fa898f0602539a0823ae11968b0a,,24,24,15,15,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,236,False,4,csv,unevaluable,,,,23,0,18,0,8,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_name_var;vpc_cidr;dns_hostnames;no_generated_ipv6;default_sg_deny_all;default_sg_no_egress;subnets_across_azs;subnets_in_us_east_1;nat_gateway;s3_gateway_endpoint;s3_endpoint_route_tables;s3_endpoint_default_route_table;ecr_dkr_endpoint;ecr_api_endpoint;logs_endpoint;ssm_endpoint;kms_endpoint;private_dns;endpoints_in_subnets;endpoint_sg_named;endpoints_use_sg;sg_ingress_443_self;sg_egress_443_self,nat_per_az;private_route_via_nat;vpc_dns_support;extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_network_acl;extra_type_aws_network_acl_rule;extra_type_aws_route_table_association,"plan: Error: Unsupported argument
+
+  on main.tf line 109, in module ""subnets"":
+ 109:   cidr_block         = module.vpc.vpc_cidr_block
+
+An argument named ""cidr_block"" is not expected here.
+"
+zeroshot-DSV4F,tf,238,False,5,csv,evaluated,plan,a6ec9070d430063d231c29780e743d44b8dd785efbc682798bc621664f2a3fd0,,27,27,19,19,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,239,True,5,csv,evaluated,plan,df3faa4081191cede017e0d66171c05d3dee105f69311b025c85c99dbabae59a,,27,27,19,19,4,2,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_imds_endpoint;x_cloudtrail_context,
+zeroshot-DSV4F,tf,240,False,5,csv,evaluated,plan,343fdadc674978c925cbeb2d71b2b61c1019ead4624797ff0fd3b9d42414ac05,,31,31,19,19,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,x_private_subnet_nomap,
+zeroshot-DSV4F,tf,241,False,5,csv,evaluated,plan,1510c311f22ea6c928af067a564432fe52fb994330788e65e24d1fda269f0fc0,,33,33,23,23,4,4,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,242,True,5,csv,evaluated,plan,371af558dbf58ee3ebe1d2869018c8e85ce231224c126220002374315790dc1e,,27,25,16,15,4,4,False,0.9375,0.9259259259259259,1.0,0.8571428571428571,1.0,1.0,,lifecycle_expire;replica_lifecycle,,
+zeroshot-DSV4F,tf,243,False,5,csv,unevaluable,,,,36,0,24,0,4,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc;vpc_name;vpc_cidr;dns_support;dns_hostnames;region_default;existing_vpc_param;existing_vpc_optional;subnets;subnet_azs;subnets_vpc;public_no_map_ip;db_subnet_group;db_subnet_group_subnets;db_subnet_group_name;igw;nat_single;nat_eip;nat_public_subnet;nat_private_route;existing_nat_param;endpoints_interface;endpoint_ec2;endpoint_ecr_api;endpoint_ecr_dkr;endpoint_s3;endpoint_logs;endpoint_sts;endpoint_elb;endpoint_asg;endpoints_private_subnets;endpoint_sg_param;endpoint_sg;endpoint_sg_name;sg_ingress_https;sg_egress_vpc,x_public_route_igw;x_assoc;x_nat_public;x_endpoint_vpc,"plan: Error: Unsupported attribute
+
+  on main.tf line 189, in locals:
+ 189:   public_subnet_ids = length(var.existing_public_subnet_ids) > 0 ? values(var.existing_public_subnet_ids) : aws_subnet.public[*].id
+
+This object does not have an attribute named ""id"".
+
+Error: Unsupported attribute
+
+  on main.tf line 190, in locals:
+ 190:   private_subnet_ids = length(var.existing_private_subnet_ids) > 0 ? values(var.existing_private_subnet_ids) : aws_subnet.private[*].id
+
+This object does not have an att"
+zeroshot-DSV4F,tf,244,True,5,csv,evaluated,plan,ec36113be26b604ca122e7ffd72b5b7618bbb45d08f219d16c17c1362ff703f0,,46,46,27,27,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,x_endpoint_policy,
+zeroshot-DSV4F,tf,247,False,5,csv,unevaluable,,,,61,0,41,0,12,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,vpc_cidr16;vpc_dns_hostnames;six_subnets;three_azs;subnets_in_us_east_1;nat_per_az;s3_gateway_endpoint;s3_endpoint_private_rts;ifc_endpoint_ecr_dkr;ifc_endpoint_ecr_api;ifc_endpoint_logs;ifc_endpoint_secretsmanager;ifc_endpoint_ssm;ifc_endpoint_kms;endpoint_sg_https;endpoints_use_sg;cloudmap_namespace;namespace_in_vpc;ecr_repo;ecr_immutable;ecr_scan_on_push;log_group;ecs_cluster;taskdef_cpu;taskdef_memory;taskdef_awsvpc;taskdef_fargate;container_nginx_image;container_port_80;container_namespace_env;service_exists;service_desired_count;service_private_subnets;service_uses_taskdef;iam_roles;taskdef_uses_roles;policy_ecr;policy_logs;policy_params;policy_sd;task_sg_port80;service_uses_sg;sd_service;sd_multivalue;sd_record_a;sd_record_srv;sd_ttl;sd_failure_threshold;sd_in_namespace;service_registered_sd;ec2_t3micro;ec2_amazon_linux2;ec2_custom_nic;ec2_uses_nic;nic_static_ip;nic_in_subnet;ec2_instance_profile;ec2_uses_profile;ec2_ssm_policy;jump_sg_all_inbound;curl_output,x_ec2_root_encrypted;x_ec2_imdsv2;x_service_no_public_ip;x_endpoint_private_dns;extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group;extra_type_aws_eip;extra_type_aws_internet_gateway;extra_type_aws_route;extra_type_aws_route_table;extra_type_aws_route_table_association,"plan: Error: expected type to be one of [""HTTP""], got DNS_HTTP
+
+  with aws_service_discovery_service.nginx,
+  on main.tf line 650, in resource ""aws_service_discovery_service"" ""nginx"":
+ 650:   type = ""DNS_HTTP""
+
+"
+zeroshot-DSV4F,tf,248,False,5,csv,evaluated,plan,894f5fac0f3879df7fa3cd01cd323615942a441e256b7e129f0e57008dc42357,,35,35,16,16,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,249,False,5,csv,evaluated,plan,80b41c3b709acb714075ab1202aa8643123b0be2cf60692b312d3b7999cfd59e,,39,35,18,18,0,0,True,1.0,0.8974358974358975,,0.75,1.0,1.0,0.0,asg_min_size_1;asg_desired_3;asg_max_size_4;outputs,,
+zeroshot-DSV4F,tf,250,False,5,csv,evaluated,plan,969b15d1b7ecf6b6379857356919dfd5053c5ef779c8badc62ad63bb34c70dac,,21,21,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,269,True,2,csv,evaluated,plan,0d99b33a3ca7be6f5de324c70957e5e6d0128b612cb0498285740d038e0d8beb,,16,16,13,13,2,1,True,1.0,1.0,0.5,1.0,1.0,1.0,,,x_recovery_email,
+zeroshot-DSV4F,tf,272,False,2,csv,unevaluable,,,,14,0,10,0,0,0,False,0.0,0.0,,0.0,0.0,,,devel_group;guest_group;devel_readonly;guest_iamreadonly;user_dev1;user_dev2;user_guest;dev1_tag;dev2_tag;guest_tag;configurable_map;dev1_in_devel;dev2_in_devel;guest_in_guest,,"plan: Error: Unsupported argument
+
+  on main.tf line 86, in resource ""aws_iam_group"" ""devel"":
+  86:   tags = {
+
+An argument named ""tags"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 96, in resource ""aws_iam_group"" ""guest"":
+  96:   tags = {
+
+An argument named ""tags"" is not expected here.
+"
+zeroshot-DSV4F,tf,286,False,3,csv,evaluated,plan,51176ab97ac61084b01fa64379db3836e81a9bfa8bea90b8e4853915271612fc,,23,23,11,11,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,287,True,3,csv,evaluated,plan,32e3dcc90e4f06ae02adb4b17cdf3f13ad6070924e55e290f208f6fd573674a9,,15,15,10,10,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,289,True,4,csv,evaluated,plan,99f730749119f8c38d4bd2202c18218c0c15b9112f58047b9172766e214f7281,,17,16,13,13,1,1,True,1.0,0.9411764705882353,1.0,1.0,1.0,0.8571428571428571,,optional_tags_default_tags,,
+zeroshot-DSV4F,tf,311,True,4,csv,evaluated,plan,8cd4ecc7e06db52ba55d26a7c1a39bac50f1502a457d490ce5fb21cc7faa2bed,,25,25,12,12,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,312,False,4,csv,unevaluable,,,,30,0,20,0,3,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,two_windows;scan_window_schedule;install_window_schedule;window_duration;window_cutoff;scan_target;install_target;explicit_targets_input;run_patch_baseline_tasks;task_max_concurrency;task_max_errors;scan_task_operation;scan_task_no_reboot;install_task_operation;install_task_reboot;s3_log_prefix_scanning;sns_optional;cloudwatch_optional;sns_disabled_default;cloudwatch_disabled_default;log_bucket_policy_account;baseline_os;baseline_approved_compliance;baseline_approve_after_7;baseline_non_security;baseline_severities;baseline_classifications;baseline_product;scan_patch_group;install_patch_group,window_enabled;no_unassociated_targets;task_priority_1,"plan: Error: Unsupported argument
+
+  on main.tf line 287, in resource ""aws_ssm_maintenance_window_task"" ""scan"":
+ 287:       timeout_in_seconds   = var.command_timeout_seconds
+
+An argument named ""timeout_in_seconds"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 377, in resource ""aws_ssm_maintenance_window_task"" ""install"":
+ 377:       timeout_in_seconds   = var.command_timeout_seconds
+
+An argument named ""timeout_in_seconds"" is not expected here.
+"
+zeroshot-DSV4F,tf,313,False,4,csv,evaluated,plan,68e23f10922ae02e93dbe9a9cfcbdbc1e15e1fb790c599fd9ef26bb8e779f644,,43,43,29,29,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,319,False,1,csv,evaluated,plan,09124915f410ac1b3d1810adaba06007878a70c3d4e2c2f69da41593925520c0,,5,4,3,3,0,0,True,1.0,0.8,,0.6666666666666666,1.0,,,rule_toggle,,
+zeroshot-DSV4F,tf,320,True,1,csv,evaluated,plan,1b9dbd52a8554b7cf4faba456220d13c275e70744ddee3a2f057ef5b87d8d20f,,10,10,9,9,2,0,True,1.0,1.0,0.0,,1.0,1.0,,,x_admin_create_open;x_username_case_insensitive,
+zeroshot-DSV4F,tf,321,True,1,csv,evaluated,plan,83507e315931106c94d325df2545849103664ba78eaf46d57f908e5024ef2eb7,,9,9,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,322,True,1,csv,evaluated,plan,62e11bb0d33bcd171626ebf95068d1853d35c51a50172d7b5917c8634865d7f8,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,323,False,4,csv,evaluated,plan,e554f891ce81ce246d348bd9e7fedb44a4f6b35b99b64b8db827868c00168a7d,,41,41,29,29,5,3,True,1.0,1.0,0.6,1.0,1.0,1.0,,,x_state_acl;extra_type_aws_s3_bucket_ownership_controls,
+zeroshot-DSV4F,tf,324,True,5,csv,evaluated,plan,2040838a62562f138b3f9b2a6a17a7d5ae9cb0085f5444979a121ad4d419d6d4,,27,27,17,17,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,326,False,5,csv,evaluated,plan,489d114a600b997ba44cc714087dcf6003837819e8c49b933b15c50f158ed67d,,62,61,31,31,3,0,True,1.0,0.9838709677419355,0.0,1.0,0.9666666666666667,1.0,,transform_extra_modules,x_glue_catalog;x_glue_metrics;x_glue_cw_logs,
+zeroshot-DSV4F,tf,327,False,5,csv,evaluated,plan,53d6f90bef2cc21f24df96c65c9c826fae010433414566751054384731612105,,39,39,20,20,5,3,True,1.0,1.0,0.6,1.0,1.0,1.0,,,extra_type_aws_iam_policy_attachment;extra_type_aws_iam_role_policy_attachment,
+zeroshot-DSV4F,tf,328,True,5,csv,evaluated,plan,02d07677b30fefcf69c99a341d32408c48ce4e30510056f50cb9b46dfceca5f2,,18,18,14,14,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,329,True,1,csv,evaluated,plan,f65f5abad0866268d294821ea13a92122495e0307f76848026eead28aac7fa83,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,330,False,1,csv,evaluated,plan,bbeced635bf61e52992c0b4e2cb6aebb40fe106ac7fcdccb4badf5f568ab4dc3,,5,5,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,331,False,1,csv,evaluated,plan,4d10d02daefb6ad1d88a95a9c484bf71397729e4cca601b46fa48c8d4a50a988,,8,8,8,8,0,0,True,1.0,1.0,,1.0,1.0,,,,,
+zeroshot-DSV4F,tf,332,False,1,csv,evaluated,plan,ffb26cae2c8b3ef4358f161f821466495490faed46ceaf1c33c5739729d3572c,,5,5,3,3,0,0,True,1.0,1.0,,1.0,1.0,,1.0,,,
+zeroshot-DSV4F,tf,333,True,2,csv,evaluated,plan,480249b5524bdbba1c01adf976fc956eb38ef21c044267409354f50635e55acd,,5,5,5,5,1,0,True,1.0,1.0,0.0,1.0,1.0,,,,extra_type_aws_eks_cluster,
+zeroshot-DSV4F,tf,334,True,2,csv,evaluated,plan,690e966a1d8dafbc3fac32411bce3f4e2004f607eef9a74eece8b9ff5520eb7a,,8,8,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_cloudwatch_log_metric_filter,
+zeroshot-DSV4F,tf,335,False,2,csv,evaluated,plan,e7e66caff6d00cd4cdf5421ee8c507084bcecea716081c2d36ebf6116abfce06,,7,5,5,3,1,0,False,0.6,0.7142857142857143,0.0,1.0,0.6666666666666666,,,script_log_dest;script_log_group,x_log_dest_ordering,
+zeroshot-DSV4F,tf,336,True,2,csv,evaluated,plan,a69aa7bb13ec9dd6aae516ac7bd32643989aeb483111f89ba35454a53d210a94,,13,13,7,7,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,337,True,2,csv,evaluated,plan,e083d751b6428de4e603107f7d71dff84de6ebd2c253f27c242a735922a0757a,,13,13,10,10,3,0,True,1.0,1.0,0.0,,1.0,1.0,,,extra_type_aws_iam_access_key;extra_type_aws_iam_user;extra_type_aws_iam_user_login_profile,
+zeroshot-DSV4F,tf,338,True,2,csv,evaluated,plan,cbaba16b631e230b54b57bebeb46e251bc0352ac5d962ad4c9d44b9918a3ad67,,7,7,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,339,False,2,csv,evaluated,plan,46b3b87ed6ef3f31f667a994b3fcabb7fe03c7d5c55b0718d5cc6529f568bda0,,13,13,9,9,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,340,False,2,csv,evaluated,plan,a06f2a2afceb2ca965c0b68247d2f688166c244a1e359efa7c0a8461ff542169,,13,13,10,10,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,341,False,2,csv,evaluated,plan,e833b56b6f52578c8b84b826b329202db74201efc939f8acdb137d395a3f27fc,,17,17,9,9,5,2,True,1.0,1.0,0.4,1.0,1.0,1.0,,,extra_type_aws_default_network_acl;extra_type_aws_default_route_table;extra_type_aws_default_security_group,
+zeroshot-DSV4F,tf,342,True,2,csv,evaluated,plan,1b87e6bdca84da8b8170d33e8bc5df218e4cbcc7d3e9c3f623a66aab6243f4a7,,18,18,18,18,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,343,True,2,csv,evaluated,plan,fa83ecd989e4dab4effbf6484b491bcb9a7015c12caa3d357358b13e88ce963c,,6,6,5,5,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,344,False,2,csv,unevaluable,,,,16,0,10,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,role;webid;github_idp;current_account;cond_iss;cond_aud;aud_value;cond_sub;subjects_list_empty;role_path;force_detach;no_managed_policies;out_arn;out_name;out_path;out_unique,x_tags_session;extra_type_aws_iam_role_policy_attachment,"plan: Error: finding IAM OIDC Provider by url (https://token.actions.githubusercontent.com): not found
+
+  with data.aws_iam_openid_connect_provider.github[0],
+  on main.tf line 50, in data ""aws_iam_openid_connect_provider"" ""github"":
+  50: data ""aws_iam_openid_connect_provider"" ""github"" {
+
+"
+zeroshot-DSV4F,tf,345,False,2,csv,evaluated,plan,9c50b84971f11f279521588d750122d4c8336ce3b611e2053cc0051c436e9ba2,,9,9,7,7,2,1,True,1.0,1.0,0.5,,1.0,,,,extra_type_aws_iam_group_policy_attachment,
+zeroshot-DSV4F,tf,346,False,3,csv,unevaluable,,,,32,0,26,0,0,0,False,0.0,0.0,,0.0,0.0,0.0,0.0,billing_group;billing_user;billing_member;billing_login;billing_pw8;billing_out;admin_group;admin_user;admin_member;admin_login;admin_pw8;admin_out;suport_group;suport_user;suport_member;suport_login;suport_pw8;suport_out;billing_policy;billing_attached;suport_policy;suport_attached;admin_policy;billing_billing;billing_usage;billing_budget;billing_cur;billing_pricing;suport_ec2;suport_s3;suport_cloudwatch;suport_rds,,"plan: Error: Value for unconfigurable attribute
+
+  with aws_iam_user_login_profile.billing_login,
+  on main.tf line 127, in resource ""aws_iam_user_login_profile"" ""billing_login"":
+ 127:   password                = random_password.billing_password.result
+
+Can't configure a value for ""password"": its value will be decided
+automatically based on the result of applying this configuration.
+
+Error: Value for unconfigurable attribute
+
+  with aws_iam_user_login_profile.admin_login,
+  on main.tf line 133, "
+zeroshot-DSV4F,tf,347,True,3,csv,evaluated,plan,2e64f9da57864aa20fbe51861de82398195d0c7b00222865c4d80183bbb46f7b,,11,11,6,6,3,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,extra_type_aws_efs_file_system_policy;extra_type_aws_efs_mount_target;extra_type_aws_security_group,
+zeroshot-DSV4F,tf,348,False,3,csv,evaluated,plan,3090e3dcfce44fa013204cee65c938388854da8c620d4d8d31d4b0d9b46da892,,30,30,25,25,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,349,True,3,csv,evaluated,plan,71002894163f9d2debe0c4e3c6e6b08ad2ee89d6501ab02b816971803afcbc1d,,21,20,13,12,0,0,False,0.9230769230769231,0.9523809523809523,,1.0,0.9230769230769231,1.0,,stack_ecr_uri,,
+zeroshot-DSV4F,tf,350,False,3,csv,evaluated,plan,09cc474eef177b003f4c896ee3f44bc235c90c9984adbc4d7f610bc61e9ad01e,,11,11,8,8,1,0,True,1.0,1.0,0.0,1.0,1.0,1.0,,,x_getsecret_only_action,
+zeroshot-DSV4F,tf,351,True,3,csv,evaluated,plan,dd2cbff032bb1bb43fcb10f340b215eacf1c947a6bf30a1fea93b503ddde8f55,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,353,True,3,csv,evaluated,plan,4b53b11fb182d95a232d1c57d9b37d4ccbace5ccd5605127c1635710479517b0,,18,18,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,354,False,3,csv,evaluated,plan,54345c4d8b56baf0d340c8144672087807586508f4b8408c39632ab5b6295de9,,22,22,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,355,False,3,csv,unevaluable,,,,10,0,7,0,2,0,False,0.0,0.0,0.0,0.0,0.0,,,detector_exists;detector_enabled;detector_region;s3_protection_off;publishing_frequency_default;cloud_posse_label_inputs;eventbridge_rule_declared;eventbridge_rule_optional;sns_notifications_declared;sns_optional,x_target_to_rule;x_sns_publish,"plan: Error: Unsupported attribute
+
+  on .terraform/modules/this/main.tf line 57, in locals:
+  57:     attributes = compact(distinct(concat(coalesce(var.context.attributes, []), coalesce(var.attributes, []))))
+    ├────────────────
+    │ var.context is object with no attributes
+
+This object does not have an attribute named ""attributes"".
+
+Error: Unsupported attribute
+
+  on .terraform/modules/this/main.tf line 58, in locals:
+  58:     tags       = merge(var.context.tags, var.tags)
+    ├───────────"
+zeroshot-DSV4F,tf,356,False,3,csv,evaluated,plan,2136867f2e249cad248eedcd91bf07fab5a12b47e3a0d16cf67eeb246752fb03,,28,28,16,16,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,357,False,3,csv,evaluated,plan,fc11a7a3535b3789ac843a543220c890dd62d65b41593c618cc3b1f16453530f,,25,25,23,23,2,2,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,358,True,3,csv,evaluated,plan,f71e5f6ee913446fa1aff4b9d2df538864dcb12d227588bfe87ae1a5c571a90a,,15,15,13,13,3,2,True,1.0,1.0,0.6666666666666666,1.0,1.0,1.0,,,extra_type_aws_s3_bucket_object,
+zeroshot-DSV4F,tf,359,False,3,csv,evaluated,plan,e5f6c884f24d0be3141c1ac31d81165b3020ead7386f46e7ee315826ecabb48d,,11,11,7,7,1,1,True,1.0,1.0,1.0,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,360,True,4,csv,evaluated,plan,5ac4f6c930236f9fef18c3d190f706183dafa401b9c111735c2e6e494ec36408,,35,33,20,18,0,0,False,0.9,0.9428571428571428,,1.0,1.0,0.6666666666666666,1.0,gpol_attached_full;gpol_attached_view,,
+zeroshot-DSV4F,tf,361,True,4,csv,evaluated,plan,f356796e087f77fe810f8f155658e7dc8b3cd34b040aa6a174d822b2fa0444ef,,38,38,20,20,4,3,True,1.0,1.0,0.75,1.0,1.0,1.0,,,extra_type_aws_iam_role_policy_attachment,
+zeroshot-DSV4F,tf,362,False,4,csv,unevaluable,,,,54,0,31,0,2,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,ce_name;tagged_workspace;vpc;priv;pub;priv_vpc;pub_vpc;subnets_second_az;no_auto_ip;igw;igw_vpc;public_route;nat;nat_eip;nat_public;private_route_nat;private_assoc;ce_managed;ce_enabled;ce_ec2;ce_private;ce_alloc;ce_optimal;ce_al2023;ce_min;ce_max;ce_sg;sg_https_egress;sg_egress_only;sg_egress_only_port;queue;queue_name;queue_enabled;queue_priority;queue_ce;bucket;pab;sse_kms;kms_rot;sse_key;instance_profile;profile_role;ecs_managed;ecs_s3_policy;ecs_s3_attached;pol_read;pol_put;pol_delete;pol_decrypt;pol_gdk;pol_kms_ref;pol_bucket_ref;batch_service_policy;batch_service_role,x_nat_igw;x_instance_role_in_ce,"plan: Error: Unsupported argument
+
+  on main.tf line 424, in resource ""aws_batch_compute_environment"" ""batch"":
+ 424:     image_type          = ""ECS_AL2023""
+
+An argument named ""image_type"" is not expected here.
+
+Error: Unsupported argument
+
+  on main.tf line 454, in resource ""aws_batch_job_queue"" ""batch"":
+ 454:   compute_environments = [aws_batch_compute_environment.batch.arn]
+
+An argument named ""compute_environments"" is not expected here.
+"
+zeroshot-DSV4F,tf,363,False,4,csv,evaluated,plan,ae87cc049ada80a9e3a8107202fd64f67f4621344b801c2fea24260505788e9b,,18,17,10,10,0,0,True,1.0,0.9444444444444444,,0.9,1.0,1.0,,aws_managed_s3_kms_key,,
+zeroshot-DSV4F,tf,364,True,4,csv,evaluated,plan,4f594ab15e9cd005539a50a35db20d6965debeb235647548e8a74322972e0b7f,,38,38,27,27,3,1,True,1.0,1.0,0.3333333333333333,1.0,1.0,1.0,,,x_srp;x_ssm_overwrite,
+zeroshot-DSV4F,tf,366,False,4,csv,evaluated,plan,2b26c04c21b5707116a3beede122bcc4c7659acd19490ac30af09469748b97ed,,30,30,14,14,3,3,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+zeroshot-DSV4F,tf,367,True,4,csv,evaluated,plan,82b5cf32b3b067299d464401770d9d93c9444ff5d5e7961b5f3a2bb83e3bbd62,,28,27,19,18,3,3,False,0.9473684210526315,0.9642857142857143,1.0,1.0,0.9,1.0,,secret_name_prefix,,
+zeroshot-DSV4F,tf,368,True,5,csv,unevaluable,,,,33,0,18,0,5,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,vpc_cidr;vpc_dns;subnet_cidr;subnet_no_auto_public_ip;subnet_in_vpc;igw_exists;default_route_to_igw;instance_type;instance_name;ami_ubuntu;instance_in_subnet;instance_monitoring;instance_public_ip;root_volume_encrypted_10_gp2;imdsv2_required;key_pair_named;key_pair_from_supplied_public_key;instance_uses_key_pair;eip_attached;iam_role_ec2_assumable;instance_profile_for_role;instance_uses_profile;sg_exists_for_instance;sg_egress_to_vpc_cidr;sg_egress_only_vpc;sg_no_ingress;alarm_metric;alarm_maximum_60s;alarm_threshold_periods;alarm_reboots_instance;alarm_on_instance;optional_ebs_volumes_declared;optional_enis_with_eips_declared,x_subnet_associated_with_route_table;x_eip_domain_vpc;x_instance_source_dest_check;extra_type_aws_network_interface_attachment;extra_type_aws_volume_attachment,"plan: Error: Your query returned no results. Please change your search criteria and try again.
+
+  with data.aws_ami.ubuntu,
+  on main.tf line 224, in data ""aws_ami"" ""ubuntu"":
+ 224: data ""aws_ami"" ""ubuntu"" {
+
+"
+zeroshot-DSV4F,tf,369,False,5,csv,evaluated,plan,d41da63f2e99cb42bfea8f4f29b2795afd1b03eba799e44d24395bb05f4fc140,,25,25,14,14,0,0,True,1.0,1.0,,1.0,1.0,1.0,,,,
+zeroshot-DSV4F,tf,370,False,5,csv,unevaluable,,,,23,0,12,0,4,0,False,0.0,0.0,0.0,0.0,0.0,,,detector_exists_enabled;publish_frequency;detector_tag_repo_url;feature_s3_data_events;feature_rds_login;feature_lambda_network;feature_eks_audit;feature_ebs_malware;runtime_monitoring_enabled;runtime_eks_agent_disabled;runtime_ecs_agent_disabled;runtime_ec2_agent_disabled;cli_malware_scan_settings;cli_snapshots_not_retained;optional_findings_filter;optional_ipset;optional_threatintelset;optional_malware_plan;optional_publishing_destination;optional_export_kms;optional_export_replication;optional_features_not_created_by_default;export_resources_not_created_by_default,extra_type_aws_iam_policy;extra_type_aws_iam_role_policy_attachment;extra_type_aws_iam_service_linked_role;extra_type_aws_s3_object,"plan: Error: Unsupported block type
+
+  on main.tf line 156, in resource ""aws_guardduty_detector"" ""this"":
+ 156:   features {
+
+Blocks of type ""features"" are not expected here.
+
+Error: Unsupported block type
+
+  on main.tf line 162, in resource ""aws_guardduty_detector"" ""this"":
+ 162:   features {
+
+Blocks of type ""features"" are not expected here.
+
+Error: Unsupported block type
+
+  on main.tf line 168, in resource ""aws_guardduty_detector"" ""this"":
+ 168:   features {
+
+Blocks of type ""features"" are not exp"

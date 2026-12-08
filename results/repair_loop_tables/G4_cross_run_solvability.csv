@@ -1,9 +1,9 @@
 lang,run,shared scenarios,failed,solved by another run,failed by all (row_number)
-CFN,(all runs),250,35,34,6
+CFN,(all runs),250,26,25,6
 CFN,DeepSeek-V4-Flash,250,3,2,
 CFN,GLM-5.3-Flash,250,15,14,
 CFN,Gemini-3.8-Flash,250,2,1,
-CFN,OpenCode+DSV4F,250,23,22,
+CFN,OpenCode+DSV4F,250,14,13,
 CFN,(IaCGOD models only),250,16,15,6
 TF,(all runs),250,7,6,249
 TF,DeepSeek-V4-Flash,250,4,3,
